@@ -13,7 +13,7 @@
         "copper_text_italic": false,
         "copper_text_size_h": 1.0,
         "copper_text_size_v": 1.0,
-        "copper_text_thickness": 0.3,
+        "copper_text_thickness": 0.25,
         "copper_text_upright": false,
         "courtyard_line_width": 0.05,
         "dimension_precision": 4,
@@ -164,10 +164,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.508,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.254,
         "min_via_annular_width": 0.05,
-        "min_via_diameter": 0.889,
+        "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -521,7 +521,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "fyp1_updated_layout.kicad_pro",
+    "filename": "gan_pmsm_drive_team_prototype_jumpers.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -546,7 +546,16 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.5,
+        "clearance": 0.254,
+        "name": "CONTROLLER",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.254,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 3.0,
         "name": "POWER_AC",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -554,7 +563,7 @@
         "track_width": 2.5,
         "tuning_profile": "",
         "via_diameter": 1.2,
-        "via_drill": 1.6
+        "via_drill": 0.6
       }
     ],
     "meta": {
@@ -562,7 +571,88 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "POWER_AC",
+        "pattern": "/DC_POS"
+      },
+      {
+        "netclass": "POWER_AC",
+        "pattern": "/PH_*_RAW"
+      },
+      {
+        "netclass": "POWER_AC",
+        "pattern": "/PH_*_MOTOR"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U4-*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U5-*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U6-*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U19-NC-Pad6)"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/CTRL_*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/PWM_*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/I_U"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/I_V"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/I_W"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/VOC_*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/PH_OC_N"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/RUN_CMD"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/ARM_CMD"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/ARMED_STATUS"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/RUN_SAFE"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "/ENC_*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U21-4Y-Pad13)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -700,8 +790,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "fyp1_updated_layout.kicad_sch",
-        "name": "fyp1_updated_layout",
+        "filename": "gan_pmsm_drive_team_prototype_jumpers.kicad_sch",
+        "name": "gan_pmsm_drive_team_prototype_jumpers",
         "uuid": "9538e4ed-27e6-4c37-b989-9859dc0d49e8"
       }
     ],
@@ -711,7 +801,7 @@
   "sheets": [
     [
       "9538e4ed-27e6-4c37-b989-9859dc0d49e8",
-      "fyp1"
+      "gan_pmsm_drive_redesign"
     ]
   ],
   "text_variables": {},

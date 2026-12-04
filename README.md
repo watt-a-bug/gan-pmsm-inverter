@@ -1,21 +1,23 @@
 # GaN PMSM Inverter
 
-KiCad hardware design for a three-phase gallium nitride (GaN) inverter for a permanent-magnet synchronous motor (PMSM). The schematic includes three half-bridge stages, DC input, U/V/W motor outputs, and headers intended for a TI LAUNCHXL-F28379D controller. The project targets 750 W and a nominal 325 V DC bus. Both are design targets pending hardware validation.
+**Current hardware revision: Iteration 2 Thermal (December 2, 2026).** This four-layer, 109 × 129 mm KiCad board is a three-phase gallium nitride (GaN) inverter prototype for a permanent-magnet synchronous motor (PMSM). It uses three Infineon IGI60L1111B1M half-bridges and provides isolated PWM and control signals, phase-current sensing, and an encoder interface for the external controller.
 
-## PCB preview
+## PCB renders
 
-![Oblique KiCad render showing the LaunchPad header footprints, three GaN stages, and input and output terminals](docs/pcb-oblique.png)
+### Top side
 
-KiCad renders of the current 50.8 × 92.0 mm, four-layer board. The [top view](docs/pcb-top.png) makes the placement easier to inspect. Footprints without available 3D models appear as pads and outlines.
+![Top-side KiCad render showing the three GaN phases, DC input, motor terminals, and controller connectors](docs/pcb-top.png)
 
-## Design status
+### Bottom side
 
-**Placement and schematic draft. Routing and design verification are still open.** KiCad 10 checks on this snapshot found 177 PCB design-rule violations, 96 unconnected items, and 55 schematic ERC findings (19 errors and 36 warnings). The layout requires further engineering review before fabrication or power-up.
+![Bottom-side KiCad render showing back-side copper and routing on the Iteration 2 Thermal board](docs/pcb-bottom.png)
 
-The GaN part references disagree across the schematic symbol, part value, and PCB footprint. The gate-driver and controller reference topology, DC-link components, current sensing, and protection remain open. See the [engineering baseline](AI_Communication/Antigravity_Report.md) and [design progress](AI_Communication/Design_Progress.md) for details.
+Iteration 2 Thermal restores copper lands beneath all three GaN devices and adds thermal vias and back-side copper spreaders.
 
-## Open the project
+## Open in KiCad
 
-Open [`fyp1_updated_layout.kicad_pro`](fyp1_updated_layout.kicad_pro) in KiCad 10. The [schematic](fyp1_updated_layout.kicad_sch) and [PCB](fyp1_updated_layout.kicad_pcb) contain embedded symbol and footprint data. The standalone custom Infineon libraries are absent from this snapshot and may be needed to update library-linked parts.
+Open [`gan_pmsm_drive_team_prototype_jumpers.kicad_pro`](gan_pmsm_drive_team_prototype_jumpers.kicad_pro) in KiCad 10. The [PCB layout](gan_pmsm_drive_team_prototype_jumpers.kicad_pcb), [schematic](gan_pmsm_drive_team_prototype_jumpers.kicad_sch), [custom design rules](gan_pmsm_drive_team_prototype_jumpers.kicad_dru), and project-local symbol and footprint libraries are included.
 
-The [exported netlist](fyp1_updated_layout.net) and [saved DRC report](drc-report.txt) are historical snapshots. Use the KiCad source files to regenerate them after design changes.
+## Verification status
+
+KiCad checks on the published revision reported zero PCB design-rule violations, zero unconnected items, zero schematic-to-PCB mismatches, and zero schematic electrical-rule violations under the saved project settings. Hardware validation is outside the scope of these CAD checks.

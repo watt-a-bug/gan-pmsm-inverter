@@ -1,0 +1,53 @@
+(version 1)
+(rule "POWER_AC 3mm outside module pad and thermal-via pairs"
+  (condition "(A.NetClass == 'POWER_AC' || B.NetClass == 'POWER_AC') && !((A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && ((A.insideCourtyard('U1') && B.insideCourtyard('U1')) || (A.insideCourtyard('U2') && B.insideCourtyard('U2')) || (A.insideCourtyard('U3') && B.insideCourtyard('U3'))))")
+  (constraint clearance (min 3.0mm)))
+(rule "U1 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U1') && B.insideCourtyard('U1')")
+  (constraint clearance (min 0.24mm)))
+(rule "U2 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U2') && B.insideCourtyard('U2')")
+  (constraint clearance (min 0.24mm)))
+(rule "U3 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U3') && B.insideCourtyard('U3')")
+  (constraint clearance (min 0.24mm)))
+(rule "Same-phase Hall sensor feed-through clearance"
+  (condition "(A.Netname == '/PH_U_RAW' && B.Netname == '/PH_U_MOTOR') || (A.Netname == '/PH_U_MOTOR' && B.Netname == '/PH_U_RAW') || (A.Netname == '/PH_V_RAW' && B.Netname == '/PH_V_MOTOR') || (A.Netname == '/PH_V_MOTOR' && B.Netname == '/PH_V_RAW') || (A.Netname == '/PH_W_RAW' && B.Netname == '/PH_W_MOTOR') || (A.Netname == '/PH_W_MOTOR' && B.Netname == '/PH_W_RAW')")
+  (constraint clearance (min 0.65mm)))
+
+(rule "Phase U floating gate domain"
+  (condition "(A.NetName == '/PH_U_RAW' || A.NetName == 'Net-(U1-GH)' || A.NetName == 'Net-(U1-OUTH)' || A.NetName == 'Net-(U1-VB)' || A.NetName == 'Net-(C6-Pad2)') && (B.NetName == '/PH_U_RAW' || B.NetName == 'Net-(U1-GH)' || B.NetName == 'Net-(U1-OUTH)' || B.NetName == 'Net-(U1-VB)' || B.NetName == 'Net-(C6-Pad2)')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module U internal fanout"
+  (condition "A.insideCourtyard('U1') && B.insideCourtyard('U1') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "Phase V floating gate domain"
+  (condition "(A.NetName == '/PH_V_RAW' || A.NetName == 'Net-(U2-GH)' || A.NetName == 'Net-(U2-OUTH)' || A.NetName == 'Net-(U2-VB)' || A.NetName == 'Net-(C8-Pad2)') && (B.NetName == '/PH_V_RAW' || B.NetName == 'Net-(U2-GH)' || B.NetName == 'Net-(U2-OUTH)' || B.NetName == 'Net-(U2-VB)' || B.NetName == 'Net-(C8-Pad2)')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module V internal fanout"
+  (condition "A.insideCourtyard('U2') && B.insideCourtyard('U2') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "Phase W floating gate domain"
+  (condition "(A.NetName == '/PH_W_RAW' || A.NetName == 'Net-(U3-GH)' || A.NetName == 'Net-(U3-OUTH)' || A.NetName == 'Net-(U3-VB)' || A.NetName == 'Net-(C12-Pad2)') && (B.NetName == '/PH_W_RAW' || B.NetName == 'Net-(U3-GH)' || B.NetName == 'Net-(U3-OUTH)' || B.NetName == 'Net-(U3-VB)' || B.NetName == 'Net-(C12-Pad2)')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module W internal fanout"
+  (condition "A.insideCourtyard('U3') && B.insideCourtyard('U3') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "VSSOP adjacent pads"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.insideCourtyard('U12') && B.insideCourtyard('U12')) || (A.insideCourtyard('U13') && B.insideCourtyard('U13')) || (A.insideCourtyard('U14') && B.insideCourtyard('U14')) || (A.insideCourtyard('U18') && B.insideCourtyard('U18')))")
+  (constraint clearance (min 0.14mm)))
+(rule "VSSOP front pad to escape trace"
+  (condition "(A.Type == 'Pad' && A.memberOfFootprint('U12') && B.Type == 'Track' && B.intersectsFrontCourtyard('U12')) || (A.Type == 'Pad' && A.memberOfFootprint('U13') && B.Type == 'Track' && B.intersectsFrontCourtyard('U13')) || (A.Type == 'Pad' && A.memberOfFootprint('U14') && B.Type == 'Track' && B.intersectsFrontCourtyard('U14')) || (A.Type == 'Pad' && A.memberOfFootprint('U18') && B.Type == 'Track' && B.intersectsFrontCourtyard('U18'))")
+  (constraint clearance (min 0.14mm)))
+
+(rule "VSSOP parallel local escape traces"
+  (condition "A.Type == 'Track' && B.Type == 'Track' && A.Layer == 'F.Cu' && ((A.intersectsFrontCourtyard('U12') && B.intersectsFrontCourtyard('U12')) || (A.intersectsFrontCourtyard('U13') && B.intersectsFrontCourtyard('U13')) || (A.intersectsFrontCourtyard('U14') && B.intersectsFrontCourtyard('U14')) || (A.intersectsFrontCourtyard('U18') && B.intersectsFrontCourtyard('U18')))")
+  (constraint clearance (min 0.14mm)))
+
+(rule "Reinforced isolation across controller and power copper"
+  (condition "(A.NetClass == 'CONTROLLER' && B.NetClass != 'CONTROLLER') || (B.NetClass == 'CONTROLLER' && A.NetClass != 'CONTROLLER')")
+  (constraint clearance (min 8.0mm))
+  (constraint creepage (min 8.0mm)))
