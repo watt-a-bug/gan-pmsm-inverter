@@ -1,0 +1,19 @@
+# KiCad user settings, locks, and backups
+*.kicad_prl
+~*.lck
+*.tmp
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+fp-info-cache
+
+# Local credentials and OS files
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+desktop.ini
+.DS_Store
