@@ -521,7 +521,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "gan_pmsm_drive_team_prototype_jumpers.kicad_pro",
+    "filename": "Iteration_2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -790,8 +790,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "gan_pmsm_drive_team_prototype_jumpers.kicad_sch",
-        "name": "gan_pmsm_drive_team_prototype_jumpers",
+        "filename": "Iteration_2.kicad_sch",
+        "name": "Iteration_2",
         "uuid": "9538e4ed-27e6-4c37-b989-9859dc0d49e8"
       }
     ],

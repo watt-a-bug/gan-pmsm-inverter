@@ -10,6 +10,11 @@
 		(company "NITHINAADHAV.S")
 	)
 	(lib_symbols
+(symbol "Power_Isolation:REM2A-1212S" (pin_numbers (hide no)) (pin_names (offset 0.5)) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "REM2A-1212S" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Power_Stage:REM2A_DIP16" (at 0 0 0) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://recom-power.com/pdf/Medline_DC-DC/REM2A.pdf" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(symbol "REM2A-1212S_0_1" (rectangle (start -7.62 3.81) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "REM2A-1212S_1_1" (pin power_in line (at -10.16 2.54 0) (length 2.54) (name "VIN+" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))(pin power_in line (at -10.16 -2.54 0) (length 2.54) (name "VIN-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin power_out line (at 10.16 2.54 180) (length 2.54) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin input line (at -2.54 -7.62 90) (length 2.54) (name "CTRL" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin no_connect line (at 2.54 -7.62 90) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin no_connect line (at 5.08 -7.62 90) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
 				(offset 1.016)
@@ -8209,17 +8214,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 95.25)
-			(xy 134.62 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b6629a1-f427-4030-a9cb-d6817728f3ee")
-	)
-	(wire
-		(pts
 			(xy 234.95 152.4)
 			(xy 234.95 154.94)
 		)
@@ -9595,17 +9589,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 97.79)
-			(xy 133.35 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7f839bd-99c9-4660-b81e-77d18238612f")
-	)
-	(wire
-		(pts
 			(xy 203.2 184.15)
 			(xy 203.2 189.23)
 		)
@@ -9947,7 +9930,7 @@
 			(uuid "af64eb00-97a3-401c-ac19-7e6114eef231")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R3")
 					(unit 1)
@@ -10026,7 +10009,7 @@
 			(uuid "2bb5405b-a1b0-4509-9de3-6e33a83336bd")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R6")
 					(unit 1)
@@ -10179,7 +10162,7 @@
 			(uuid "a27bb3ab-d8dc-4dc0-8cd8-6246c0b434ad")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U3")
 					(unit 1)
@@ -10258,7 +10241,7 @@
 			(uuid "a4fc2eb4-100d-43e0-9cc4-0b7c08042e6b")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R13")
 					(unit 1)
@@ -10337,7 +10320,7 @@
 			(uuid "a279c800-35ca-4559-af3c-5a36c6f23cbc")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C13")
 					(unit 1)
@@ -10416,7 +10399,7 @@
 			(uuid "4a1fd62b-6833-4802-a65d-ef76f1a6ace1")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C4")
 					(unit 1)
@@ -10570,7 +10553,7 @@
 			(uuid "95c9dddc-04ce-4e1e-90bb-4ae02f154cc6")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U2")
 					(unit 1)
@@ -10649,7 +10632,7 @@
 			(uuid "3da412f0-392c-4d04-8faf-7a4e7923aec2")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C12")
 					(unit 1)
@@ -10728,7 +10711,7 @@
 			(uuid "9b87d319-8b2d-48ad-adfb-29ef153c4183")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R19")
 					(unit 1)
@@ -10882,7 +10865,7 @@
 			(uuid "b57fa288-03d5-4c81-a057-4eccaa330faa")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U1")
 					(unit 1)
@@ -10962,7 +10945,7 @@
 			(uuid "721dab77-b9ae-4230-ad0b-5510cdb11208")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C1")
 					(unit 1)
@@ -11041,7 +11024,7 @@
 			(uuid "d66a32f2-184a-4058-b4fa-93f88771349a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R17")
 					(unit 1)
@@ -11120,7 +11103,7 @@
 			(uuid "ddc6b787-f5a5-426f-86cc-5c6a01e9a4b8")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "VDD1")
 					(unit 1)
@@ -11199,7 +11182,7 @@
 			(uuid "0d77d151-08c1-457c-8ac3-d13dc3db55d5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C9")
 					(unit 1)
@@ -11278,7 +11261,7 @@
 			(uuid "89c6297f-ac65-473d-99a4-217242f578fc")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C10")
 					(unit 1)
@@ -11357,7 +11340,7 @@
 			(uuid "4834083e-573e-4576-adb5-359f60710c04")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R7")
 					(unit 1)
@@ -11436,7 +11419,7 @@
 			(uuid "7213b5ed-ecd1-4029-8e41-bf200099e064")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C11")
 					(unit 1)
@@ -11515,7 +11498,7 @@
 			(uuid "6cd9b343-a573-44c6-a7bd-8630cd39afa3")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R8")
 					(unit 1)
@@ -11594,7 +11577,7 @@
 			(uuid "f98a754e-0582-4b34-8cca-c7f42edd3f85")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R16")
 					(unit 1)
@@ -11673,7 +11656,7 @@
 			(uuid "9a57faa1-2dec-446e-a802-b18bdc4765d3")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R18")
 					(unit 1)
@@ -11752,7 +11735,7 @@
 			(uuid "1abd55e1-8c1e-4bb9-8242-898833c4efba")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R4")
 					(unit 1)
@@ -11831,7 +11814,7 @@
 			(uuid "dc7c77be-5669-4a8d-b8e8-c2dcc3847b87")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R14")
 					(unit 1)
@@ -11910,7 +11893,7 @@
 			(uuid "b7934e70-456c-4ba4-b85e-439bd58a90a0")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C5")
 					(unit 1)
@@ -11989,7 +11972,7 @@
 			(uuid "f843a2fb-bd57-403a-8393-01c0d4c7cd7a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R5")
 					(unit 1)
@@ -12068,7 +12051,7 @@
 			(uuid "03a673dd-bd64-450e-a085-e9fa1a08d370")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C3")
 					(unit 1)
@@ -12147,7 +12130,7 @@
 			(uuid "bab9d4cc-e883-4b2b-8887-c4b09e64af75")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R15")
 					(unit 1)
@@ -12227,7 +12210,7 @@
 			(uuid "6bc66474-a610-4ef6-80b0-8032e71d2ba8")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C2")
 					(unit 1)
@@ -12312,7 +12295,7 @@
 			(uuid "08e67806-88cb-4a4b-8c67-92f7afa3a018")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "AC_out1")
 					(unit 1)
@@ -12402,7 +12385,7 @@
 			(uuid "ad5d5ba1-c928-4c58-b917-75460382af38")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R2")
 					(unit 1)
@@ -12481,7 +12464,7 @@
 			(uuid "fa89a793-f617-4efc-9dca-7f243ca3dc1a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C8")
 					(unit 1)
@@ -12560,7 +12543,7 @@
 			(uuid "ce59d0ab-4e2f-40f4-b36d-d795f5c128d1")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R1")
 					(unit 1)
@@ -12639,7 +12622,7 @@
 			(uuid "98e429fd-270d-4296-9758-09642b68c542")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C6")
 					(unit 1)
@@ -12718,7 +12701,7 @@
 			(uuid "2521b31e-d036-4b47-8471-ce6bcf043dc0")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C7")
 					(unit 1)
@@ -12964,7 +12947,7 @@
 			(uuid "20944db2-e873-40b3-9710-5eb8beb77f96")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J1")
 					(unit 1)
@@ -13030,7 +13013,7 @@
 			(uuid "43a8ab1e-c5cb-42d5-a54d-47657e8c0701")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J2")
 					(unit 1)
@@ -13096,7 +13079,7 @@
 			(uuid "94a44dae-e45c-4c78-b379-283b7222119c")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J3")
 					(unit 1)
@@ -13162,7 +13145,7 @@
 			(uuid "b4553ae5-824f-45f4-926a-a10a9b876a1a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J4")
 					(unit 1)
@@ -13228,7 +13211,7 @@
 			(uuid "63908a5d-f934-4288-b68c-79ef425db1d4")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J5")
 					(unit 1)
@@ -13294,7 +13277,7 @@
 			(uuid "0aa97e00-29cf-4930-924b-e70a31257207")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J6")
 					(unit 1)
@@ -13360,7 +13343,7 @@
 			(uuid "63146a3e-696d-467c-9f37-f7083aaf00fb")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J7")
 					(unit 1)
@@ -13426,7 +13409,7 @@
 			(uuid "bc759a92-8ef3-46c1-9ffe-6ad61738c962")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J8")
 					(unit 1)
@@ -13492,7 +13475,7 @@
 			(uuid "6fd4ac8d-e156-4f09-8088-e57710b6f3bc")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J9")
 					(unit 1)
@@ -13558,7 +13541,7 @@
 			(uuid "12220306-9e40-4290-9699-0efdf5dfcaf9")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J10")
 					(unit 1)
@@ -13624,7 +13607,7 @@
 			(uuid "780ce2d5-17e1-4165-88e0-70e41f55c0b0")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J11")
 					(unit 1)
@@ -13735,7 +13718,7 @@
 			(uuid "ad65f6ec-071e-4675-90e6-ac5d66c509a5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U7")
 					(unit 1)
@@ -14122,7 +14105,7 @@
 			(uuid "f75218ed-2c7d-44d4-9ce9-819387bf2b74")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U8")
 					(unit 1)
@@ -14233,7 +14216,7 @@
 			(uuid "977d6ec7-23e4-4e74-a789-af71e23edf03")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C18")
 					(unit 1)
@@ -14323,7 +14306,7 @@
 			(uuid "ae8dc8c5-8641-411f-aa55-2559c25bbbf6")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C19")
 					(unit 1)
@@ -14413,7 +14396,7 @@
 			(uuid "3b01cc89-4a6e-4caf-a500-cf5d922f055a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C20")
 					(unit 1)
@@ -14503,7 +14486,7 @@
 			(uuid "9a54e3eb-e813-4351-8e60-a3c64553ea16")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C21")
 					(unit 1)
@@ -14593,7 +14576,7 @@
 			(uuid "814c91a3-a91d-4381-b86c-370cc9615b4c")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R22")
 					(unit 1)
@@ -14683,7 +14666,7 @@
 			(uuid "27530ea8-7198-4bb3-ad24-ec3de1baffac")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R28")
 					(unit 1)
@@ -14773,7 +14756,7 @@
 			(uuid "f7039561-bf7e-41d8-9d47-4ab91a9e4998")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R23")
 					(unit 1)
@@ -14863,7 +14846,7 @@
 			(uuid "003e3ba6-0be6-45a9-9155-8263f1e202c6")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R29")
 					(unit 1)
@@ -14953,7 +14936,7 @@
 			(uuid "c9694a0b-7bcc-47b2-b8b4-f6d3d9407ac9")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R24")
 					(unit 1)
@@ -15043,7 +15026,7 @@
 			(uuid "4f9958ea-c2e7-4740-9ab4-29a8537b8a73")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R30")
 					(unit 1)
@@ -15133,7 +15116,7 @@
 			(uuid "6aea46eb-fee8-4b26-b139-df33d4006326")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R25")
 					(unit 1)
@@ -15223,7 +15206,7 @@
 			(uuid "d0aa7bd9-f2fb-4cc9-a7c7-eafccc4e2627")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R31")
 					(unit 1)
@@ -15313,7 +15296,7 @@
 			(uuid "967e00f5-df41-4f8e-a807-ee205bb60362")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R26")
 					(unit 1)
@@ -15403,7 +15386,7 @@
 			(uuid "b3ab0e8c-136e-4f09-b38b-a1fd8c1b9a8d")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R32")
 					(unit 1)
@@ -15493,7 +15476,7 @@
 			(uuid "48bc4c41-3523-45cb-8587-3dc631d6ca7f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R27")
 					(unit 1)
@@ -15583,7 +15566,7 @@
 			(uuid "d59eefd9-089e-4913-8bcf-7e45487c9933")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R33")
 					(unit 1)
@@ -15672,7 +15655,7 @@
 			(uuid "57d8158f-494c-4dbf-abd7-7a7f32adb45b")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "#FLG001")
 					(unit 1)
@@ -15740,7 +15723,7 @@
 			(uuid "0964a8f0-b15d-4f71-9731-904ef30388a9")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "#FLG002")
 					(unit 1)
@@ -15768,74 +15751,6 @@
 			(justify left bottom)
 		)
 		(uuid "bb69a0af-c48a-43a1-9e61-b2a211ac7f98")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 34.29 160.01999999999998 0)
-		(unit 1)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "5369c627-0a29-47f4-a1d3-9fea9f13f8c6")
-		(property "Reference" "#FLG003"
-			(at 37.29 160.01999999999998 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 37.29 162.01999999999998 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 34.29 160.01999999999998 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cf8944e1-2910-45b9-9f0a-4f02e2e67415")
-		)
-		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
-				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
-					(reference "#FLG003")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 34.2900 160.0200)
-			(xy 40.6400 160.0200)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "509986e4-701f-4e04-9474-e288e5d5e787")
-	)
-	(label "VDD12"
-		(at 40.6400 160.0200 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left bottom)
-		)
-		(uuid "1908cff5-28d8-4d20-8a22-a838a62e3545")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -15876,7 +15791,7 @@
 			(uuid "3883d08e-40ba-42e3-93b5-5ca14ef164e0")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "#FLG004")
 					(unit 1)
@@ -15944,7 +15859,7 @@
 			(uuid "fac7bf4a-2ef7-41e9-8cf6-379d6af7408e")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "#FLG005")
 					(unit 1)
@@ -16077,7 +15992,7 @@
 			(uuid "bc706cfe-0e1a-4777-ad55-b14bb4421492")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U4")
 					(unit 1)
@@ -16301,7 +16216,7 @@
 			(uuid "9b9e5ea8-f9cd-45fb-91b3-fcac3a25ecdb")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C14")
 					(unit 1)
@@ -16391,7 +16306,7 @@
 			(uuid "5db6554f-0f09-4581-a8eb-cef1fb5be6b1")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R34")
 					(unit 1)
@@ -16481,7 +16396,7 @@
 			(uuid "5b60de01-d3bb-46dc-a8e4-285c8e968a34")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R35")
 					(unit 1)
@@ -16595,7 +16510,7 @@
 			(uuid "e8e8fe6e-f1b7-4fd4-8572-6b20f033a2cb")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U5")
 					(unit 1)
@@ -16819,7 +16734,7 @@
 			(uuid "1d7beee9-ae18-40b0-9512-afaf4c916769")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C15")
 					(unit 1)
@@ -16909,7 +16824,7 @@
 			(uuid "9da74e90-99dd-4970-a378-9b4161879c47")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R36")
 					(unit 1)
@@ -16999,7 +16914,7 @@
 			(uuid "886fe13b-b22c-47d8-99a1-05ea0c290447")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R37")
 					(unit 1)
@@ -17113,7 +17028,7 @@
 			(uuid "99f4a254-9890-4f02-987f-6b7c900a9a7d")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U6")
 					(unit 1)
@@ -17337,7 +17252,7 @@
 			(uuid "1a125ca2-4d87-493c-8468-3d1c7afef9df")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C16")
 					(unit 1)
@@ -17427,7 +17342,7 @@
 			(uuid "e9d73c02-7b78-4ac3-958b-4641f647032e")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R38")
 					(unit 1)
@@ -17517,7 +17432,7 @@
 			(uuid "d0a0c760-f676-4c23-8cc8-a5841c45b3b4")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R39")
 					(unit 1)
@@ -17607,7 +17522,7 @@
 			(uuid "70a3ff5f-904c-4b2f-a54e-7bc6a8fe3bca")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C17")
 					(unit 1)
@@ -17697,7 +17612,7 @@
 			(uuid "4c7cec35-a674-4c4b-a112-e297f1b17d2f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R40")
 					(unit 1)
@@ -17815,7 +17730,7 @@
 			(uuid "b4925f92-c2ec-418c-ad48-ccc8f525d3f9")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U9")
 					(unit 1)
@@ -18031,7 +17946,7 @@
 			(uuid "e93247c3-b9d3-4b0d-af1d-35051ff0e87b")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R41")
 					(unit 1)
@@ -18121,7 +18036,7 @@
 			(uuid "d4aa69d0-377a-4449-b230-e37a37b5b1a5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R42")
 					(unit 1)
@@ -18211,7 +18126,7 @@
 			(uuid "bf3c8260-d891-4eab-9e87-910657a61757")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C22")
 					(unit 1)
@@ -18301,7 +18216,7 @@
 			(uuid "592a563e-fc85-4129-9504-aca5093a1a60")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C25")
 					(unit 1)
@@ -18409,7 +18324,7 @@
 			(uuid "3cdc932b-1732-4deb-8db4-f3cb2d6a5c37")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U12")
 					(unit 1)
@@ -18625,7 +18540,7 @@
 			(uuid "09187ba0-7251-4203-ba86-591b875a5421")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C28")
 					(unit 1)
@@ -18743,7 +18658,7 @@
 			(uuid "b364ad90-f0f4-4b22-8cad-ae9e912ce267")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U10")
 					(unit 1)
@@ -18959,7 +18874,7 @@
 			(uuid "03feb6a4-9c30-4f56-b8bd-bec498517716")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R43")
 					(unit 1)
@@ -19049,7 +18964,7 @@
 			(uuid "6558aadb-5c52-4721-9240-bf03b74f10b5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R44")
 					(unit 1)
@@ -19139,7 +19054,7 @@
 			(uuid "61830288-890b-4ee7-9020-1e33d9b4f78d")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C23")
 					(unit 1)
@@ -19229,7 +19144,7 @@
 			(uuid "644ae64d-5074-4816-8fc4-a4a945bd8196")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C26")
 					(unit 1)
@@ -19337,7 +19252,7 @@
 			(uuid "6fc0951b-fd2f-492c-ba5b-baa1faaabdf5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U13")
 					(unit 1)
@@ -19553,7 +19468,7 @@
 			(uuid "752dd005-66e7-4f6f-adfb-143e355a704f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C29")
 					(unit 1)
@@ -19671,7 +19586,7 @@
 			(uuid "3aeee761-40d4-4c64-bcd4-609de662956c")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U11")
 					(unit 1)
@@ -19887,7 +19802,7 @@
 			(uuid "11ad3516-7a30-42cb-9541-0dd47e07a339")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R45")
 					(unit 1)
@@ -19977,7 +19892,7 @@
 			(uuid "986f55dc-a3bf-48d9-8217-15806e2aa2a5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R46")
 					(unit 1)
@@ -20067,7 +19982,7 @@
 			(uuid "940caf06-8fea-4f20-a89b-1b1ca7098fa3")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C24")
 					(unit 1)
@@ -20157,7 +20072,7 @@
 			(uuid "eab4c447-a14c-4eac-b415-3eed48f8c6ae")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C27")
 					(unit 1)
@@ -20265,7 +20180,7 @@
 			(uuid "5e6712f8-0e31-47fa-9ac2-2dd3faa1130e")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U14")
 					(unit 1)
@@ -20481,7 +20396,7 @@
 			(uuid "210c3060-cff1-494f-a17e-13dc715022b7")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C30")
 					(unit 1)
@@ -20584,7 +20499,7 @@
 			(uuid "aed6188c-b24e-40f0-9f13-60637b3a1cc7")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U15")
 					(unit 1)
@@ -20695,7 +20610,7 @@
 			(uuid "ef7a46a9-6eea-4004-9f9a-473ac78a5bf3")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C31")
 					(unit 1)
@@ -20785,7 +20700,7 @@
 			(uuid "c811d5d9-c139-453c-b596-303999dadb22")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C32")
 					(unit 1)
@@ -20875,7 +20790,7 @@
 			(uuid "be462af2-4fa2-4e68-8a53-6746f0acde1d")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R47")
 					(unit 1)
@@ -20965,7 +20880,7 @@
 			(uuid "bb9d1ad0-c454-4680-82e1-a7c87924bc22")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R48")
 					(unit 1)
@@ -21055,7 +20970,7 @@
 			(uuid "f5c0678b-8f49-45b3-bfb5-15fee94ebb36")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R49")
 					(unit 1)
@@ -21145,7 +21060,7 @@
 			(uuid "1bc2d513-2f6d-423a-8e84-5fc39a05fc9f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R50")
 					(unit 1)
@@ -21247,7 +21162,7 @@
 			(uuid "9b450622-a8b4-4556-88fc-baea6d93891d")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U16")
 					(unit 1)
@@ -21404,7 +21319,7 @@
 			(uuid "e4e5c23a-d058-4b14-bc54-258a22e1b57b")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R51")
 					(unit 1)
@@ -21494,7 +21409,7 @@
 			(uuid "e1913eab-8de9-4fdc-92a9-eb804cfd4c08")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C33")
 					(unit 1)
@@ -21593,7 +21508,7 @@
 			(uuid "5cbd0ac1-275a-4b9a-b705-c7bf19224024")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U17")
 					(unit 1)
@@ -21729,7 +21644,7 @@
 			(uuid "62054a02-ad00-4ad5-b7da-28c099632390")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C34")
 					(unit 1)
@@ -21837,7 +21752,7 @@
 			(uuid "d496bcb5-f1ca-49a5-9898-0bb5937fc57a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U18")
 					(unit 1)
@@ -22036,7 +21951,7 @@
 			(uuid "7e81ca00-4fc8-4e87-a78a-ca89d11e93e5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C35")
 					(unit 1)
@@ -22126,7 +22041,7 @@
 			(uuid "bee8edf6-4fa0-485c-b1b9-d40fc42e7f6f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R52")
 					(unit 1)
@@ -22225,7 +22140,7 @@
 			(uuid "b796129a-a677-4cbd-901b-b453ba30c645")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U20")
 					(unit 1)
@@ -22375,7 +22290,7 @@
 			(uuid "2656f336-2fcc-4506-8a0f-9ebd4d3c4379")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J13")
 					(unit 1)
@@ -22441,7 +22356,7 @@
 			(uuid "03bb7eb3-5199-4d91-8034-4ab0cd39de6a")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J14")
 					(unit 1)
@@ -22507,7 +22422,7 @@
 			(uuid "08cd0fc4-6803-40cf-ad0a-7e0e63c47d11")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J15")
 					(unit 1)
@@ -22576,7 +22491,7 @@
 			(uuid "97d77a2c-a50a-44f5-8457-51d0562b98b1")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R53")
 					(unit 1)
@@ -22666,7 +22581,7 @@
 			(uuid "aea31702-30d4-4f83-9b64-778d726c9ddb")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R54")
 					(unit 1)
@@ -22756,7 +22671,7 @@
 			(uuid "a924f167-5f4d-4c6a-95a5-48ab6d0e633f")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R55")
 					(unit 1)
@@ -22846,7 +22761,7 @@
 			(uuid "c5d054ca-6dd1-487b-91f4-75e3003ad5b5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C36")
 					(unit 1)
@@ -22978,7 +22893,7 @@
 			(uuid "7fc34245-0af6-4450-af71-71d3a5d964b5")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U19")
 					(unit 1)
@@ -23328,7 +23243,7 @@
 			(uuid "8470d64b-3c38-4ea3-8000-6ed3937d9ed2")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C37")
 					(unit 1)
@@ -23418,7 +23333,7 @@
 			(uuid "00d0e2c2-4ed8-4011-8d6a-36a3a3df9149")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C38")
 					(unit 1)
@@ -23508,7 +23423,7 @@
 			(uuid "ee6e07d9-5959-40f2-ab1d-a4272213e834")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R56")
 					(unit 1)
@@ -23598,7 +23513,7 @@
 			(uuid "8c9e9928-8556-4c5c-bd70-934417b47338")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R57")
 					(unit 1)
@@ -23740,7 +23655,7 @@
 			(uuid "3fdb5603-4924-41bf-9b5d-f84dfe571763")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J16")
 					(unit 1)
@@ -23808,7 +23723,7 @@
 			(uuid "83c747eb-b4ad-45fb-8e7b-ef43122a27d9")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J17")
 					(unit 1)
@@ -23870,7 +23785,7 @@
 			(uuid "4aee7047-681d-426c-a1b2-13e2b63f3af1")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J18")
 					(unit 1)
@@ -23983,7 +23898,7 @@
 			(uuid "d509aac9-4e4f-4bad-b032-13de66b80cb4")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "U21")
 					(unit 1)
@@ -24054,7 +23969,7 @@
 			(uuid "169fe019-5a1e-421c-ac28-c7de30b86264")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C39")
 					(unit 1)
@@ -24116,7 +24031,7 @@
 			(uuid "0ce88607-5c42-4731-bfff-d3a50505185c")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R58")
 					(unit 1)
@@ -24178,7 +24093,7 @@
 			(uuid "d409b849-0220-4602-9b54-aad1896fe7a7")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R59")
 					(unit 1)
@@ -24240,7 +24155,7 @@
 			(uuid "92881c6b-f30f-4441-b0e9-b8f8287f86a8")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "R60")
 					(unit 1)
@@ -25083,7 +24998,7 @@
 			(uuid "cab389e9-ae4a-4e64-ab18-bde1be624e67")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J19")
 					(unit 1)
@@ -25238,7 +25153,7 @@
 			(uuid "c9a57ad3-f9ae-41f0-9383-2491a46daffe")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "#FLG006")
 					(unit 1)
@@ -25307,7 +25222,7 @@
 			(uuid "6d3e3e5c-22c1-4c72-9855-d562516988ec")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C40")
 					(unit 1)
@@ -25408,7 +25323,7 @@
 			(uuid "378dab18-0780-41a6-9942-7df6734c9d91")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C41")
 					(unit 1)
@@ -25509,7 +25424,7 @@
 			(uuid "75a1546b-61cc-47d0-855e-b2427ba3c82b")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C42")
 					(unit 1)
@@ -25646,7 +25561,7 @@
 			(uuid "0e5e8d51-a68a-4846-ae8f-3363cdcd7c15")
 		)
 		(instances
-			(project "gan_pmsm_drive_team_prototype_jumpers"
+			(project "Iteration_2"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "J20")
 					(unit 1)
@@ -25670,4 +25585,27 @@
 		(at 60.96 87.63)
 		(uuid "747431e6-eee3-4925-8e2b-debfe91db90d")
 	)
+
+(label "PWR_GND" (at 133.35 115.57 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fcadedca-9cdc-4b51-8064-2196f7d9baba"))
+(label "VDD12" (at 134.62 110.49 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c86054ee-512a-41c9-8d80-cacdb4c794f8"))
+(label "AUX12_NEG" (at 133.35 97.79 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2f1c2ca7-e400-4a8f-9929-55388262f5fc"))
+(label "AUX12_POS" (at 134.62 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ce32bbb8-b831-426a-b093-74d88f8a4210"))
+(symbol (lib_id "Power_Isolation:REM2A-1212S") (at 177.8 73.66 0) (unit 1) (in_bom yes) (on_board yes) (uuid "590e6500-e2d7-491b-9300-a0efe002492a")
+(property "Reference" "U22" (at 177.8 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Value" "REM2A-1212S" (at 177.8 67.31 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Power_Stage:REM2A_DIP16" (at 177.8 73.66 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://recom-power.com/pdf/Medline_DC-DC/REM2A.pdf" (at 177.8 73.66 0) (hide yes) (effects (font (size 1.27 1.27))))
+(instances (project "Iteration_2" (path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8" (reference "U22") (unit 1)))))
+(wire (pts (xy 167.64 71.12) (xy 158.75 71.12)) (stroke (width 0) (type default)) (uuid "71a8e2f6-8f3c-4617-a2b8-bed4a75c587a"))
+(label "AUX12_POS" (at 158.75 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "052ba8ee-1157-4b25-b2df-f2e1c7320db3"))
+(symbol (lib_id "power:PWR_FLAG") (at 158.75 71.12 0) (unit 1) (in_bom no) (on_board yes) (uuid "3159394e-5e7d-4490-843a-1edeaaf68a9d") (property "Reference" "#FLG032" (at 158.75 71.12 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "PWR_FLAG" (at 158.75 69.12 0) (hide yes) (effects (font (size 1.27 1.27)))) (instances (project "Iteration_2" (path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8" (reference "#FLG032") (unit 1)))))
+(wire (pts (xy 167.64 76.20) (xy 158.75 76.20)) (stroke (width 0) (type default)) (uuid "f8305ea8-0db7-4492-bdf8-35015eed16ae"))
+(label "AUX12_NEG" (at 158.75 76.20 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b3665ed4-236a-4c4d-9bd2-fc651e0b39b7"))
+(symbol (lib_id "power:PWR_FLAG") (at 158.75 76.20 0) (unit 1) (in_bom no) (on_board yes) (uuid "c514b911-adb9-4749-a2cb-4513268a5f9e") (property "Reference" "#FLG031" (at 158.75 76.20 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "PWR_FLAG" (at 158.75 74.20 0) (hide yes) (effects (font (size 1.27 1.27)))) (instances (project "Iteration_2" (path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8" (reference "#FLG031") (unit 1)))))
+(wire (pts (xy 187.96 71.12) (xy 196.85 71.12)) (stroke (width 0) (type default)) (uuid "b3c434a9-ae74-4e59-9d56-d9949cc25822"))
+(label "VDD12" (at 196.85 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "14f6373f-2ddc-4d66-b94e-32611ddc36d3"))
+(wire (pts (xy 187.96 76.20) (xy 196.85 76.20)) (stroke (width 0) (type default)) (uuid "77eb18fd-f2ce-4d1b-9de7-b8aee294b402"))
+(label "PWR_GND" (at 196.85 76.20 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9bed423d-3784-41d6-96a4-fea7378cbadc"))
+(no_connect (at 175.26 81.28) (uuid "827592b7-4206-4fea-97ed-8a7d47af224a"))
+(no_connect (at 180.34 81.28) (uuid "d419c77c-3209-4f4a-a488-bb420ee3c799"))
+(no_connect (at 182.88 81.28) (uuid "b04f3b40-fd9c-480b-b79a-188aa80b7e8b"))
 )

@@ -51,3 +51,8 @@
   (condition "(A.NetClass == 'CONTROLLER' && B.NetClass != 'CONTROLLER') || (B.NetClass == 'CONTROLLER' && A.NetClass != 'CONTROLLER')")
   (constraint clearance (min 8.0mm))
   (constraint creepage (min 8.0mm)))
+
+(rule "External 12 V input isolation"
+  (condition "((A.NetName == '/AUX12_POS' || A.NetName == '/AUX12_NEG' || A.NetName == 'unconnected-(U22-CTRL-Pad2)') && B.NetName != '/AUX12_POS' && B.NetName != '/AUX12_NEG' && B.NetName != 'unconnected-(U22-CTRL-Pad2)') || ((B.NetName == '/AUX12_POS' || B.NetName == '/AUX12_NEG' || B.NetName == 'unconnected-(U22-CTRL-Pad2)') && A.NetName != '/AUX12_POS' && A.NetName != '/AUX12_NEG' && A.NetName != 'unconnected-(U22-CTRL-Pad2)')")
+  (constraint clearance (min 8mm))
+  (constraint creepage (min 8mm)))
