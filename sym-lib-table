@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "Current_Sensor")(type "KiCad")(uri "${KIPRJMOD}/Current_Sensor.kicad_sym")(options "")(descr "TI TMCS1100A2QDR phase current sensor"))
   (lib (name "Refresh")(type "KiCad")(uri "${KIPRJMOD}/Refresh.kicad_sym")(options "")(descr "TLV760 regulator"))
+(lib (name "Power_Isolation")(type "KiCad")(uri "${KIPRJMOD}/Power_Isolation.kicad_sym")(options "")(descr "Isolated driver supply"))
 )
