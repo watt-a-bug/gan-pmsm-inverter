@@ -1,0 +1,5 @@
+case,output_setting_V,effective_capacitance,modeled_current_limit_A,modeled_load_A,min_settled_V,max_settled_V
+nominal,12,21u,0.1,0.035,11.9794,11.9824
+low-setpoint-max-load,11.82,32u,0.083,0.065,11.1139,11.7873
+low-cap-fast-load-step,11.82,12u,0.083,0.065,11.7825,11.7874
+overload-screen,11.82,12u,0.083,0.09,-0.338904,6.62054

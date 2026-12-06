@@ -24,10 +24,6 @@ KiCad checks on the published revision reported zero PCB design-rule violations,
 
 ## 12 V auxiliary input isolation
 
-U22 (RECOM REM2A-1212S) separates the external 12 V return (/AUX12_NEG) from the DC bus negative (/PWR_GND). The input return connects only to VDD1 pin 1 and U22 pin 1. U22 pin 10 provides the separate DC-bus-referenced return for the GaN drivers.
+This review branch uses the RECOM R12C2T12/R-CT, which specifies 1.4 kV DC working isolation. The incoming 12 V return remains on a separate net from DC bus negative.
 
-KiCad 10.0.4 reported zero ERC or DRC violations, unconnected items, or schematic-to-PCB mismatches with the saved 8 mm auxiliary barrier rule. A temporary 12 mm rule measured an 11.00 mm minimum board clearance and creepage among the checked copper pairs, between U22 pads 2 and 7. The saved rule remains 8 mm.
-
-**320 V DC release status: pending.** RECOM specifies 250 VAC continuous working isolation and a 5 kVAC one-minute withstand test. The public datasheet does not establish the module's continuous DC working rating for the maximum voltage across this barrier. Before release, obtain RECOM's part-specific DC working-voltage and surge limits or qualify a replacement with explicit DC ratings. Confirm the maximum barrier voltage and required spacing for the grounding, environment, and impulse conditions of the drive. Hardware verification is pending.
-
-[RECOM REM2A datasheet](https://recom-power.com/pdf/Medline_DC-DC/REM2A.pdf#page=5) · [IEC 61800-5-1 drive safety scope](https://webstore.iec.ch/en/publication/62103)
+**Fabrication and 320 V operation remain on hold.** See the [Iteration 2 validation record](docs/iteration-2-verification.md) for the CAD checks, simulation results, and remaining hardware checks.

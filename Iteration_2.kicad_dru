@@ -53,6 +53,9 @@
   (constraint creepage (min 8.0mm)))
 
 (rule "External 12 V input isolation"
-  (condition "((A.NetName == '/AUX12_POS' || A.NetName == '/AUX12_NEG' || A.NetName == 'unconnected-(U22-CTRL-Pad2)') && B.NetName != '/AUX12_POS' && B.NetName != '/AUX12_NEG' && B.NetName != 'unconnected-(U22-CTRL-Pad2)') || ((B.NetName == '/AUX12_POS' || B.NetName == '/AUX12_NEG' || B.NetName == 'unconnected-(U22-CTRL-Pad2)') && A.NetName != '/AUX12_POS' && A.NetName != '/AUX12_NEG' && A.NetName != 'unconnected-(U22-CTRL-Pad2)')")
+  (condition "((A.NetName == '/AUX12_ENABLE' || A.NetName == '/AUX12_NEG' || A.NetName == '/AUX12_POS' || A.NetName == 'unconnected-(U22-PG-Pad3)') && !(B.NetName == '/AUX12_ENABLE' || B.NetName == '/AUX12_NEG' || B.NetName == '/AUX12_POS' || B.NetName == 'unconnected-(U22-PG-Pad3)')) || ((B.NetName == '/AUX12_ENABLE' || B.NetName == '/AUX12_NEG' || B.NetName == '/AUX12_POS' || B.NetName == 'unconnected-(U22-PG-Pad3)') && !(A.NetName == '/AUX12_ENABLE' || A.NetName == '/AUX12_NEG' || A.NetName == '/AUX12_POS' || A.NetName == 'unconnected-(U22-PG-Pad3)'))")
   (constraint clearance (min 8mm))
   (constraint creepage (min 8mm)))
+(rule "U22 adjacent pin escape"
+  (condition "A.insideCourtyard('U22') && B.insideCourtyard('U22') && (((A.NetName == '/AUX12_ENABLE' || A.NetName == '/AUX12_NEG' || A.NetName == '/AUX12_POS' || A.NetName == 'unconnected-(U22-PG-Pad3)') && (B.NetName == '/AUX12_ENABLE' || B.NetName == '/AUX12_NEG' || B.NetName == '/AUX12_POS' || B.NetName == 'unconnected-(U22-PG-Pad3)')) || (!(A.NetName == '/AUX12_ENABLE' || A.NetName == '/AUX12_NEG' || A.NetName == '/AUX12_POS' || A.NetName == 'unconnected-(U22-PG-Pad3)') && !(B.NetName == '/AUX12_ENABLE' || B.NetName == '/AUX12_NEG' || B.NetName == '/AUX12_POS' || B.NetName == 'unconnected-(U22-PG-Pad3)')))")
+  (constraint clearance (min 0.15mm)))

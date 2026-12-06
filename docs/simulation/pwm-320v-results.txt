@@ -1,0 +1,9 @@
+U_H input lag ns 15.811 effective switch lag ns 105.813
+dead time ns [499.9596727412827, 500.1375228369725]
+U_L input lag ns 15.702 effective switch lag ns 105.773
+V_H input lag ns 15.793 effective switch lag ns 105.815
+dead time ns [499.9080588393772, 500.09194116200524]
+V_L input lag ns 15.772 effective switch lag ns 105.723
+W_H input lag ns 15.84 effective switch lag ns 105.84
+dead time ns [500.04100690969426, 499.96437648360734]
+W_L input lag ns 15.881 effective switch lag ns 105.881

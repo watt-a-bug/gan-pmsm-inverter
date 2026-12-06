@@ -1,0 +1,84 @@
+Iteration 2 behavioral PWM timing test, ARMED asserted, precharged bootstrap assumed
+* Matched lines implement ideal transport delay only. No extracted inductance or device capacitances.
+* Assume 6.5 ps/mm, ISO 12ns, AND 3ns, driver 90ns, symmetric on/off, no jumper cable.
+Vbus bus 0 320
+.model sw SW(Ron=.11 Roff=100Meg Vt=1.65 Vh=.001)
+.model rev D(Is=1e-15 Rs=.08 N=2.6)
+Vuh juh 0 pulse(0 3.3 1000n 2n 2n 19998n 50u)
+Euh suh 0 juh 0 2
+Ruh suh auh 50
+Tuh auh 0 inuh 0 z0=50 td=15.651248n
+Rtuh inuh 0 50
+Eguh buh 0 inuh 0 2
+Rguh buh cuh 50
+Tguh cuh 0 guh 0 z0=50 td=90n
+Rluh guh 0 50
+Vul jul 0 pulse(0 3.3 21500n 2n 2n 28998n 50u)
+Eul sul 0 jul 0 2
+Rul sul aul 50
+Tul aul 0 inul 0 z0=50 td=15.531095n
+Rtul inul 0 50
+Egul bul 0 inul 0 2
+Rgul bul cul 50
+Tgul cul 0 gul 0 z0=50 td=90n
+Rlul gul 0 50
+Shu bus phu guh 0 sw
+Slu phu slu gul 0 sw
+Dsu phu bus rev
+Dlu slu phu rev
+Rshu slu 0 .02
+Lu phu loadu 1m
+Rloadu loadu star 10
+Vvh jvh 0 pulse(0 3.3 1300n 2n 2n 24998n 50u)
+Evh svh 0 jvh 0 2
+Rvh svh avh 50
+Tvh avh 0 invh 0 z0=50 td=15.629655n
+Rtvh invh 0 50
+Egvh bvh 0 invh 0 2
+Rgvh bvh cvh 50
+Tgvh cvh 0 gvh 0 z0=50 td=90n
+Rlvh gvh 0 50
+Vvl jvl 0 pulse(0 3.3 26800n 2n 2n 23998n 50u)
+Evl svl 0 jvl 0 2
+Rvl svl avl 50
+Tvl avl 0 invl 0 z0=50 td=15.605624n
+Rtvl invl 0 50
+Egvl bvl 0 invl 0 2
+Rgvl bvl cvl 50
+Tgvl cvl 0 gvl 0 z0=50 td=90n
+Rlvl gvl 0 50
+Shv bus phv gvh 0 sw
+Slv phv slv gvl 0 sw
+Dsv phv bus rev
+Dlv slv phv rev
+Rshv slv 0 .02
+Lv phv loadv 1m
+Rloadv loadv star 10
+Vwh jwh 0 pulse(0 3.3 1600n 2n 2n 29998n 50u)
+Ewh swh 0 jwh 0 2
+Rwh swh awh 50
+Twh awh 0 inwh 0 z0=50 td=15.686939n
+Rtwh inwh 0 50
+Egwh bwh 0 inwh 0 2
+Rgwh bwh cwh 50
+Tgwh cwh 0 gwh 0 z0=50 td=90n
+Rlwh gwh 0 50
+Vwl jwl 0 pulse(0 3.3 32100n 2n 2n 18998n 50u)
+Ewl swl 0 jwl 0 2
+Rwl swl awl 50
+Twl awl 0 inwl 0 z0=50 td=15.740311n
+Rtwl inwl 0 50
+Egwl bwl 0 inwl 0 2
+Rgwl bwl cwl 50
+Tgwl cwl 0 gwl 0 z0=50 td=90n
+Rlwl gwl 0 50
+Shw bus phw gwh 0 sw
+Slw phw slw gwl 0 sw
+Dsw phw bus rev
+Dlw slw phw rev
+Rshw slw 0 .02
+Lw phw loadw 1m
+Rloadw loadw star 10
+Rstar star 0 1G
+.tran 2n 65u 0 2n
+.end
