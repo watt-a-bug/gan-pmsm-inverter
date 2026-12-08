@@ -10,13 +10,13 @@
 		(company "NITHINAADHAV.S")
 	)
 	(lib_symbols
-(symbol "Power_Isolation:R12C2T12/R-CT" (pin_numbers (hide yes)) (pin_names (offset 0.5)) (in_bom yes) (on_board yes)
+(symbol "Power_Isolation:R12C2T12/R-R" (pin_numbers (hide yes)) (pin_names (offset 0.5)) (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 13.97 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "R12C2T12/R-CT" (at 0 11.43 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "R12C2T12/R-R" (at 0 11.43 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "Power_Stage:R12C2T12_SSOP36" (at 0 0 0) (effects (font (size 1.27 1.27))))
     (property "Datasheet" "https://recom-power.com/pdf/Econoline/R12C2T12_R.pdf" (at 0 0 0) (effects (font (size 1.27 1.27))))
-    (symbol "R12C2T12/R-CT_0_1" (rectangle (start -12.7 10.16) (end 12.7 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
-    (symbol "R12C2T12/R-CT_1_1" (pin power_in line (at -15.24 7.62 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 7.62 0) (length 2.54) (hide yes) (name "VIN" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin power_in line (at -15.24 5.08 0) (length 2.54) (name "PGND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))(pin input line (at -15.24 0 0) (length 2.54) (name "CTRL" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin open_collector line (at -15.24 -5.08 0) (length 2.54) (name "PG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin power_out line (at 15.24 7.62 180) (length 2.54) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "28" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 7.62 180) (length 2.54) (hide yes) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "27" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "30" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "36" (effects (font (size 1.27 1.27)))))(pin input line (at 15.24 0 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 0 180) (length 2.54) (hide yes) (name "FB" (effects (font (size 1.27 1.27)))) (number "34" (effects (font (size 1.27 1.27)))))(pin input line (at 15.24 -2.54 180) (length 2.54) (name "FBCOM" (effects (font (size 1.27 1.27)))) (number "35" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 -5.08 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.27 1.27)))))))
+    (symbol "R12C2T12/R-R_0_1" (rectangle (start -12.7 10.16) (end 12.7 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "R12C2T12/R-R_1_1" (pin power_in line (at -15.24 7.62 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 7.62 0) (length 2.54) (hide yes) (name "VIN" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin power_in line (at -15.24 5.08 0) (length 2.54) (name "PGND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 5.08 0) (length 2.54) (hide yes) (name "PGND" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))(pin input line (at -15.24 0 0) (length 2.54) (name "CTRL" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin open_collector line (at -15.24 -5.08 0) (length 2.54) (name "PG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin power_out line (at 15.24 7.62 180) (length 2.54) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "28" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 7.62 180) (length 2.54) (hide yes) (name "VOUT+" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "27" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "30" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 5.08 180) (length 2.54) (hide yes) (name "VOUT-" (effects (font (size 1.27 1.27)))) (number "36" (effects (font (size 1.27 1.27)))))(pin input line (at 15.24 0 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 0 180) (length 2.54) (hide yes) (name "FB" (effects (font (size 1.27 1.27)))) (number "34" (effects (font (size 1.27 1.27)))))(pin input line (at 15.24 -2.54 180) (length 2.54) (name "FBCOM" (effects (font (size 1.27 1.27)))) (number "35" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 -5.08 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.27 1.27)))))))
 (symbol "Power_Isolation:REM2A-1212S" (pin_numbers (hide no)) (pin_names (offset 0.5)) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "REM2A-1212S" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
 (property "Footprint" "Power_Stage:REM2A_DIP16" (at 0 0 0) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://recom-power.com/pdf/Medline_DC-DC/REM2A.pdf" (at 0 0 0) (effects (font (size 1.27 1.27))))
@@ -9887,7 +9887,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "270R"
 			(at 82.042 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9966,7 +9966,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "255R"
 			(at 148.082 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10198,7 +10198,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "180R"
 			(at 214.122 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10589,7 +10589,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 228.346 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11376,7 +11376,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 227.076 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11771,7 +11771,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "270R"
 			(at 215.392 191.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11850,7 +11850,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 93.726 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11929,7 +11929,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "180R"
 			(at 146.812 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12421,7 +12421,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 161.036 193.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12500,7 +12500,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "180R"
 			(at 80.772 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12579,7 +12579,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 94.996 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12658,7 +12658,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF"
+		(property "Value" "3.3nF"
 			(at 159.766 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25597,9 +25597,9 @@
 (label "VDD12" (at 134.62 110.49 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c86054ee-512a-41c9-8d80-cacdb4c794f8"))
 (label "AUX12_NEG" (at 133.35 97.79 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2f1c2ca7-e400-4a8f-9929-55388262f5fc"))
 (label "AUX12_POS" (at 134.62 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ce32bbb8-b831-426a-b093-74d88f8a4210"))
-(symbol (lib_id "Power_Isolation:R12C2T12/R-CT") (at 480.06 78.74 0) (unit 1) (in_bom yes) (on_board yes) (uuid "590e6500-e2d7-491b-9300-a0efe002492a")
+(symbol (lib_id "Power_Isolation:R12C2T12/R-R") (at 480.06 78.74 0) (unit 1) (in_bom yes) (on_board yes) (uuid "590e6500-e2d7-491b-9300-a0efe002492a")
     (property "Reference" "U22" (at 480.06 64.77 0)  (effects (font (size 1.27 1.27))))
-    (property "Value" "R12C2T12/R-CT" (at 480.06 67.31 0)  (effects (font (size 1.27 1.27))))
+    (property "Value" "R12C2T12/R-R" (at 480.06 67.31 0)  (effects (font (size 1.27 1.27))))
     (property "Footprint" "Power_Stage:R12C2T12_SSOP36" (at 480.06 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://recom-power.com/pdf/Econoline/R12C2T12_R.pdf" (at 480.06 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
     (instances (project "Iteration_2" (path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8" (reference "U22") (unit 1)))))
 (text "ISOLATED 12 V AUXILIARY SUPPLY" (at 488.95 54.61 0) (effects (font (size 2 2))) (uuid "4f9ceb4b-a307-4c59-8179-73ed1c566ad6"))
@@ -25719,4 +25719,491 @@
 (label "AUX12_FB" (at 640.0800 91.4400 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1dd7fffe-3179-4f94-b52b-28552db07ea8"))
 (wire (pts (xy 640.0800 101.6000) (xy 640.0800 104.1400)) (stroke (width 0) (type default)) (uuid "d3ec19f7-1530-4144-8d5d-5ea45bfca75c"))
 (label "PWR_GND" (at 640.0800 104.1400 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0d868a7e-2188-498d-a7cf-b84b40e5acc4"))
+
+	(symbol
+		(lib_id "Device:C")
+		(at 71.12 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9538c2b5-00b7-4bb5-bc1c-4eac7f098fe2")
+		(property "Reference" "C107"
+			(at 73.66 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF 50V C0G"
+			(at 73.66 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 71.12 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 71.12 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d6f1c586-4386-4c3e-bdfa-acc553c61922")
+		)
+		(pin "1"
+			(uuid "6e910d98-b57d-49a8-b6fa-71273d4ebc8e")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "C107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 71.12 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3abfa2f4-62c0-4633-9b28-f64ba4dcf4e3")
+		(property "Reference" "R105"
+			(at 73.66 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8R"
+			(at 73.66 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Power_Stage:R_0201_0603Metric_0.24mm_gap"
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "411baf81-918a-4cf6-8954-44294a927ba9")
+		)
+		(pin "2"
+			(uuid "af8ba21e-b905-46d2-b68a-de26b7bad9d7")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 69.85 182.88) (xy 69.85 181.61)) (stroke (width 0) (type default)) (uuid "dacbc2ea-af85-4d60-97ef-ce2bb5a4c3ae"))
+	(wire (pts (xy 69.85 181.61) (xy 71.12 181.61)) (stroke (width 0) (type default)) (uuid "83fb1733-af1e-44d9-896e-63aa3c5a7a1e"))
+	(wire (pts (xy 71.12 173.99) (xy 71.12 172.72)) (stroke (width 0) (type default)) (uuid "40229d8c-67b1-4d8f-80e2-8ca09084c0ef"))
+	(label "SL_U" (at 71.12 165.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "01eab1b4-2e13-47da-b377-17b10c8215a9"))
+	(symbol
+		(lib_id "Device:C")
+		(at 137.16 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c2154fc-761d-4f35-9961-c6128e435083")
+		(property "Reference" "C108"
+			(at 139.7 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF 50V C0G"
+			(at 139.7 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 137.16 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0dd00f5f-eb30-4557-aa39-18f3eb9d36ac")
+		)
+		(pin "1"
+			(uuid "ca017fca-9f27-4280-aeaf-f9f48a0c9cc8")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "C108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9cf9876f-b146-4636-a8c1-6e4c6318445f")
+		(property "Reference" "R106"
+			(at 139.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8R"
+			(at 139.7 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Power_Stage:R_0201_0603Metric_0.24mm_gap"
+			(at 137.16 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 137.16 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bd6cb67-ddc3-4230-8cb0-aa7ccf5afaca")
+		)
+		(pin "2"
+			(uuid "8911d11a-396d-4c69-bfb0-23750161ba8e")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "R106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 135.89 186.69) (xy 135.89 185.42)) (stroke (width 0) (type default)) (uuid "fee4cfad-5d1f-4d36-88dc-dd0dfef221f1"))
+	(wire (pts (xy 135.89 185.42) (xy 137.16 185.42)) (stroke (width 0) (type default)) (uuid "ff484d93-e15b-48be-8721-d3b6f7ed7d0f"))
+	(wire (pts (xy 137.16 177.8) (xy 137.16 176.53)) (stroke (width 0) (type default)) (uuid "4fc3d82c-06e5-430d-bf30-f3ad1d068c68"))
+	(label "SL_V" (at 137.16 168.91 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b4156828-f69b-4b53-9675-f6ec03a73c88"))
+	(symbol
+		(lib_id "Device:C")
+		(at 204.47 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77e79d07-8868-46aa-b78e-59bb108f6f3a")
+		(property "Reference" "C109"
+			(at 207.01 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF 50V C0G"
+			(at 207.01 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 204.47 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 204.47 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d429fe1b-f9d9-4b85-9678-5e8860703b1b")
+		)
+		(pin "1"
+			(uuid "ccbda493-64d0-4dea-9106-f5f249d69a65")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "C109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 204.47 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7e99019-963f-4b1d-ba1f-fe761dc54112")
+		(property "Reference" "R107"
+			(at 207.01 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8R"
+			(at 207.01 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Power_Stage:R_0201_0603Metric_0.24mm_gap"
+			(at 204.47 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 204.47 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6aff8e5-2330-4e60-bb4d-112058d8ddbb")
+		)
+		(pin "2"
+			(uuid "a0092fa7-f724-4ca9-a31b-46fcd1ebe96e")
+		)
+		(instances
+			(project "Iteration_2"
+				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
+					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 203.2 184.15) (xy 203.2 182.88)) (stroke (width 0) (type default)) (uuid "bd0af522-b3e5-4f74-b13e-abdc64638188"))
+	(wire (pts (xy 203.2 182.88) (xy 204.47 182.88)) (stroke (width 0) (type default)) (uuid "04dc331d-4589-4b21-a360-9e1944e3928a"))
+	(wire (pts (xy 204.47 175.26) (xy 204.47 173.99)) (stroke (width 0) (type default)) (uuid "cbe86c66-5f28-417f-b8b1-3039655108b2"))
+	(label "SL_W" (at 204.47 166.37 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b3a30712-0137-43a7-a4a5-02588c4078ef"))
 )

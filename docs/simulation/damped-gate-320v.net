@@ -1,0 +1,47 @@
+Iteration 2 separate gate and return routing trial
+.param runid=1
+.param caseid={if(runid<18.5,runid,runid-18)}
+.param phase_source_scale={if(caseid<6.5,0.8300741,if(caseid<12.5,0.8300741,0.8300741))}
+.param load_scale={if(runid<18.5,1,2.609223)}
+.LIB "IGI60L1111B1M.lib"
+Vsupply supply 0 320
+Rsupply supply bulk .1
+Cbulk bulk 0 100u
+Lfeed bulk local 30n
+Rdec local cap .03
+Ldec cap cap2 1n
+Cdec cap2 0 100n
+Ldrain local sense_d {if(caseid<1.5,8n,if(caseid<2.5,1n,if(caseid<3.5,3n,if(caseid<4.5,8n,if(caseid<5.5,1n,if(caseid<6.5,3n,if(caseid<7.5,8n,if(caseid<8.5,1n,if(caseid<9.5,3n,if(caseid<10.5,8n,if(caseid<11.5,1n,if(caseid<12.5,3n,if(caseid<13.5,8n,if(caseid<14.5,1n,if(caseid<15.5,3n,if(caseid<16.5,8n,if(caseid<17.5,1n,3n)))))))))))))))))}
+Vdrain sense_d dh 0
+Lsource sense_s shunt {phase_source_scale*(if(caseid<1.5,5n,if(caseid<2.5,0.5n,if(caseid<3.5,2n,if(caseid<4.5,5n,if(caseid<5.5,0.5n,if(caseid<6.5,2n,if(caseid<7.5,5n,if(caseid<8.5,0.5n,if(caseid<9.5,2n,if(caseid<10.5,5n,if(caseid<11.5,0.5n,if(caseid<12.5,2n,if(caseid<13.5,5n,if(caseid<14.5,0.5n,if(caseid<15.5,2n,if(caseid<16.5,5n,if(caseid<17.5,0.5n,2n))))))))))))))))))}
+Vsource sl sense_s 0
+Rshunt shunt 0 .020
+Vdd vdd 0 12
+Cboot vb sw 1u
+Iload sw 0 PWL(0 0 0.5u 0 1.5u {load_scale*if(caseid<1.5,2,if(caseid<2.5,2,if(caseid<3.5,2,if(caseid<4.5,-2,if(caseid<5.5,-2,if(caseid<6.5,-2,if(caseid<7.5,2,if(caseid<8.5,2,if(caseid<9.5,2,if(caseid<10.5,-2,if(caseid<11.5,-2,if(caseid<12.5,-2,if(caseid<13.5,2,if(caseid<14.5,2,if(caseid<15.5,2,-2)))))))))))))))} 8u {load_scale*if(caseid<1.5,2,if(caseid<2.5,2,if(caseid<3.5,2,if(caseid<4.5,-2,if(caseid<5.5,-2,if(caseid<6.5,-2,if(caseid<7.5,2,if(caseid<8.5,2,if(caseid<9.5,2,if(caseid<10.5,-2,if(caseid<11.5,-2,if(caseid<12.5,-2,if(caseid<13.5,2,if(caseid<14.5,2,if(caseid<15.5,2,-2)))))))))))))))})
+Xgan outh gh sw vb dh vdd inh inl outl gl sl 0 IGI60L1111B1M
+Louth outh splith {if(caseid<1.5,6.22500n,if(caseid<2.5,1.55625n,if(caseid<3.5,3.11250n,if(caseid<4.5,6.22500n,if(caseid<5.5,1.55625n,if(caseid<6.5,3.11250n,if(caseid<7.5,6.70100n,if(caseid<8.5,1.67525n,if(caseid<9.5,3.35050n,if(caseid<10.5,6.70100n,if(caseid<11.5,1.67525n,if(caseid<12.5,3.35050n,if(caseid<13.5,6.95100n,if(caseid<14.5,1.73775n,if(caseid<15.5,3.47550n,if(caseid<16.5,6.95100n,if(caseid<17.5,1.73775n,3.47550n)))))))))))))))))}
+Lgateh joinh gh {if(caseid<1.5,3.48100n,if(caseid<2.5,0.87025n,if(caseid<3.5,1.74050n,if(caseid<4.5,3.48100n,if(caseid<5.5,0.87025n,if(caseid<6.5,1.74050n,if(caseid<7.5,3.23100n,if(caseid<8.5,0.80775n,if(caseid<9.5,1.61550n,if(caseid<10.5,3.23100n,if(caseid<11.5,0.80775n,if(caseid<12.5,1.61550n,if(caseid<13.5,3.48100n,if(caseid<14.5,0.87025n,if(caseid<15.5,1.74050n,if(caseid<16.5,3.48100n,if(caseid<17.5,0.87025n,1.74050n)))))))))))))))))}
+Vinh inh 0 PWL(0 0 {if(caseid<1.5,3515.6512n,if(caseid<2.5,3515.6512n,if(caseid<3.5,3515.6512n,if(caseid<4.5,3515.6512n,if(caseid<5.5,3515.6512n,if(caseid<6.5,3515.6512n,if(caseid<7.5,3515.6297n,if(caseid<8.5,3515.6297n,if(caseid<9.5,3515.6297n,if(caseid<10.5,3515.6297n,if(caseid<11.5,3515.6297n,if(caseid<12.5,3515.6297n,3515.6869n))))))))))))} 0 {if(caseid<1.5,3517.6512n,if(caseid<2.5,3517.6512n,if(caseid<3.5,3517.6512n,if(caseid<4.5,3517.6512n,if(caseid<5.5,3517.6512n,if(caseid<6.5,3517.6512n,if(caseid<7.5,3517.6297n,if(caseid<8.5,3517.6297n,if(caseid<9.5,3517.6297n,if(caseid<10.5,3517.6297n,if(caseid<11.5,3517.6297n,if(caseid<12.5,3517.6297n,3517.6869n))))))))))))} 3.3 {if(caseid<1.5,6015.6512n,if(caseid<2.5,6015.6512n,if(caseid<3.5,6015.6512n,if(caseid<4.5,6015.6512n,if(caseid<5.5,6015.6512n,if(caseid<6.5,6015.6512n,if(caseid<7.5,6015.6297n,if(caseid<8.5,6015.6297n,if(caseid<9.5,6015.6297n,if(caseid<10.5,6015.6297n,if(caseid<11.5,6015.6297n,if(caseid<12.5,6015.6297n,6015.6869n))))))))))))} 3.3 {if(caseid<1.5,6017.6512n,if(caseid<2.5,6017.6512n,if(caseid<3.5,6017.6512n,if(caseid<4.5,6017.6512n,if(caseid<5.5,6017.6512n,if(caseid<6.5,6017.6512n,if(caseid<7.5,6017.6297n,if(caseid<8.5,6017.6297n,if(caseid<9.5,6017.6297n,if(caseid<10.5,6017.6297n,if(caseid<11.5,6017.6297n,if(caseid<12.5,6017.6297n,6017.6869n))))))))))))} 0)
+Ldch splith dch {if(caseid<6.5,0.9537198,if(caseid<12.5,0.8938415,0.9025278))*(if(caseid<1.5,6.97500n,if(caseid<2.5,1.74375n,if(caseid<3.5,3.48750n,if(caseid<4.5,6.97500n,if(caseid<5.5,1.74375n,if(caseid<6.5,3.48750n,if(caseid<7.5,5.23400n,if(caseid<8.5,1.30850n,if(caseid<9.5,2.61700n,if(caseid<10.5,5.23400n,if(caseid<11.5,1.30850n,if(caseid<12.5,2.61700n,if(caseid<13.5,5.23400n,if(caseid<14.5,1.30850n,if(caseid<15.5,2.61700n,if(caseid<16.5,5.23400n,if(caseid<17.5,1.30850n,2.61700n))))))))))))))))))}
+Rdch dch joinh 2.7k
+Lach splith ach {if(caseid<6.5,0.9657209,if(caseid<12.5,0.8632989,0.8756854))*(if(caseid<1.5,2.31300n,if(caseid<2.5,0.57825n,if(caseid<3.5,1.15650n,if(caseid<4.5,2.31300n,if(caseid<5.5,0.57825n,if(caseid<6.5,1.15650n,if(caseid<7.5,1.78700n,if(caseid<8.5,0.44675n,if(caseid<9.5,0.89350n,if(caseid<10.5,1.78700n,if(caseid<11.5,0.44675n,if(caseid<12.5,0.89350n,if(caseid<13.5,1.78700n,if(caseid<14.5,0.44675n,if(caseid<15.5,0.89350n,if(caseid<16.5,1.78700n,if(caseid<17.5,0.44675n,0.89350n))))))))))))))))))}
+Rach ach rch 180
+Cach rch joinh 3.3n
+Loutl outl splitl {if(caseid<1.5,3.83200n,if(caseid<2.5,0.95800n,if(caseid<3.5,1.91600n,if(caseid<4.5,3.83200n,if(caseid<5.5,0.95800n,if(caseid<6.5,1.91600n,if(caseid<7.5,3.79200n,if(caseid<8.5,0.94800n,if(caseid<9.5,1.89600n,if(caseid<10.5,3.79200n,if(caseid<11.5,0.94800n,if(caseid<12.5,1.89600n,if(caseid<13.5,3.61100n,if(caseid<14.5,0.90275n,if(caseid<15.5,1.80550n,if(caseid<16.5,3.61100n,if(caseid<17.5,0.90275n,1.80550n)))))))))))))))))}
+Lgatel joinl gl {if(caseid<1.5,2.09500n,if(caseid<2.5,0.52375n,if(caseid<3.5,1.04750n,if(caseid<4.5,2.09500n,if(caseid<5.5,0.52375n,if(caseid<6.5,1.04750n,if(caseid<7.5,2.11500n,if(caseid<8.5,0.52875n,if(caseid<9.5,1.05750n,if(caseid<10.5,2.11500n,if(caseid<11.5,0.52875n,if(caseid<12.5,1.05750n,if(caseid<13.5,1.97700n,if(caseid<14.5,0.49425n,if(caseid<15.5,0.98850n,if(caseid<16.5,1.97700n,if(caseid<17.5,0.49425n,0.98850n)))))))))))))))))}
+Vinl inl 0 PWL(0 3.3 {if(caseid<1.5,3015.5311n,if(caseid<2.5,3015.5311n,if(caseid<3.5,3015.5311n,if(caseid<4.5,3015.5311n,if(caseid<5.5,3015.5311n,if(caseid<6.5,3015.5311n,if(caseid<7.5,3015.6056n,if(caseid<8.5,3015.6056n,if(caseid<9.5,3015.6056n,if(caseid<10.5,3015.6056n,if(caseid<11.5,3015.6056n,if(caseid<12.5,3015.6056n,3015.7403n))))))))))))} 3.3 {if(caseid<1.5,3017.5311n,if(caseid<2.5,3017.5311n,if(caseid<3.5,3017.5311n,if(caseid<4.5,3017.5311n,if(caseid<5.5,3017.5311n,if(caseid<6.5,3017.5311n,if(caseid<7.5,3017.6056n,if(caseid<8.5,3017.6056n,if(caseid<9.5,3017.6056n,if(caseid<10.5,3017.6056n,if(caseid<11.5,3017.6056n,if(caseid<12.5,3017.6056n,3017.7403n))))))))))))} 0 {if(caseid<1.5,6515.5311n,if(caseid<2.5,6515.5311n,if(caseid<3.5,6515.5311n,if(caseid<4.5,6515.5311n,if(caseid<5.5,6515.5311n,if(caseid<6.5,6515.5311n,if(caseid<7.5,6515.6056n,if(caseid<8.5,6515.6056n,if(caseid<9.5,6515.6056n,if(caseid<10.5,6515.6056n,if(caseid<11.5,6515.6056n,if(caseid<12.5,6515.6056n,6515.7403n))))))))))))} 0 {if(caseid<1.5,6517.5311n,if(caseid<2.5,6517.5311n,if(caseid<3.5,6517.5311n,if(caseid<4.5,6517.5311n,if(caseid<5.5,6517.5311n,if(caseid<6.5,6517.5311n,if(caseid<7.5,6517.6056n,if(caseid<8.5,6517.6056n,if(caseid<9.5,6517.6056n,if(caseid<10.5,6517.6056n,if(caseid<11.5,6517.6056n,if(caseid<12.5,6517.6056n,6517.7403n))))))))))))} 3.3)
+Ldcl splitl dcl 0.000001n
+Rdcl dcl joinl 2.7k
+Lacl splitl acl {if(caseid<6.5,0.9246377,if(caseid<12.5,0.9190598,0.9466963))*(if(caseid<1.5,7.87300n,if(caseid<2.5,1.96825n,if(caseid<3.5,3.93650n,if(caseid<4.5,7.87300n,if(caseid<5.5,1.96825n,if(caseid<6.5,3.93650n,if(caseid<7.5,6.94200n,if(caseid<8.5,1.73550n,if(caseid<9.5,3.47100n,if(caseid<10.5,6.94200n,if(caseid<11.5,1.73550n,if(caseid<12.5,3.47100n,if(caseid<13.5,7.01900n,if(caseid<14.5,1.75475n,if(caseid<15.5,3.50950n,if(caseid<16.5,7.01900n,if(caseid<17.5,1.75475n,3.50950n))))))))))))))))))}
+Racl acl rcl 180
+Cacl rcl joinl 3.3n
+Cpadl gl capgl 680p
+Lpadl capgl capsl 3n
+Rpadl capsl sl 2.2
+.options method=gear spsolver=ksparse
+.step param runid 1 36 1
+.tran 0.5n 7.5u 0 0.5n
+.options keepall noraw
+.print tran V(inh) V(inl) V(gh,sw) V(Xgan.XM1.X1.GG,Xgan.XM1.X1.SX1) V(sw) V(gl,sl) V(Xgan.XM2.X1.GG,Xgan.XM2.X1.SX1) V(sl) V(dh) I(Vdrain) I(Vsource) I(Xgan.XM1.X1.VS_CHAN) I(Xgan.XM2.X1.VS_CHAN)
+.end

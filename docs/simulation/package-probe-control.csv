@@ -1,0 +1,3 @@
+spot,case,phase,load_A,drive_R_ohm,dc_branch_nH,ls_pin_Vgs_peak_V,t_peak_ns,ls_die_Vgs_peak_V,ls_die_Vgs_at_pin_peak_V,forward_overlap_A,device_Vds_peak_V,switch_node_peak_V
+1,7,V,2,252.45,0.000001,50.610280377,3613.7,-1.963503,-3.761419768,6.414386e-09,326.472980061,320.71925611
+2,7,V,2,257.55,0.000001,46.687589975,3613.8500000000004,-1.981376301,-3.767223724,6.41439e-09,326.47306937,320.71945083

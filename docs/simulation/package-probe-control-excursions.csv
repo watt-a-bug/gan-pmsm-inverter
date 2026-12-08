@@ -1,0 +1,3 @@
+spot,pin_samples_at_or_above_0p9V,longest_span_between_samples_ps,die_off_Vgs_peak_V,pin_minus_gl_minus_sl_error_V
+1,2,50.00000000010964,-1.963503,6.999997026468918e-09
+2,2,49.99999999968612,-1.981376301,5.000003966415534e-09

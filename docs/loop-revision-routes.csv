@@ -1,0 +1,16 @@
+phase,path,before_mm,after_mm
+U,SL to shunt power branch,4.926,4.089
+V,SL to shunt power branch,4.926,4.089
+W,SL to shunt power branch,4.926,4.089
+U,transient gate H,12.019,11.607
+U,DC gate H,16.681,15.909
+U,transient gate L,13.8,12.76
+U,DC gate L,5.927,5.155
+V,transient gate H,11.719,10.117
+V,DC gate H,15.166,13.556
+V,transient gate L,12.849,11.809
+V,DC gate L,5.905,5.091
+W,transient gate H,12.219,10.7
+W,DC gate H,15.666,14.139
+W,transient gate L,12.607,11.935
+W,DC gate L,5.588,5.113
