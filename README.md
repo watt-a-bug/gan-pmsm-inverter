@@ -31,3 +31,8 @@ KiCad 10.0.4 reported zero ERC or DRC violations, unconnected items, or schemati
 **320 V DC release status: pending.** RECOM specifies 250 VAC continuous working isolation and a 5 kVAC one-minute withstand test. The public datasheet does not establish the module's continuous DC working rating for the maximum voltage across this barrier. Before release, obtain RECOM's part-specific DC working-voltage and surge limits or qualify a replacement with explicit DC ratings. Confirm the maximum barrier voltage and required spacing for the grounding, environment, and impulse conditions of the drive. Hardware verification is pending.
 
 [RECOM REM2A datasheet](https://recom-power.com/pdf/Medline_DC-DC/REM2A.pdf#page=5) · [IEC 61800-5-1 drive safety scope](https://webstore.iec.ch/en/publication/62103)
+
+## Iteration 6 engineering prototype
+
+[Open the complete KiCad project folder](Iteration_6) or read the [325 V simulation results and release hold](README-Iteration-6.md).
+

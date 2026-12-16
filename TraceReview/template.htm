@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iteration REVISION · Copper audit</title>
+<style>
+body{font:15px/1.5 system-ui;background:#eef3f4;color:#182d3a;max-width:1440px;margin:auto;padding:2%}h1{margin:0;font-size:32px}h2{font-size:18px;margin:0 0 10px}section{background:white;border-radius:10px;padding:18px;margin:14px 0}strong,a{color:#06675c}b{color:#973d1c}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px}th,td{padding:7px;text-align:right;border-bottom:1px solid #dde6ea}td:first-child,th:first-child{text-align:left}th{background:#1d3846;color:white;position:sticky;top:0}tbody tr:hover{background:#def1ef}.scroll{overflow:auto;max-height:70vh}input,select,button{font:inherit;padding:6px;border:1px solid #abbfc8;border-radius:5px;margin:4px}button{cursor:pointer}small,code{overflow-wrap:anywhere}p{margin:8px 0}.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+</style>
+<strong>POWER ELECTRONICS &nbsp; / &nbsp; ITERATION REVISION</strong><h1>5 A copper audit</h1>
+<p id="counts"></p>
+<section><h2>Fabrication status &nbsp; · &nbsp; <b>Hold for thermal and insulation review</b></h2>
+<p>The same 5 A RMS stress is applied independently to each segment and via. Logic lines and gate links normally carry different currents. Never sum all the row losses or drive 5 A through signal pins. Actual branch currents require the circuit waveforms.</p>
+<div class=row><label>Finished trace copper <select id="cu"><option>18</option><option selected>35</option><option>70</option></select> µm</label>
+<label>Via wall <select id="wall"><option>15</option><option selected>20</option><option>25</option></select> µm</label>
+<label>Assumed copper temperature <select id="temp"><option>20</option><option>60</option><option>100</option></select> °C</label><button id="reset">Reset assumptions</button></div></section>
+<section><h2>Phase copper from module to terminal</h2><div class=scroll><table><thead><tr><th>Leg</th><th>Switch trunk mm</th><th>Motor mm</th><th>Motor vias</th><th>Trace mΩ</th><th>Via group mΩ</th><th>Drop mV</th><th>Loss mW</th></tr></thead><tbody id="phase"></tbody></table></div>
+<p>Centerline estimate for wide traces only. U and W include one group of parallel motor vias, assuming equal sharing. V stays on the front. The sensor, contacts, pads and current spreading are excluded. W deserves the first voltage drop and thermal measurement.</p>
+<p id="viaNotes"></p><p>The 2.8 mm shunt trunk and 2.6 mm return serve each leg. The 0.254 mm shunt resistor sense tap is separate. Verify the 0.30 mm pad collector against the exposed land geometry. The 0.28 mm bootstrap connection serves pin 22. The DC bus uses pours and short 1.65 mm front fanouts. Measure the narrowest filled plane sections and return paths separately.</p></section>
+<section><h2>Individual copper elements</h2>
+<div class=row><input id="query" placeholder="Net, UUID or layer" aria-label="Search"><select id="role" aria-label="Role"><option value="">All roles</option></select><select id="type" aria-label="Type"><option value="">All types</option><option>Traces</option><option>Vias</option></select><select id="sort" aria-label="Sort"><option>Net order</option><option>Highest loss</option><option>Highest current density</option></select><strong id="shown"></strong></div>
+<div class=scroll><table><thead><tr><th>Net</th><th>Role</th><th>Layer</th><th>Width / Ø</th><th>Hole</th><th>Length</th><th>A/mm²</th><th>mΩ</th><th>mV</th><th>mW</th><th>Start X, Y</th><th>End X, Y</th><th>KiCad UUID</th></tr></thead><tbody id="data"></tbody></table></div>
+<small>All dimensions are in mm. Via width denotes outer land diameter. Each via row assumes the entire 5 A through one full barrel.</small></section>
+<section><h2>Method and limits</h2>
+<p>KiCad geometry gives centerline length L. Trace area A equals width times finished thickness. Barrel area equals πt(d + t), treating d as the finished hole and t as wall thickness. Confirm the fabricator's drill convention. Using L and A in mm and mm², R in mΩ equals 0.01724 × [1 + 0.00393 × (T − 20)] × L/A. Drop equals 5R mV, Joule loss equals 25R mW and current density equals 5/A.</p>
+<p>These are DC resistance estimates with assumed material properties. Temperature is an input. No thermal solver, edge effects, plane currents, barrelling tolerances, switching proximity effects, fault pulses or allowable junction temperature are included. Obtain the finished stackup and plating, then evaluate temperature rise and measure under maximum RMS load and ambient conditions. A clean connectivity report cannot certify ampacity.</p>
+<p><a href="https://www.copper.org/publications/pub_list/pdf/7014.pdf#page=71">IACS copper resistivity</a> · <a href="https://www.ipc.org/TOC/IPC-2152.pdf#page=5">IPC-2152 scope</a></p><small id="hash"></small></section>
+<script>
+const src=PAYLOAD, $=id=>document.getElementById(id), rows=src.rows, sum=(r,f)=>r.reduce((s,x)=>s+f(x),0), fmt=x=>x.toFixed(4), table=r=>'<tr>'+r.map(t=>'<td>'+String(t).replaceAll('&','&amp;').replaceAll('<','&lt;')+'</td>').join('')+'</tr>'
+$('counts').textContent=src.segments+' segments   •   '+src.vias+' vias   •   '+src.thickness+' mm board   •   5 A RMS stress screen'
+$('hash').textContent=src.board+'  SHA-256 '+src.sha256
+for(const s of [...new Set(rows.map(x=>x.role))].sort())$('role').add(new Option(s,s))
+function show(){
+const t=+$('wall').value/1000, rho=.01724*(1+.00393*($('temp').value-20))
+for(const x of rows){let a=x.h?Math.PI*t*(x.h+t):x.w*$('cu').value/1000;x.r=rho*x.length/a;x.j=5/a}
+$('phase').innerHTML=['U','V','W'].map(h=>{
+const sw=rows.filter(x=>x.role=='Switch trunk'&&x.net.endsWith('PHASE_'+h+'_SW')), m=rows.filter(x=>x.net.endsWith('MOTOR_'+h)), mt=m.filter(x=>!x.h),v=m.filter(x=>x.h),r=sum(sw.concat(mt),x=>x.r),rv=v.length?1/sum(v,x=>1/x.r):0
+return table([h,fmt(sum(sw,x=>x.length)),fmt(sum(mt,x=>x.length)),v.length,fmt(r),fmt(rv),fmt((r+rv)*5),fmt((r+rv)*25)])}).join('')
+$('viaNotes').textContent=['DC bus','Shunt return'].map(s=>{let v=rows.filter(x=>x.h&&x.role==s);return s+' has '+v.length+' vias across three stages. With three identical vias per stage and ideal sharing, each carries 1.67 A and the full-length group estimate is '+fmt(v[0].r*25/3)+' mW.'}).join(' ')
+let a=rows.filter(x=>(!$('role').value||x.role==$('role').value)&&(!$('type').value||Boolean(x.h)==($('type').value=='Vias'))&&[x.net,x.layer,x.uuid].join(' ').toLowerCase().includes($('query').value.toLowerCase()))
+if($('sort').selectedIndex)a.sort((x,y)=>$('sort').selectedIndex==1?y.r-x.r:y.j-x.j)
+$('shown').textContent=a.length+' of '+rows.length
+$('data').innerHTML=a.map(x=>table([x.net,x.role,x.layer,x.w,x.h||'–',fmt(x.length),fmt(x.j),fmt(x.r),fmt(5*x.r),fmt(25*x.r),x.a.join(', '),x.h?'–':x.b.join(', '),x.uuid])).join('')
+}
+document.querySelectorAll('select,input').forEach(x=>x.oninput=show)
+$('reset').onclick=()=>{$('cu').value='35';$('wall').value='20';$('temp').value='20';show()};show()
+</script></html>
