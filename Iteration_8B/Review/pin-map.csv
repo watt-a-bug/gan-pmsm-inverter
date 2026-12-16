@@ -1,0 +1,577 @@
+﻿Ref,Pin,Net,Class
+C43,1,/DC bus and auxiliary supplies/AUX12_IN,Default
+C44,1,/DC bus and auxiliary supplies/AUX12_IN,Default
+C45,1,/DC bus and auxiliary supplies/AUX12_IN,Default
+J21,2,/DC bus and auxiliary supplies/AUX12_IN,Default
+R61,1,/DC bus and auxiliary supplies/AUX12_IN,Default
+U22,6,/DC bus and auxiliary supplies/AUX12_IN,Default
+U22,7,/DC bus and auxiliary supplies/AUX12_IN,Default
+C43,2,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+C44,2,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+C45,2,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+J21,1,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+R62,2,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,1,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,10,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,11,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,12,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,13,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,14,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,15,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,16,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,17,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,18,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,2,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,5,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,8,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+U22,9,/DC bus and auxiliary supplies/AUX12_RETURN,Default
+R61,2,/DC bus and auxiliary supplies/AUX_EN,Default
+R62,1,/DC bus and auxiliary supplies/AUX_EN,Default
+U22,4,/DC bus and auxiliary supplies/AUX_EN,Default
+C48,1,/DC bus and auxiliary supplies/BIAS_FB,Default
+R63,2,/DC bus and auxiliary supplies/BIAS_FB,Default
+R64,1,/DC bus and auxiliary supplies/BIAS_FB,Default
+U22,33,/DC bus and auxiliary supplies/BIAS_FB,Default
+U22,34,/DC bus and auxiliary supplies/BIAS_FB,Default
+R65,2,/DC bus and auxiliary supplies/BLEED_A,"POWER_AC,Default"
+R66,1,/DC bus and auxiliary supplies/BLEED_A,"POWER_AC,Default"
+R66,2,/DC bus and auxiliary supplies/BLEED_B,"POWER_AC,Default"
+R67,1,/DC bus and auxiliary supplies/BLEED_B,"POWER_AC,Default"
+R67,2,/DC bus and auxiliary supplies/BLEED_C,"POWER_AC,Default"
+R68,1,/DC bus and auxiliary supplies/BLEED_C,"POWER_AC,Default"
+J7,1,/Hall current sensors and motor output/HALL_U_CURRENT,"CONTROLLER,Default"
+U4,6,/Hall current sensors and motor output/HALL_U_CURRENT,"CONTROLLER,Default"
+R34,2,/Hall current sensors and motor output/HALL_U_THRESHOLD,"CONTROLLER,Default"
+R35,1,/Hall current sensors and motor output/HALL_U_THRESHOLD,"CONTROLLER,Default"
+U4,9,/Hall current sensors and motor output/HALL_U_THRESHOLD,"CONTROLLER,Default"
+J8,1,/Hall current sensors and motor output/HALL_V_CURRENT,"CONTROLLER,Default"
+U5,6,/Hall current sensors and motor output/HALL_V_CURRENT,"CONTROLLER,Default"
+R36,2,/Hall current sensors and motor output/HALL_V_THRESHOLD,"CONTROLLER,Default"
+R37,1,/Hall current sensors and motor output/HALL_V_THRESHOLD,"CONTROLLER,Default"
+U5,9,/Hall current sensors and motor output/HALL_V_THRESHOLD,"CONTROLLER,Default"
+J9,1,/Hall current sensors and motor output/HALL_W_CURRENT,"CONTROLLER,Default"
+U6,6,/Hall current sensors and motor output/HALL_W_CURRENT,"CONTROLLER,Default"
+R38,2,/Hall current sensors and motor output/HALL_W_THRESHOLD,"CONTROLLER,Default"
+R39,1,/Hall current sensors and motor output/HALL_W_THRESHOLD,"CONTROLLER,Default"
+U6,9,/Hall current sensors and motor output/HALL_W_THRESHOLD,"CONTROLLER,Default"
+J32,1,/Hall current sensors and motor output/MOTOR_U,"POWER_AC,Default"
+U4,2,/Hall current sensors and motor output/MOTOR_U,"POWER_AC,Default"
+J32,2,/Hall current sensors and motor output/MOTOR_V,"POWER_AC,Default"
+U5,2,/Hall current sensors and motor output/MOTOR_V,"POWER_AC,Default"
+J32,3,/Hall current sensors and motor output/MOTOR_W,"POWER_AC,Default"
+U6,2,/Hall current sensors and motor output/MOTOR_W,"POWER_AC,Default"
+J1,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,"CONTROLLER,Default"
+RN1,2,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,"CONTROLLER,Default"
+U23,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,"CONTROLLER,Default"
+U24,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,"CONTROLLER,Default"
+J2,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,"CONTROLLER,Default"
+RN1,3,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,"CONTROLLER,Default"
+U23,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,"CONTROLLER,Default"
+U24,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,"CONTROLLER,Default"
+J3,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,"CONTROLLER,Default"
+RN1,4,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,"CONTROLLER,Default"
+U25,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,"CONTROLLER,Default"
+U26,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,"CONTROLLER,Default"
+J4,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,"CONTROLLER,Default"
+RN1,5,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,"CONTROLLER,Default"
+U25,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,"CONTROLLER,Default"
+U26,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,"CONTROLLER,Default"
+J5,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,"CONTROLLER,Default"
+RN1,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,"CONTROLLER,Default"
+U27,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,"CONTROLLER,Default"
+U28,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,"CONTROLLER,Default"
+J6,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,"CONTROLLER,Default"
+RN1,7,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,"CONTROLLER,Default"
+U27,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,"CONTROLLER,Default"
+U28,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,"CONTROLLER,Default"
+U23,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_H,"CONTROLLER,Default"
+U7,2,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_H,"CONTROLLER,Default"
+U24,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_L,"CONTROLLER,Default"
+U7,3,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_L,"CONTROLLER,Default"
+U25,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_H,"CONTROLLER,Default"
+U7,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_H,"CONTROLLER,Default"
+U26,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_L,"CONTROLLER,Default"
+U7,5,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_L,"CONTROLLER,Default"
+U27,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_H,"CONTROLLER,Default"
+U7,6,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_H,"CONTROLLER,Default"
+U28,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_L,"CONTROLLER,Default"
+U7,7,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_L,"CONTROLLER,Default"
+C3,2,/Phase U GaN half-bridge/U_BOOT,Default
+U1,23,/Phase U GaN half-bridge/U_BOOT,Default
+C6,1,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,Default
+R4,2,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,Default
+U1,21,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,Default
+C5,1,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,Default
+R2,2,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,Default
+U1,10,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,Default
+R22,1,/Phase U GaN half-bridge/U_GAN_IN_HIGH,Default
+U1,25,/Phase U GaN half-bridge/U_GAN_IN_HIGH,Default
+U12,7,/Phase U GaN half-bridge/U_GAN_IN_HIGH,Default
+R23,1,/Phase U GaN half-bridge/U_GAN_IN_LOW,Default
+U1,26,/Phase U GaN half-bridge/U_GAN_IN_LOW,Default
+U12,3,/Phase U GaN half-bridge/U_GAN_IN_LOW,Default
+R3,1,/Phase U GaN half-bridge/U_GATE_HIGH,Default
+R4,1,/Phase U GaN half-bridge/U_GATE_HIGH,Default
+U1,20,/Phase U GaN half-bridge/U_GATE_HIGH,Default
+R1,1,/Phase U GaN half-bridge/U_GATE_LOW,Default
+R2,1,/Phase U GaN half-bridge/U_GATE_LOW,Default
+U1,8,/Phase U GaN half-bridge/U_GATE_LOW,Default
+C6,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,Default
+R3,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,Default
+C5,2,/Phase U GaN half-bridge/U_GATE_RC_LOW,Default
+R1,2,/Phase U GaN half-bridge/U_GATE_RC_LOW,Default
+C2,2,/Phase V GaN half-bridge/V_BOOT,Default
+U2,23,/Phase V GaN half-bridge/V_BOOT,Default
+C8,1,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,Default
+R8,2,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,Default
+U2,21,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,Default
+C7,1,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,Default
+R7,2,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,Default
+U2,10,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,Default
+R24,1,/Phase V GaN half-bridge/V_GAN_IN_HIGH,Default
+U13,7,/Phase V GaN half-bridge/V_GAN_IN_HIGH,Default
+U2,25,/Phase V GaN half-bridge/V_GAN_IN_HIGH,Default
+R25,1,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
+U13,3,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
+U2,26,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
+R6,1,/Phase V GaN half-bridge/V_GATE_HIGH,Default
+R8,1,/Phase V GaN half-bridge/V_GATE_HIGH,Default
+U2,20,/Phase V GaN half-bridge/V_GATE_HIGH,Default
+R5,1,/Phase V GaN half-bridge/V_GATE_LOW,Default
+R7,1,/Phase V GaN half-bridge/V_GATE_LOW,Default
+U2,8,/Phase V GaN half-bridge/V_GATE_LOW,Default
+C8,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,Default
+R6,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,Default
+C7,2,/Phase V GaN half-bridge/V_GATE_RC_LOW,Default
+R5,2,/Phase V GaN half-bridge/V_GATE_RC_LOW,Default
+C1,2,/Phase W GaN half-bridge/W_BOOT,Default
+U3,23,/Phase W GaN half-bridge/W_BOOT,Default
+C12,1,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,Default
+R16,2,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,Default
+U3,21,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,Default
+C11,1,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,Default
+R15,2,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,Default
+U3,10,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,Default
+R26,1,/Phase W GaN half-bridge/W_GAN_IN_HIGH,Default
+U14,7,/Phase W GaN half-bridge/W_GAN_IN_HIGH,Default
+U3,25,/Phase W GaN half-bridge/W_GAN_IN_HIGH,Default
+R27,1,/Phase W GaN half-bridge/W_GAN_IN_LOW,Default
+U14,3,/Phase W GaN half-bridge/W_GAN_IN_LOW,Default
+U3,26,/Phase W GaN half-bridge/W_GAN_IN_LOW,Default
+R14,1,/Phase W GaN half-bridge/W_GATE_HIGH,Default
+R16,1,/Phase W GaN half-bridge/W_GATE_HIGH,Default
+U3,20,/Phase W GaN half-bridge/W_GATE_HIGH,Default
+R13,1,/Phase W GaN half-bridge/W_GATE_LOW,Default
+R15,1,/Phase W GaN half-bridge/W_GATE_LOW,Default
+U3,8,/Phase W GaN half-bridge/W_GATE_LOW,Default
+C12,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,Default
+R14,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,Default
+C11,2,/Phase W GaN half-bridge/W_GATE_RC_LOW,Default
+R13,2,/Phase W GaN half-bridge/W_GATE_RC_LOW,Default
+J17,1,/RS-422 encoder receiver/CTRL_QEP_A,"CONTROLLER,Default"
+U21,3,/RS-422 encoder receiver/CTRL_QEP_A,"CONTROLLER,Default"
+J17,2,/RS-422 encoder receiver/CTRL_QEP_B,"CONTROLLER,Default"
+U21,5,/RS-422 encoder receiver/CTRL_QEP_B,"CONTROLLER,Default"
+J17,3,/RS-422 encoder receiver/CTRL_QEP_INDEX,"CONTROLLER,Default"
+U21,11,/RS-422 encoder receiver/CTRL_QEP_INDEX,"CONTROLLER,Default"
+J16,7,/RS-422 encoder receiver/ENCODER_5V,"CONTROLLER,Default"
+J18,1,/RS-422 encoder receiver/ENCODER_5V,"CONTROLLER,Default"
+J16,2,/RS-422 encoder receiver/ENC_A_N,"CONTROLLER,Default"
+R58,2,/RS-422 encoder receiver/ENC_A_N,"CONTROLLER,Default"
+U21,1,/RS-422 encoder receiver/ENC_A_N,"CONTROLLER,Default"
+J16,1,/RS-422 encoder receiver/ENC_A_P,"CONTROLLER,Default"
+R58,1,/RS-422 encoder receiver/ENC_A_P,"CONTROLLER,Default"
+U21,2,/RS-422 encoder receiver/ENC_A_P,"CONTROLLER,Default"
+J16,4,/RS-422 encoder receiver/ENC_B_N,"CONTROLLER,Default"
+R59,2,/RS-422 encoder receiver/ENC_B_N,"CONTROLLER,Default"
+U21,7,/RS-422 encoder receiver/ENC_B_N,"CONTROLLER,Default"
+J16,3,/RS-422 encoder receiver/ENC_B_P,"CONTROLLER,Default"
+R59,1,/RS-422 encoder receiver/ENC_B_P,"CONTROLLER,Default"
+U21,6,/RS-422 encoder receiver/ENC_B_P,"CONTROLLER,Default"
+J16,6,/RS-422 encoder receiver/ENC_Z_N,"CONTROLLER,Default"
+R60,2,/RS-422 encoder receiver/ENC_Z_N,"CONTROLLER,Default"
+U21,9,/RS-422 encoder receiver/ENC_Z_N,"CONTROLLER,Default"
+J16,5,/RS-422 encoder receiver/ENC_Z_P,"CONTROLLER,Default"
+R60,1,/RS-422 encoder receiver/ENC_Z_P,"CONTROLLER,Default"
+U21,10,/RS-422 encoder receiver/ENC_Z_P,"CONTROLLER,Default"
+U19,3,/Run interlock and arm latch/CTRL_RUN_ALLOWED,"CONTROLLER,Default"
+U20,4,/Run interlock and arm latch/CTRL_RUN_ALLOWED,"CONTROLLER,Default"
+R57,1,/Run interlock and arm latch/POWER_ARM_EDGE,Default
+U18,1,/Run interlock and arm latch/POWER_ARM_EDGE,Default
+U19,13,/Run interlock and arm latch/POWER_ARM_EDGE,Default
+R56,1,/Run interlock and arm latch/POWER_RUN_CMD,Default
+U17,2,/Run interlock and arm latch/POWER_RUN_CMD,Default
+U19,14,/Run interlock and arm latch/POWER_RUN_CMD,Default
+C32,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R42,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R44,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R46,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R47,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R49,1,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+U15,2,/Three-phase shunt trip/SHUNT_REF_1V25,Default
+R47,2,/Three-phase shunt trip/SHUNT_TRIP_HIGH,Default
+R48,1,/Three-phase shunt trip/SHUNT_TRIP_HIGH,Default
+U10,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,Default
+U11,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,Default
+U9,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,Default
+R49,2,/Three-phase shunt trip/SHUNT_TRIP_LOW,Default
+R50,1,/Three-phase shunt trip/SHUNT_TRIP_LOW,Default
+U10,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,Default
+U11,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,Default
+U9,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,Default
+C22,1,/Three-phase shunt trip/SHUNT_U_SENSE,Default
+R41,2,/Three-phase shunt trip/SHUNT_U_SENSE,Default
+R42,2,/Three-phase shunt trip/SHUNT_U_SENSE,Default
+U9,2,/Three-phase shunt trip/SHUNT_U_SENSE,Default
+U9,5,/Three-phase shunt trip/SHUNT_U_SENSE,Default
+C23,1,/Three-phase shunt trip/SHUNT_V_SENSE,Default
+R43,2,/Three-phase shunt trip/SHUNT_V_SENSE,Default
+R44,2,/Three-phase shunt trip/SHUNT_V_SENSE,Default
+U10,2,/Three-phase shunt trip/SHUNT_V_SENSE,Default
+U10,5,/Three-phase shunt trip/SHUNT_V_SENSE,Default
+C24,1,/Three-phase shunt trip/SHUNT_W_SENSE,Default
+R45,2,/Three-phase shunt trip/SHUNT_W_SENSE,Default
+R46,2,/Three-phase shunt trip/SHUNT_W_SENSE,Default
+U11,2,/Three-phase shunt trip/SHUNT_W_SENSE,Default
+U11,5,/Three-phase shunt trip/SHUNT_W_SENSE,Default
+C14,1,CTRL_3V3,"CONTROLLER,Default"
+C15,1,CTRL_3V3,"CONTROLLER,Default"
+C16,1,CTRL_3V3,"CONTROLLER,Default"
+C17,1,CTRL_3V3,"CONTROLLER,Default"
+C18,1,CTRL_3V3,"CONTROLLER,Default"
+C36,1,CTRL_3V3,"CONTROLLER,Default"
+C37,1,CTRL_3V3,"CONTROLLER,Default"
+C39,1,CTRL_3V3,"CONTROLLER,Default"
+C50,1,CTRL_3V3,"CONTROLLER,Default"
+C51,1,CTRL_3V3,"CONTROLLER,Default"
+C52,1,CTRL_3V3,"CONTROLLER,Default"
+C53,1,CTRL_3V3,"CONTROLLER,Default"
+C54,1,CTRL_3V3,"CONTROLLER,Default"
+C55,1,CTRL_3V3,"CONTROLLER,Default"
+J10,1,CTRL_3V3,"CONTROLLER,Default"
+R34,1,CTRL_3V3,"CONTROLLER,Default"
+R36,1,CTRL_3V3,"CONTROLLER,Default"
+R38,1,CTRL_3V3,"CONTROLLER,Default"
+R40,1,CTRL_3V3,"CONTROLLER,Default"
+U19,1,CTRL_3V3,"CONTROLLER,Default"
+U19,7,CTRL_3V3,"CONTROLLER,Default"
+U20,5,CTRL_3V3,"CONTROLLER,Default"
+U21,14,CTRL_3V3,"CONTROLLER,Default"
+U21,16,CTRL_3V3,"CONTROLLER,Default"
+U21,4,CTRL_3V3,"CONTROLLER,Default"
+U23,5,CTRL_3V3,"CONTROLLER,Default"
+U24,5,CTRL_3V3,"CONTROLLER,Default"
+U25,5,CTRL_3V3,"CONTROLLER,Default"
+U26,5,CTRL_3V3,"CONTROLLER,Default"
+U27,5,CTRL_3V3,"CONTROLLER,Default"
+U28,5,CTRL_3V3,"CONTROLLER,Default"
+U4,8,CTRL_3V3,"CONTROLLER,Default"
+U5,8,CTRL_3V3,"CONTROLLER,Default"
+U6,8,CTRL_3V3,"CONTROLLER,Default"
+U7,1,CTRL_3V3,"CONTROLLER,Default"
+J15,1,CTRL_ARMED_STATUS,"CONTROLLER,Default"
+R55,1,CTRL_ARMED_STATUS,"CONTROLLER,Default"
+U19,5,CTRL_ARMED_STATUS,"CONTROLLER,Default"
+J14,1,CTRL_ARM_EDGE,"CONTROLLER,Default"
+R54,1,CTRL_ARM_EDGE,"CONTROLLER,Default"
+U19,4,CTRL_ARM_EDGE,"CONTROLLER,Default"
+C14,2,CTRL_GND,"CONTROLLER,Default"
+C15,2,CTRL_GND,"CONTROLLER,Default"
+C16,2,CTRL_GND,"CONTROLLER,Default"
+C17,2,CTRL_GND,"CONTROLLER,Default"
+C18,2,CTRL_GND,"CONTROLLER,Default"
+C36,2,CTRL_GND,"CONTROLLER,Default"
+C37,2,CTRL_GND,"CONTROLLER,Default"
+C39,2,CTRL_GND,"CONTROLLER,Default"
+C50,2,CTRL_GND,"CONTROLLER,Default"
+C51,2,CTRL_GND,"CONTROLLER,Default"
+C52,2,CTRL_GND,"CONTROLLER,Default"
+C53,2,CTRL_GND,"CONTROLLER,Default"
+C54,2,CTRL_GND,"CONTROLLER,Default"
+C55,2,CTRL_GND,"CONTROLLER,Default"
+J11,1,CTRL_GND,"CONTROLLER,Default"
+J16,8,CTRL_GND,"CONTROLLER,Default"
+J17,4,CTRL_GND,"CONTROLLER,Default"
+J18,2,CTRL_GND,"CONTROLLER,Default"
+R35,2,CTRL_GND,"CONTROLLER,Default"
+R37,2,CTRL_GND,"CONTROLLER,Default"
+R39,2,CTRL_GND,"CONTROLLER,Default"
+R53,2,CTRL_GND,"CONTROLLER,Default"
+R54,2,CTRL_GND,"CONTROLLER,Default"
+R55,2,CTRL_GND,"CONTROLLER,Default"
+RN1,1,CTRL_GND,"CONTROLLER,Default"
+U19,2,CTRL_GND,"CONTROLLER,Default"
+U19,8,CTRL_GND,"CONTROLLER,Default"
+U20,3,CTRL_GND,"CONTROLLER,Default"
+U21,12,CTRL_GND,"CONTROLLER,Default"
+U21,15,CTRL_GND,"CONTROLLER,Default"
+U21,8,CTRL_GND,"CONTROLLER,Default"
+U23,2,CTRL_GND,"CONTROLLER,Default"
+U23,3,CTRL_GND,"CONTROLLER,Default"
+U24,2,CTRL_GND,"CONTROLLER,Default"
+U24,3,CTRL_GND,"CONTROLLER,Default"
+U25,2,CTRL_GND,"CONTROLLER,Default"
+U25,3,CTRL_GND,"CONTROLLER,Default"
+U26,2,CTRL_GND,"CONTROLLER,Default"
+U26,3,CTRL_GND,"CONTROLLER,Default"
+U27,2,CTRL_GND,"CONTROLLER,Default"
+U27,3,CTRL_GND,"CONTROLLER,Default"
+U28,2,CTRL_GND,"CONTROLLER,Default"
+U28,3,CTRL_GND,"CONTROLLER,Default"
+U4,3,CTRL_GND,"CONTROLLER,Default"
+U4,4,CTRL_GND,"CONTROLLER,Default"
+U5,3,CTRL_GND,"CONTROLLER,Default"
+U5,4,CTRL_GND,"CONTROLLER,Default"
+U6,3,CTRL_GND,"CONTROLLER,Default"
+U6,4,CTRL_GND,"CONTROLLER,Default"
+U7,8,CTRL_GND,"CONTROLLER,Default"
+J13,1,CTRL_RUN_CMD,"CONTROLLER,Default"
+R53,1,CTRL_RUN_CMD,"CONTROLLER,Default"
+U20,1,CTRL_RUN_CMD,"CONTROLLER,Default"
+C4,1,DC_BUS_POS,"POWER_AC,Default"
+C40,1,DC_BUS_POS,"POWER_AC,Default"
+C41,1,DC_BUS_POS,"POWER_AC,Default"
+C42,1,DC_BUS_POS,"POWER_AC,Default"
+J20,1,DC_BUS_POS,"POWER_AC,Default"
+R65,1,DC_BUS_POS,"POWER_AC,Default"
+U1,13,DC_BUS_POS,"POWER_AC,Default"
+U1,14,DC_BUS_POS,"POWER_AC,Default"
+U1,15,DC_BUS_POS,"POWER_AC,Default"
+U2,13,DC_BUS_POS,"POWER_AC,Default"
+U2,14,DC_BUS_POS,"POWER_AC,Default"
+U2,15,DC_BUS_POS,"POWER_AC,Default"
+U3,13,DC_BUS_POS,"POWER_AC,Default"
+U3,14,DC_BUS_POS,"POWER_AC,Default"
+U3,15,DC_BUS_POS,"POWER_AC,Default"
+C10,1,GATE_15V,Default
+C13,1,GATE_15V,Default
+C46,1,GATE_15V,Default
+C47,1,GATE_15V,Default
+C49,1,GATE_15V,Default
+C9,1,GATE_15V,Default
+R63,1,GATE_15V,Default
+R69,1,GATE_15V,Default
+U1,24,GATE_15V,Default
+U2,24,GATE_15V,Default
+U22,28,GATE_15V,Default
+U22,29,GATE_15V,Default
+U3,24,GATE_15V,Default
+R40,2,HALL_OC_N,"CONTROLLER,Default"
+U20,2,HALL_OC_N,"CONTROLLER,Default"
+U4,7,HALL_OC_N,"CONTROLLER,Default"
+U5,7,HALL_OC_N,"CONTROLLER,Default"
+U6,7,HALL_OC_N,"CONTROLLER,Default"
+C20,1,LDO_IN,Default
+R69,2,LDO_IN,Default
+U8,2,LDO_IN,Default
+C3,1,PHASE_U_SW,"POWER_AC,Default"
+U1,16,PHASE_U_SW,"POWER_AC,Default"
+U1,17,PHASE_U_SW,"POWER_AC,Default"
+U1,18,PHASE_U_SW,"POWER_AC,Default"
+U1,19,PHASE_U_SW,"POWER_AC,Default"
+U1,22,PHASE_U_SW,"POWER_AC,Default"
+U4,1,PHASE_U_SW,"POWER_AC,Default"
+C2,1,PHASE_V_SW,"POWER_AC,Default"
+U2,16,PHASE_V_SW,"POWER_AC,Default"
+U2,17,PHASE_V_SW,"POWER_AC,Default"
+U2,18,PHASE_V_SW,"POWER_AC,Default"
+U2,19,PHASE_V_SW,"POWER_AC,Default"
+U2,22,PHASE_V_SW,"POWER_AC,Default"
+U5,1,PHASE_V_SW,"POWER_AC,Default"
+C1,1,PHASE_W_SW,"POWER_AC,Default"
+U3,16,PHASE_W_SW,"POWER_AC,Default"
+U3,17,PHASE_W_SW,"POWER_AC,Default"
+U3,18,PHASE_W_SW,"POWER_AC,Default"
+U3,19,PHASE_W_SW,"POWER_AC,Default"
+U3,22,PHASE_W_SW,"POWER_AC,Default"
+U6,1,PHASE_W_SW,"POWER_AC,Default"
+R52,1,POWER_ARMED,Default
+U12,2,POWER_ARMED,Default
+U12,6,POWER_ARMED,Default
+U13,2,POWER_ARMED,Default
+U13,6,POWER_ARMED,Default
+U14,2,POWER_ARMED,Default
+U14,6,POWER_ARMED,Default
+U18,5,POWER_ARMED,Default
+U19,12,POWER_ARMED,Default
+R51,2,POWER_TRIP_N,Default
+U10,1,POWER_TRIP_N,Default
+U10,7,POWER_TRIP_N,Default
+U11,1,POWER_TRIP_N,Default
+U11,7,POWER_TRIP_N,Default
+U16,1,POWER_TRIP_N,Default
+U17,4,POWER_TRIP_N,Default
+U18,6,POWER_TRIP_N,Default
+U9,1,POWER_TRIP_N,Default
+U9,7,POWER_TRIP_N,Default
+C19,1,PWR_3V3,Default
+C21,1,PWR_3V3,Default
+C25,1,PWR_3V3,Default
+C26,1,PWR_3V3,Default
+C27,1,PWR_3V3,Default
+C28,1,PWR_3V3,Default
+C29,1,PWR_3V3,Default
+C30,1,PWR_3V3,Default
+C31,1,PWR_3V3,Default
+C33,1,PWR_3V3,Default
+C34,1,PWR_3V3,Default
+C35,1,PWR_3V3,Default
+C38,1,PWR_3V3,Default
+R51,1,PWR_3V3,Default
+U10,8,PWR_3V3,Default
+U11,8,PWR_3V3,Default
+U12,8,PWR_3V3,Default
+U13,8,PWR_3V3,Default
+U14,8,PWR_3V3,Default
+U15,1,PWR_3V3,Default
+U16,3,PWR_3V3,Default
+U16,5,PWR_3V3,Default
+U16,6,PWR_3V3,Default
+U17,5,PWR_3V3,Default
+U18,2,PWR_3V3,Default
+U18,7,PWR_3V3,Default
+U18,8,PWR_3V3,Default
+U19,10,PWR_3V3,Default
+U19,16,PWR_3V3,Default
+U7,16,PWR_3V3,Default
+U8,1,PWR_3V3,Default
+U9,8,PWR_3V3,Default
+C10,2,PWR_GND,Default
+C13,2,PWR_GND,Default
+C19,2,PWR_GND,Default
+C20,2,PWR_GND,Default
+C21,2,PWR_GND,Default
+C22,2,PWR_GND,Default
+C23,2,PWR_GND,Default
+C24,2,PWR_GND,Default
+C25,2,PWR_GND,Default
+C26,2,PWR_GND,Default
+C27,2,PWR_GND,Default
+C28,2,PWR_GND,Default
+C29,2,PWR_GND,Default
+C30,2,PWR_GND,Default
+C31,2,PWR_GND,Default
+C32,2,PWR_GND,Default
+C33,2,PWR_GND,Default
+C34,2,PWR_GND,Default
+C35,2,PWR_GND,Default
+C38,2,PWR_GND,Default
+C4,2,PWR_GND,Default
+C40,2,PWR_GND,Default
+C41,2,PWR_GND,Default
+C42,2,PWR_GND,Default
+C46,2,PWR_GND,Default
+C47,2,PWR_GND,Default
+C48,2,PWR_GND,Default
+C49,2,PWR_GND,Default
+C9,2,PWR_GND,Default
+J20,3,PWR_GND,Default
+R17,1,PWR_GND,Default
+R18,1,PWR_GND,Default
+R19,1,PWR_GND,Default
+R22,2,PWR_GND,Default
+R23,2,PWR_GND,Default
+R24,2,PWR_GND,Default
+R25,2,PWR_GND,Default
+R26,2,PWR_GND,Default
+R27,2,PWR_GND,Default
+R48,2,PWR_GND,Default
+R50,2,PWR_GND,Default
+R52,2,PWR_GND,Default
+R56,2,PWR_GND,Default
+R57,2,PWR_GND,Default
+R64,2,PWR_GND,Default
+R68,2,PWR_GND,Default
+U1,27,PWR_GND,Default
+U10,4,PWR_GND,Default
+U11,4,PWR_GND,Default
+U12,4,PWR_GND,Default
+U13,4,PWR_GND,Default
+U14,4,PWR_GND,Default
+U15,3,PWR_GND,Default
+U16,2,PWR_GND,Default
+U17,3,PWR_GND,Default
+U18,4,PWR_GND,Default
+U19,15,PWR_GND,Default
+U19,9,PWR_GND,Default
+U2,27,PWR_GND,Default
+U22,19,PWR_GND,Default
+U22,20,PWR_GND,Default
+U22,21,PWR_GND,Default
+U22,22,PWR_GND,Default
+U22,23,PWR_GND,Default
+U22,24,PWR_GND,Default
+U22,25,PWR_GND,Default
+U22,26,PWR_GND,Default
+U22,27,PWR_GND,Default
+U22,30,PWR_GND,Default
+U22,31,PWR_GND,Default
+U22,35,PWR_GND,Default
+U22,36,PWR_GND,Default
+U3,27,PWR_GND,Default
+U7,9,PWR_GND,Default
+U8,3,PWR_GND,Default
+U9,4,PWR_GND,Default
+U12,1,PWR_PWM_U_H,Default
+U7,15,PWR_PWM_U_H,Default
+U12,5,PWR_PWM_U_L,Default
+U7,14,PWR_PWM_U_L,Default
+U13,1,PWR_PWM_V_H,Default
+U7,13,PWR_PWM_V_H,Default
+U13,5,PWR_PWM_V_L,Default
+U7,12,PWR_PWM_V_L,Default
+U14,1,PWR_PWM_W_H,Default
+U7,11,PWR_PWM_W_H,Default
+U14,5,PWR_PWM_W_L,Default
+U7,10,PWR_PWM_W_L,Default
+R17,2,SHUNT_U_TOP,Default
+R41,1,SHUNT_U_TOP,Default
+U1,1,SHUNT_U_TOP,Default
+U1,2,SHUNT_U_TOP,Default
+U1,3,SHUNT_U_TOP,Default
+U1,4,SHUNT_U_TOP,Default
+U1,5,SHUNT_U_TOP,Default
+U1,6,SHUNT_U_TOP,Default
+U1,7,SHUNT_U_TOP,Default
+R18,2,SHUNT_V_TOP,Default
+R43,1,SHUNT_V_TOP,Default
+U2,1,SHUNT_V_TOP,Default
+U2,2,SHUNT_V_TOP,Default
+U2,3,SHUNT_V_TOP,Default
+U2,4,SHUNT_V_TOP,Default
+U2,5,SHUNT_V_TOP,Default
+U2,6,SHUNT_V_TOP,Default
+U2,7,SHUNT_V_TOP,Default
+R19,2,SHUNT_W_TOP,Default
+R45,1,SHUNT_W_TOP,Default
+U3,1,SHUNT_W_TOP,Default
+U3,2,SHUNT_W_TOP,Default
+U3,3,SHUNT_W_TOP,Default
+U3,4,SHUNT_W_TOP,Default
+U3,5,SHUNT_W_TOP,Default
+U3,6,SHUNT_W_TOP,Default
+U3,7,SHUNT_W_TOP,Default
+J20,2,unconnected-(J20-Pin_2-Pad2),Default
+U1,9,unconnected-(U1-NC1-Pad9),Default
+U1,11,unconnected-(U1-NC2-Pad11),Default
+U1,12,unconnected-(U1-NC3-Pad12),Default
+U2,9,unconnected-(U2-NC1-Pad9),Default
+U2,11,unconnected-(U2-NC2-Pad11),Default
+U2,12,unconnected-(U2-NC3-Pad12),Default
+U3,9,unconnected-(U3-NC1-Pad9),Default
+U3,11,unconnected-(U3-NC2-Pad11),Default
+U3,12,unconnected-(U3-NC3-Pad12),Default
+U4,10,unconnected-(U4-NC-Pad10),"CONTROLLER,Default"
+U4,5,unconnected-(U4-VREF-Pad5),"CONTROLLER,Default"
+U5,10,unconnected-(U5-NC-Pad10),"CONTROLLER,Default"
+U5,5,unconnected-(U5-VREF-Pad5),"CONTROLLER,Default"
+U6,10,unconnected-(U6-NC-Pad10),"CONTROLLER,Default"
+U6,5,unconnected-(U6-VREF-Pad5),"CONTROLLER,Default"
+U16,4,unconnected-(U16-CT-Pad4),Default
+U17,1,unconnected-(U17-NC-Pad1),Default
+U18,3,unconnected-(U18-Q_N-Pad3),Default
+U19,6,unconnected-(U19-NC-Pad6),"CONTROLLER,Default"
+U19,11,unconnected-(U19-NC-Pad11),Default
+U21,13,unconnected-(U21-4Y-Pad13),"CONTROLLER,Default"
+U22,32,unconnected-(U22-COM-Pad32),Default
+U22,3,unconnected-(U22-PG-Pad3),Default

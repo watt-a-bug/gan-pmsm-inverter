@@ -1,0 +1,64 @@
+(version 1)
+(rule "POWER_AC 3mm outside module pad and thermal-via pairs"
+  (condition "(A.NetClass == 'POWER_AC' || B.NetClass == 'POWER_AC') && !((A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && ((A.insideCourtyard('U1') && B.insideCourtyard('U1')) || (A.insideCourtyard('U2') && B.insideCourtyard('U2')) || (A.insideCourtyard('U3') && B.insideCourtyard('U3'))))")
+  (constraint clearance (min 3.0mm)))
+(rule "Floating U to other domains" (condition "A.NetName == '/Phase U GaN half-bridge/U_BOOT' || A.NetName == '/Phase U GaN half-bridge/U_GATE_HIGH' || A.NetName == '/Phase U GaN half-bridge/U_GATE_RC_HIGH' || A.NetName == '/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH'") (constraint clearance (min 3mm)))
+(rule "Floating V to other domains" (condition "A.NetName == '/Phase V GaN half-bridge/V_BOOT' || A.NetName == '/Phase V GaN half-bridge/V_GATE_HIGH' || A.NetName == '/Phase V GaN half-bridge/V_GATE_RC_HIGH' || A.NetName == '/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH'") (constraint clearance (min 3mm)))
+(rule "Floating W to other domains" (condition "A.NetName == '/Phase W GaN half-bridge/W_BOOT' || A.NetName == '/Phase W GaN half-bridge/W_GATE_HIGH' || A.NetName == '/Phase W GaN half-bridge/W_GATE_RC_HIGH' || A.NetName == '/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH'") (constraint clearance (min 3mm)))
+(rule "U1 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U1') && B.insideCourtyard('U1')")
+  (constraint clearance (min 0.24mm)))
+(rule "U2 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U2') && B.insideCourtyard('U2')")
+  (constraint clearance (min 0.24mm)))
+(rule "U3 module pad and thermal-via clearance"
+  (condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.insideCourtyard('U3') && B.insideCourtyard('U3')")
+  (constraint clearance (min 0.24mm)))
+(rule "Same-phase Hall sensor feed-through clearance"
+  (condition "(A.Netname == 'PHASE_U_SW' && B.Netname == '/Hall current sensors and motor output/MOTOR_U') || (A.Netname == '/Hall current sensors and motor output/MOTOR_U' && B.Netname == 'PHASE_U_SW') || (A.Netname == 'PHASE_V_SW' && B.Netname == '/Hall current sensors and motor output/MOTOR_V') || (A.Netname == '/Hall current sensors and motor output/MOTOR_V' && B.Netname == 'PHASE_V_SW') || (A.Netname == 'PHASE_W_SW' && B.Netname == '/Hall current sensors and motor output/MOTOR_W') || (A.Netname == '/Hall current sensors and motor output/MOTOR_W' && B.Netname == 'PHASE_W_SW')")
+  (constraint clearance (min 0.65mm)))
+
+(rule "Phase U floating gate domain"
+  (condition "(A.NetName == 'PHASE_U_SW' || A.NetName == '/Phase U GaN half-bridge/U_GATE_HIGH' || A.NetName == '/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH' || A.NetName == '/Phase U GaN half-bridge/U_BOOT' || A.NetName == '/Phase U GaN half-bridge/U_GATE_RC_HIGH') && (B.NetName == 'PHASE_U_SW' || B.NetName == '/Phase U GaN half-bridge/U_GATE_HIGH' || B.NetName == '/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH' || B.NetName == '/Phase U GaN half-bridge/U_BOOT' || B.NetName == '/Phase U GaN half-bridge/U_GATE_RC_HIGH')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module U internal fanout"
+  (condition "A.insideCourtyard('U1') && B.insideCourtyard('U1') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "Phase V floating gate domain"
+  (condition "(A.NetName == 'PHASE_V_SW' || A.NetName == '/Phase V GaN half-bridge/V_GATE_HIGH' || A.NetName == '/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH' || A.NetName == '/Phase V GaN half-bridge/V_BOOT' || A.NetName == '/Phase V GaN half-bridge/V_GATE_RC_HIGH') && (B.NetName == 'PHASE_V_SW' || B.NetName == '/Phase V GaN half-bridge/V_GATE_HIGH' || B.NetName == '/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH' || B.NetName == '/Phase V GaN half-bridge/V_BOOT' || B.NetName == '/Phase V GaN half-bridge/V_GATE_RC_HIGH')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module V internal fanout"
+  (condition "A.insideCourtyard('U2') && B.insideCourtyard('U2') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "Phase W floating gate domain"
+  (condition "(A.NetName == 'PHASE_W_SW' || A.NetName == '/Phase W GaN half-bridge/W_GATE_HIGH' || A.NetName == '/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH' || A.NetName == '/Phase W GaN half-bridge/W_BOOT' || A.NetName == '/Phase W GaN half-bridge/W_GATE_RC_HIGH') && (B.NetName == 'PHASE_W_SW' || B.NetName == '/Phase W GaN half-bridge/W_GATE_HIGH' || B.NetName == '/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH' || B.NetName == '/Phase W GaN half-bridge/W_BOOT' || B.NetName == '/Phase W GaN half-bridge/W_GATE_RC_HIGH')")
+  (constraint clearance (min 0.24mm)))
+(rule "Module W internal fanout"
+  (condition "A.insideCourtyard('U3') && B.insideCourtyard('U3') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu' && (A.Type == 'Track' || B.Type == 'Track')")
+  (constraint clearance (min 0.24mm)))
+
+(rule "VSSOP adjacent pads"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.insideCourtyard('U12') && B.insideCourtyard('U12')) || (A.insideCourtyard('U13') && B.insideCourtyard('U13')) || (A.insideCourtyard('U14') && B.insideCourtyard('U14')) || (A.insideCourtyard('U18') && B.insideCourtyard('U18')))")
+  (constraint clearance (min 0.14mm)))
+(rule "VSSOP front pad to escape trace"
+  (condition "(A.Type == 'Pad' && A.memberOfFootprint('U12') && B.Type == 'Track' && B.intersectsFrontCourtyard('U12')) || (A.Type == 'Pad' && A.memberOfFootprint('U13') && B.Type == 'Track' && B.intersectsFrontCourtyard('U13')) || (A.Type == 'Pad' && A.memberOfFootprint('U14') && B.Type == 'Track' && B.intersectsFrontCourtyard('U14')) || (A.Type == 'Pad' && A.memberOfFootprint('U18') && B.Type == 'Track' && B.intersectsFrontCourtyard('U18'))")
+  (constraint clearance (min 0.14mm)))
+
+(rule "VSSOP parallel local escape traces"
+  (condition "A.Type == 'Track' && B.Type == 'Track' && A.Layer == 'F.Cu' && ((A.intersectsFrontCourtyard('U12') && B.intersectsFrontCourtyard('U12')) || (A.intersectsFrontCourtyard('U13') && B.intersectsFrontCourtyard('U13')) || (A.intersectsFrontCourtyard('U14') && B.intersectsFrontCourtyard('U14')) || (A.intersectsFrontCourtyard('U18') && B.intersectsFrontCourtyard('U18')))")
+  (constraint clearance (min 0.14mm)))
+
+(rule "Reinforced isolation across controller and power copper"
+  (condition "(A.NetClass == 'CONTROLLER' && B.NetClass != 'CONTROLLER') || (B.NetClass == 'CONTROLLER' && A.NetClass != 'CONTROLLER')")
+  (constraint clearance (min 8.0mm))
+  (constraint creepage (min 8.0mm)))
+
+(rule "U22 local fine pitch"
+ (condition "A.insideCourtyard('U22') && B.insideCourtyard('U22') && A.Layer == 'F.Cu' && B.Layer == 'F.Cu'")
+ (constraint clearance (min 0.19mm)))
+(rule "External 12 V input isolation"
+ (condition "((A.NetName == '/DC bus and auxiliary supplies/AUX12_RETURN' || A.NetName == 'unconnected-(U22-PG-Pad3)' || A.NetName == '/DC bus and auxiliary supplies/AUX_EN' || A.NetName == '/DC bus and auxiliary supplies/AUX12_IN') && !(B.NetName == '/DC bus and auxiliary supplies/AUX12_RETURN' || B.NetName == 'unconnected-(U22-PG-Pad3)' || B.NetName == '/DC bus and auxiliary supplies/AUX_EN' || B.NetName == '/DC bus and auxiliary supplies/AUX12_IN')) || ((B.NetName == '/DC bus and auxiliary supplies/AUX12_RETURN' || B.NetName == 'unconnected-(U22-PG-Pad3)' || B.NetName == '/DC bus and auxiliary supplies/AUX_EN' || B.NetName == '/DC bus and auxiliary supplies/AUX12_IN') && !(A.NetName == '/DC bus and auxiliary supplies/AUX12_RETURN' || A.NetName == 'unconnected-(U22-PG-Pad3)' || A.NetName == '/DC bus and auxiliary supplies/AUX_EN' || A.NetName == '/DC bus and auxiliary supplies/AUX12_IN'))")
+ (constraint clearance (min 8mm))
+ (constraint creepage (min 8mm)))

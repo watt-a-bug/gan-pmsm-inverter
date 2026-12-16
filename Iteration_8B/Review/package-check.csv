@@ -1,0 +1,34 @@
+ref,family,pins,pad_a,pad_b,expected_mm,actual_mm,drawing
+U1,Infineon IGI60L1111B1M,27,2,3,0.65,0.65,https://www.infineon.com/assets/row/public/documents/24/49/infineon-igi60l1111b1m-datasheet-en.pdf
+U2,Infineon IGI60L1111B1M,27,2,3,0.65,0.65,https://www.infineon.com/assets/row/public/documents/24/49/infineon-igi60l1111b1m-datasheet-en.pdf
+U3,Infineon IGI60L1111B1M,27,2,3,0.65,0.65,https://www.infineon.com/assets/row/public/documents/24/49/infineon-igi60l1111b1m-datasheet-en.pdf
+U4,TMCS1123,10,3,4,1.27,1.27,https://www.ti.com/lit/ds/symlink/tmcs1123.pdf
+U5,TMCS1123,10,3,4,1.27,1.27,https://www.ti.com/lit/ds/symlink/tmcs1123.pdf
+U6,TMCS1123,10,3,4,1.27,1.27,https://www.ti.com/lit/ds/symlink/tmcs1123.pdf
+U7,ISO7760,16,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/iso7760.pdf
+U8,TLV760,3,1,2,1.9,1.9,https://www.ti.com/lit/ds/symlink/tlv760.pdf
+U9,TLV9022,8,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/tlv9022.pdf
+U10,TLV9022,8,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/tlv9022.pdf
+U11,TLV9022,8,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/tlv9022.pdf
+U12,SN74LVC2G08,8,1,2,0.5,0.5,https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf
+U13,SN74LVC2G08,8,1,2,0.5,0.5,https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf
+U14,SN74LVC2G08,8,1,2,0.5,0.5,https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf
+U15,REF33,3,1,2,1.9,1.9,https://www.ti.com/lit/ds/symlink/ref33.pdf
+U16,TPS3808,6,1,2,0.95,0.95,https://www.ti.com/lit/ds/symlink/tps3808.pdf
+U17,SN74LVC1G07,5,1,2,0.95,0.95,https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf
+U18,SN74LVC1G74,8,1,2,0.5,0.5,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf
+U19,ISO7731,16,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/iso7731.pdf
+U20,SN74LVC1G08,5,1,2,0.95,0.95,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U21,AM26LV32E,16,1,2,1.27,1.27,https://www.ti.com/lit/ds/symlink/am26lv32e.pdf
+U22,RECOM R12C2T12/R,36,1,2,0.65,0.65,https://recom-power.com/pdf/Econoline/R12C2T12_R.pdf
+U23,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+U24,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+U25,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+U26,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+U27,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+U28,SN74LVC1G97,6,1,2,0.65,0.65,https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf
+J20,1714984,3,1,2,9.52,9.52,https://www.phoenixcontact.com/gb/products/1714984/pdf
+J20,1714984,3,2,3,9.52,9.52,https://www.phoenixcontact.com/gb/products/1714984/pdf
+J21,1715721,2,1,2,5.08,5.08,https://www.phoenixcontact.com/gb/products/1715721/pdf
+J32,1714984,3,1,2,9.52,9.52,https://www.phoenixcontact.com/gb/products/1714984/pdf
+J32,1714984,3,2,3,9.52,9.52,https://www.phoenixcontact.com/gb/products/1714984/pdf

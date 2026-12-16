@@ -6,6 +6,7 @@
 
 | Revision | Open in KiCad | Review |
 |---|---|---|
+| 8B · PWM conflict logic and revised motor copper | [Project](Iteration_8B/Iteration_8.kicad_pro) · [PCB](Iteration_8B/Iteration_8.kicad_pcb) | [16-item status](Iteration_8B/README.md) · [Report](Iteration_8B/Engineering-review.pdf) · [India BOM](Iteration_8B/Review/India-BOM.md) |
 | 6 · external DC fuse requirement | [Project](Iteration_6/Iteration_6.kicad_pro) · [PCB](Iteration_6/Iteration_6.kicad_pcb) | [Power sheet](Iteration_6/01_Power_Supplies.kicad_sch) · [Schematic PDF](Iteration_6/External_protection/Iteration_6-schematic.pdf) · [Project ZIP](Iteration_6-External-Protection-HOLD.zip) |
 | 7 · revised U22 and four M3 mounting holes | [Project](Iteration_7/Iteration_7.kicad_pro) · [PCB](Iteration_7/Iteration_7.kicad_pcb) | [Report](Iteration_7/Report.md) · [Schematic PDF](Iteration_7/Schematic.pdf) · [Project ZIP](Iteration_7/Iteration_7-Project.zip) |
 

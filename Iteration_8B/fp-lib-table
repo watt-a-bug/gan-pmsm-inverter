@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Power_Stage") (type "KiCad") (uri "${KIPRJMOD}/Power_Stage.pretty") (options "") (descr "GaN module and power-terminal footprints for the isolated layout"))
+  (lib (name "Barrier")(type "KiCad")(uri "${KIPRJMOD}/Barrier.pretty")(options "")(descr "TI high-voltage land patterns"))
+  (lib (name "DC_Link") (type "KiCad") (uri "${KIPRJMOD}/DC_Link.pretty") (options "") (descr "TDK high-voltage DC-link capacitor land pattern"))
+)

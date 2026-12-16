@@ -1,0 +1,14 @@
+{
+  "test": "Deliberate violations on separate copy only, one sample per rule",
+  "result": {
+    "Reinforced isolation across controller": [
+      "Creepage violation (rule 'Reinforced isolation across controller and power copper' creepage 8.0000 mm; actual 4.7500 mm)"
+    ],
+    "POWER_AC 3mm": [
+      "Clearance violation (rule 'POWER_AC 3mm outside module pad and thermal-via pairs' clearance 3.0000 mm; actual 1.7000 mm)"
+    ],
+    "External 12 V input": [
+      "Creepage violation (rule 'External 12 V input isolation' creepage 8.0000 mm; actual 1.9250 mm)"
+    ]
+  }
+}

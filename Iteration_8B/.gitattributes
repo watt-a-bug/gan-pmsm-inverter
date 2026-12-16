@@ -1,0 +1,3 @@
+# Preserve the SHA-256 check on the board and CAM across platforms.
+*.kicad_pcb -text
+Fab-HOLD/** -text

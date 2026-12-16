@@ -1,0 +1,590 @@
+﻿ref,pad,net,x_mm,y_mm,local_w,local_h,degrees,drill_mm,mask_layer,paste_layer
+C1,1,PHASE_W_SW,156.69,100.555,0.9,0.95,90.0,0.0,True,True
+C1,2,/Phase W GaN half-bridge/W_BOOT,156.69,99.005,0.9,0.95,90.0,0.0,True,True
+C10,1,GATE_15V,126.59,96.9,1.0,1.45,0.0,0.0,True,True
+C10,2,PWR_GND,128.49,96.9,1.0,1.45,0.0,0.0,True,True
+C11,1,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,142.1075,96.6,0.735,0.62,180.0,0.0,True,True
+C11,2,/Phase W GaN half-bridge/W_GATE_RC_LOW,140.9725,96.6,0.735,0.62,180.0,0.0,True,True
+C12,1,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,157.9725,101.0,0.735,0.62,0.0,0.0,True,True
+C12,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,159.1075,101.0,0.735,0.62,0.0,0.0,True,True
+C13,1,GATE_15V,160.59,96.9,1.0,1.45,0.0,0.0,True,True
+C13,2,PWR_GND,162.49,96.9,1.0,1.45,0.0,0.0,True,True
+C14,1,CTRL_3V3,82.225,135.0,0.9,0.95,0.0,0.0,True,True
+C14,2,CTRL_GND,83.775,135.0,0.9,0.95,0.0,0.0,True,True
+C15,1,CTRL_3V3,116.225,135.0,0.9,0.95,0.0,0.0,True,True
+C15,2,CTRL_GND,117.775,135.0,0.9,0.95,0.0,0.0,True,True
+C16,1,CTRL_3V3,150.225,135.0,0.9,0.95,0.0,0.0,True,True
+C16,2,CTRL_GND,151.775,135.0,0.9,0.95,0.0,0.0,True,True
+C17,1,CTRL_3V3,72.225,157.0,0.9,0.95,0.0,0.0,True,True
+C17,2,CTRL_GND,73.775,157.0,0.9,0.95,0.0,0.0,True,True
+C18,1,CTRL_3V3,52.375,133.75,0.9,0.95,180.0,0.0,True,True
+C18,2,CTRL_GND,50.825,133.75,0.9,0.95,180.0,0.0,True,True
+C19,1,PWR_3V3,56.225,118.0,0.9,0.95,0.0,0.0,True,True
+C19,2,PWR_GND,57.775,118.0,0.9,0.95,0.0,0.0,True,True
+C2,1,PHASE_V_SW,122.69,100.555,0.9,0.95,90.0,0.0,True,True
+C2,2,/Phase V GaN half-bridge/V_BOOT,122.69,99.005,0.9,0.95,90.0,0.0,True,True
+C20,1,LDO_IN,127.225,52.0,0.9,0.95,0.0,0.0,True,True
+C20,2,PWR_GND,128.775,52.0,0.9,0.95,0.0,0.0,True,True
+C21,1,PWR_3V3,135.225,52.0,0.9,0.95,0.0,0.0,True,True
+C21,2,PWR_GND,136.775,52.0,0.9,0.95,0.0,0.0,True,True
+C22,1,/Three-phase shunt trip/SHUNT_U_SENSE,75.225,78.0,0.9,0.95,0.0,0.0,True,True
+C22,2,PWR_GND,76.775,78.0,0.9,0.95,0.0,0.0,True,True
+C23,1,/Three-phase shunt trip/SHUNT_V_SENSE,109.225,78.0,0.9,0.95,0.0,0.0,True,True
+C23,2,PWR_GND,110.775,78.0,0.9,0.95,0.0,0.0,True,True
+C24,1,/Three-phase shunt trip/SHUNT_W_SENSE,143.225,78.0,0.9,0.95,0.0,0.0,True,True
+C24,2,PWR_GND,144.775,78.0,0.9,0.95,0.0,0.0,True,True
+C25,1,PWR_3V3,89.225,74.0,0.9,0.95,0.0,0.0,True,True
+C25,2,PWR_GND,90.775,74.0,0.9,0.95,0.0,0.0,True,True
+C26,1,PWR_3V3,123.225,74.0,0.9,0.95,0.0,0.0,True,True
+C26,2,PWR_GND,124.775,74.0,0.9,0.95,0.0,0.0,True,True
+C27,1,PWR_3V3,157.05,74.0,1.0,1.45,0.0,0.0,True,True
+C27,2,PWR_GND,158.95,74.0,1.0,1.45,0.0,0.0,True,True
+C28,1,PWR_3V3,93.265,81.5,0.9,0.95,0.0,0.0,True,True
+C28,2,PWR_GND,94.815,81.5,0.9,0.95,0.0,0.0,True,True
+C29,1,PWR_3V3,127.265,81.5,0.9,0.95,0.0,0.0,True,True
+C29,2,PWR_GND,128.815,81.5,0.9,0.95,0.0,0.0,True,True
+C3,1,PHASE_U_SW,88.69,100.555,0.9,0.95,90.0,0.0,True,True
+C3,2,/Phase U GaN half-bridge/U_BOOT,88.69,99.005,0.9,0.95,90.0,0.0,True,True
+C30,1,PWR_3V3,161.09,81.5,1.0,1.45,0.0,0.0,True,True
+C30,2,PWR_GND,162.99,81.5,1.0,1.45,0.0,0.0,True,True
+C31,1,PWR_3V3,89.225,55.0,0.9,0.95,0.0,0.0,True,True
+C31,2,PWR_GND,90.775,55.0,0.9,0.95,0.0,0.0,True,True
+C32,1,/Three-phase shunt trip/SHUNT_REF_1V25,97.05,55.0,1.0,1.45,0.0,0.0,True,True
+C32,2,PWR_GND,98.95,55.0,1.0,1.45,0.0,0.0,True,True
+C33,1,PWR_3V3,126.55,57.0,1.0,1.45,0.0,0.0,True,True
+C33,2,PWR_GND,128.45,57.0,1.0,1.45,0.0,0.0,True,True
+C34,1,PWR_3V3,114.05,55.0,1.0,1.45,0.0,0.0,True,True
+C34,2,PWR_GND,115.95,55.0,1.0,1.45,0.0,0.0,True,True
+C35,1,PWR_3V3,140.05,60.0,1.0,1.45,0.0,0.0,True,True
+C35,2,PWR_GND,141.95,60.0,1.0,1.45,0.0,0.0,True,True
+C36,1,CTRL_3V3,159.225,147.0,0.9,0.95,0.0,0.0,True,True
+C36,2,CTRL_GND,160.775,147.0,0.9,0.95,0.0,0.0,True,True
+C37,1,CTRL_3V3,168.225,137.0,0.9,0.95,0.0,0.0,True,True
+C37,2,CTRL_GND,169.775,137.0,0.9,0.95,0.0,0.0,True,True
+C38,1,PWR_3V3,163.225,118.0,0.9,0.95,0.0,0.0,True,True
+C38,2,PWR_GND,164.775,118.0,0.9,0.95,0.0,0.0,True,True
+C39,1,CTRL_3V3,109.225,147.0,0.9,0.95,0.0,0.0,True,True
+C39,2,CTRL_GND,110.775,147.0,0.9,0.95,0.0,0.0,True,True
+C4,1,DC_BUS_POS,54.0,73.0,2.4,2.4,0.0,1.2,True,False
+C4,2,PWR_GND,61.5,73.0,2.4,2.4,0.0,1.2,True,False
+C40,1,DC_BUS_POS,75.79,99.85,1.3,4.8,90.0,0.0,True,True
+C40,2,PWR_GND,75.79,94.15,1.3,4.8,90.0,0.0,True,True
+C41,1,DC_BUS_POS,109.79,99.85,1.3,4.8,90.0,0.0,True,True
+C41,2,PWR_GND,109.79,94.15,1.3,4.8,90.0,0.0,True,True
+C42,1,DC_BUS_POS,143.79,99.85,1.3,4.8,90.0,0.0,True,True
+C42,2,PWR_GND,143.79,94.15,1.3,4.8,90.0,0.0,True,True
+C43,1,/DC bus and auxiliary supplies/AUX12_IN,168.2,54.12,0.56,0.62,270.0,0.0,True,True
+C43,2,/DC bus and auxiliary supplies/AUX12_RETURN,168.2,55.08,0.56,0.62,270.0,0.0,True,True
+C44,1,/DC bus and auxiliary supplies/AUX12_IN,170.0,53.975,0.9,0.95,90.0,0.0,True,True
+C44,2,/DC bus and auxiliary supplies/AUX12_RETURN,170.0,52.425,0.9,0.95,90.0,0.0,True,True
+C45,1,/DC bus and auxiliary supplies/AUX12_IN,173.0,53.875,1.15,2.7,90.0,0.0,True,True
+C45,2,/DC bus and auxiliary supplies/AUX12_RETURN,173.0,50.925,1.15,2.7,90.0,0.0,True,True
+C46,1,GATE_15V,153.3,52.675,0.9,0.95,90.0,0.0,True,True
+C46,2,PWR_GND,153.3,51.125,0.9,0.95,90.0,0.0,True,True
+C47,1,GATE_15V,151.3,52.75,1.0,1.45,90.0,0.0,True,True
+C47,2,PWR_GND,151.3,50.85,1.0,1.45,90.0,0.0,True,True
+C48,1,/DC bus and auxiliary supplies/BIAS_FB,152.4,56.225,0.9,0.95,270.0,0.0,True,True
+C48,2,PWR_GND,152.4,57.775,0.9,0.95,270.0,0.0,True,True
+C49,1,GATE_15V,148.6,52.975,1.15,1.8,90.0,0.0,True,True
+C49,2,PWR_GND,148.6,50.025,1.15,1.8,90.0,0.0,True,True
+C5,1,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,74.1075,96.6,0.735,0.62,180.0,0.0,True,True
+C5,2,/Phase U GaN half-bridge/U_GATE_RC_LOW,72.9725,96.6,0.735,0.62,180.0,0.0,True,True
+C50,1,CTRL_3V3,54.6,137.45,0.56,0.62,180.0,0.0,True,True
+C50,2,CTRL_GND,53.64,137.45,0.56,0.62,180.0,0.0,True,True
+C51,1,CTRL_3V3,58.6,137.45,0.56,0.62,180.0,0.0,True,True
+C51,2,CTRL_GND,57.64,137.45,0.56,0.62,180.0,0.0,True,True
+C52,1,CTRL_3V3,62.6,137.45,0.56,0.62,180.0,0.0,True,True
+C52,2,CTRL_GND,61.64,137.45,0.56,0.62,180.0,0.0,True,True
+C53,1,CTRL_3V3,66.6,137.45,0.56,0.62,180.0,0.0,True,True
+C53,2,CTRL_GND,65.64,137.45,0.56,0.62,180.0,0.0,True,True
+C54,1,CTRL_3V3,70.6,137.45,0.56,0.62,180.0,0.0,True,True
+C54,2,CTRL_GND,69.64,137.45,0.56,0.62,180.0,0.0,True,True
+C55,1,CTRL_3V3,74.6,137.45,0.56,0.62,180.0,0.0,True,True
+C55,2,CTRL_GND,73.64,137.45,0.56,0.62,180.0,0.0,True,True
+C6,1,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,89.9725,101.0,0.735,0.62,0.0,0.0,True,True
+C6,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,91.1075,101.0,0.735,0.62,0.0,0.0,True,True
+C7,1,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,108.1075,96.6,0.735,0.62,180.0,0.0,True,True
+C7,2,/Phase V GaN half-bridge/V_GATE_RC_LOW,106.9725,96.6,0.735,0.62,180.0,0.0,True,True
+C8,1,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,123.9725,101.0,0.735,0.62,0.0,0.0,True,True
+C8,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,125.1075,101.0,0.735,0.62,0.0,0.0,True,True
+C9,1,GATE_15V,92.59,96.9,1.0,1.45,0.0,0.0,True,True
+C9,2,PWR_GND,94.49,96.9,1.0,1.45,0.0,0.0,True,True
+H1,,,52.0,41.0,3.2,3.2,0.0,3.2,True,False
+H2,,,179.0,41.0,3.2,3.2,0.0,3.2,True,False
+H3,,,179.0,166.0,3.2,3.2,0.0,3.2,True,False
+H4,,,52.0,166.0,3.2,3.2,0.0,3.2,True,False
+J1,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,56.0,145.0,1.7,1.7,0.0,1.0,True,False
+J10,1,CTRL_3V3,64.0,162.0,1.7,1.7,0.0,1.0,True,False
+J11,1,CTRL_GND,71.0,162.0,1.7,1.7,0.0,1.0,True,False
+J13,1,CTRL_RUN_CMD,155.0,160.0,1.7,1.7,0.0,1.0,True,False
+J14,1,CTRL_ARM_EDGE,163.0,160.0,1.7,1.7,0.0,1.0,True,False
+J15,1,CTRL_ARMED_STATUS,171.0,160.0,1.7,1.7,0.0,1.0,True,False
+J16,1,/RS-422 encoder receiver/ENC_A_P,76.0,164.0,1.7,1.7,90.0,1.0,True,False
+J16,2,/RS-422 encoder receiver/ENC_A_N,78.54,164.0,1.7,1.7,90.0,1.0,True,False
+J16,3,/RS-422 encoder receiver/ENC_B_P,81.08,164.0,1.7,1.7,90.0,1.0,True,False
+J16,4,/RS-422 encoder receiver/ENC_B_N,83.62,164.0,1.7,1.7,90.0,1.0,True,False
+J16,5,/RS-422 encoder receiver/ENC_Z_P,86.16,164.0,1.7,1.7,90.0,1.0,True,False
+J16,6,/RS-422 encoder receiver/ENC_Z_N,88.7,164.0,1.7,1.7,90.0,1.0,True,False
+J16,7,/RS-422 encoder receiver/ENCODER_5V,91.24,164.0,1.7,1.7,90.0,1.0,True,False
+J16,8,CTRL_GND,93.78,164.0,1.7,1.7,90.0,1.0,True,False
+J17,1,/RS-422 encoder receiver/CTRL_QEP_A,120.0,161.0,1.7,1.7,90.0,1.0,True,False
+J17,2,/RS-422 encoder receiver/CTRL_QEP_B,122.54,161.0,1.7,1.7,90.0,1.0,True,False
+J17,3,/RS-422 encoder receiver/CTRL_QEP_INDEX,125.08,161.0,1.7,1.7,90.0,1.0,True,False
+J17,4,CTRL_GND,127.62,161.0,1.7,1.7,90.0,1.0,True,False
+J18,1,/RS-422 encoder receiver/ENCODER_5V,138.0,160.0,1.7,1.7,0.0,1.0,True,False
+J18,2,CTRL_GND,138.0,162.54,1.7,1.7,0.0,1.0,True,False
+J2,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,60.0,145.0,1.7,1.7,0.0,1.0,True,False
+J20,1,DC_BUS_POS,64.0,46.0,3.3,3.3,0.0,1.3,True,False
+J20,2,unconnected-(J20-Pin_2-Pad2),73.52,46.0,3.3,3.3,0.0,1.3,True,False
+J20,3,PWR_GND,83.04,46.0,3.3,3.3,0.0,1.3,True,False
+J21,1,/DC bus and auxiliary supplies/AUX12_RETURN,173.0,78.0,2.6,2.6,0.0,1.3,True,False
+J21,2,/DC bus and auxiliary supplies/AUX12_IN,178.08,78.0,2.6,2.6,0.0,1.3,True,False
+J3,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,64.0,145.0,1.7,1.7,0.0,1.0,True,False
+J32,1,/Hall current sensors and motor output/MOTOR_U,91.5,113.0,3.3,3.3,0.0,1.3,True,False
+J32,2,/Hall current sensors and motor output/MOTOR_V,101.02,113.0,3.3,3.3,0.0,1.3,True,False
+J32,3,/Hall current sensors and motor output/MOTOR_W,110.54,113.0,3.3,3.3,0.0,1.3,True,False
+J4,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,68.0,145.0,1.7,1.7,0.0,1.0,True,False
+J5,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,72.0,145.0,1.7,1.7,0.0,1.0,True,False
+J6,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,76.0,145.0,1.7,1.7,0.0,1.0,True,False
+J7,1,/Hall current sensors and motor output/HALL_U_CURRENT,81.0,145.0,1.7,1.7,0.0,1.0,True,False
+J8,1,/Hall current sensors and motor output/HALL_V_CURRENT,115.0,145.0,1.7,1.7,0.0,1.0,True,False
+J9,1,/Hall current sensors and motor output/HALL_W_CURRENT,149.0,145.0,1.7,1.7,0.0,1.0,True,False
+R1,1,/Phase U GaN half-bridge/U_GATE_LOW,72.54,93.49,0.54,0.64,270.0,0.0,True,True
+R1,2,/Phase U GaN half-bridge/U_GATE_RC_LOW,72.54,94.51,0.54,0.64,270.0,0.0,True,True
+R13,1,/Phase W GaN half-bridge/W_GATE_LOW,140.54,93.49,0.54,0.64,270.0,0.0,True,True
+R13,2,/Phase W GaN half-bridge/W_GATE_RC_LOW,140.54,94.51,0.54,0.64,270.0,0.0,True,True
+R14,1,/Phase W GaN half-bridge/W_GATE_HIGH,159.54,103.51,0.54,0.64,90.0,0.0,True,True
+R14,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,159.54,102.49,0.54,0.64,90.0,0.0,True,True
+R15,1,/Phase W GaN half-bridge/W_GATE_LOW,143.04,93.49,0.54,0.64,270.0,0.0,True,True
+R15,2,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,143.04,94.51,0.54,0.64,270.0,0.0,True,True
+R16,1,/Phase W GaN half-bridge/W_GATE_HIGH,156.54,103.51,0.54,0.64,90.0,0.0,True,True
+R16,2,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,156.54,102.49,0.54,0.64,90.0,0.0,True,True
+R17,1,PWR_GND,88.465,88.0,1.225,3.35,180.0,0.0,True,True
+R17,2,SHUNT_U_TOP,82.54,88.0,1.225,3.35,180.0,0.0,True,True
+R18,1,PWR_GND,122.465,88.0,1.225,3.35,180.0,0.0,True,True
+R18,2,SHUNT_V_TOP,116.54,88.0,1.225,3.35,180.0,0.0,True,True
+R19,1,PWR_GND,156.465,88.0,1.225,3.35,180.0,0.0,True,True
+R19,2,SHUNT_W_TOP,150.54,88.0,1.225,3.35,180.0,0.0,True,True
+R2,1,/Phase U GaN half-bridge/U_GATE_LOW,75.04,93.49,0.54,0.64,270.0,0.0,True,True
+R2,2,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,75.04,94.51,0.54,0.64,270.0,0.0,True,True
+R22,1,/Phase U GaN half-bridge/U_GAN_IN_HIGH,92.715,94.0,0.8,0.95,0.0,0.0,True,True
+R22,2,PWR_GND,94.365,94.0,0.8,0.95,0.0,0.0,True,True
+R23,1,/Phase U GaN half-bridge/U_GAN_IN_LOW,92.715,91.0,0.8,0.95,0.0,0.0,True,True
+R23,2,PWR_GND,94.365,91.0,0.8,0.95,0.0,0.0,True,True
+R24,1,/Phase V GaN half-bridge/V_GAN_IN_HIGH,126.715,94.0,0.8,0.95,0.0,0.0,True,True
+R24,2,PWR_GND,128.365,94.0,0.8,0.95,0.0,0.0,True,True
+R25,1,/Phase V GaN half-bridge/V_GAN_IN_LOW,126.715,91.0,0.8,0.95,0.0,0.0,True,True
+R25,2,PWR_GND,128.365,91.0,0.8,0.95,0.0,0.0,True,True
+R26,1,/Phase W GaN half-bridge/W_GAN_IN_HIGH,160.715,94.0,0.8,0.95,0.0,0.0,True,True
+R26,2,PWR_GND,162.365,94.0,0.8,0.95,0.0,0.0,True,True
+R27,1,/Phase W GaN half-bridge/W_GAN_IN_LOW,160.715,91.0,0.8,0.95,0.0,0.0,True,True
+R27,2,PWR_GND,162.365,91.0,0.8,0.95,0.0,0.0,True,True
+R3,1,/Phase U GaN half-bridge/U_GATE_HIGH,91.54,103.51,0.54,0.64,90.0,0.0,True,True
+R3,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,91.54,102.49,0.54,0.64,90.0,0.0,True,True
+R34,1,CTRL_3V3,85.175,138.0,0.8,0.95,0.0,0.0,True,True
+R34,2,/Hall current sensors and motor output/HALL_U_THRESHOLD,86.825,138.0,0.8,0.95,0.0,0.0,True,True
+R35,1,/Hall current sensors and motor output/HALL_U_THRESHOLD,85.175,141.0,0.8,0.95,0.0,0.0,True,True
+R35,2,CTRL_GND,86.825,141.0,0.8,0.95,0.0,0.0,True,True
+R36,1,CTRL_3V3,119.175,138.0,0.8,0.95,0.0,0.0,True,True
+R36,2,/Hall current sensors and motor output/HALL_V_THRESHOLD,120.825,138.0,0.8,0.95,0.0,0.0,True,True
+R37,1,/Hall current sensors and motor output/HALL_V_THRESHOLD,119.175,141.0,0.8,0.95,0.0,0.0,True,True
+R37,2,CTRL_GND,120.825,141.0,0.8,0.95,0.0,0.0,True,True
+R38,1,CTRL_3V3,153.175,138.0,0.8,0.95,0.0,0.0,True,True
+R38,2,/Hall current sensors and motor output/HALL_W_THRESHOLD,154.825,138.0,0.8,0.95,0.0,0.0,True,True
+R39,1,/Hall current sensors and motor output/HALL_W_THRESHOLD,153.175,141.0,0.8,0.95,0.0,0.0,True,True
+R39,2,CTRL_GND,154.825,141.0,0.8,0.95,0.0,0.0,True,True
+R4,1,/Phase U GaN half-bridge/U_GATE_HIGH,88.54,103.51,0.54,0.64,90.0,0.0,True,True
+R4,2,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,88.54,102.49,0.54,0.64,90.0,0.0,True,True
+R40,1,CTRL_3V3,159.175,140.0,0.8,0.95,0.0,0.0,True,True
+R40,2,HALL_OC_N,160.825,140.0,0.8,0.95,0.0,0.0,True,True
+R41,1,SHUNT_U_TOP,72.825,83.0,0.8,0.95,180.0,0.0,True,True
+R41,2,/Three-phase shunt trip/SHUNT_U_SENSE,71.175,83.0,0.8,0.95,180.0,0.0,True,True
+R42,1,/Three-phase shunt trip/SHUNT_REF_1V25,70.175,78.0,0.8,0.95,0.0,0.0,True,True
+R42,2,/Three-phase shunt trip/SHUNT_U_SENSE,71.825,78.0,0.8,0.95,0.0,0.0,True,True
+R43,1,SHUNT_V_TOP,106.825,83.0,0.8,0.95,180.0,0.0,True,True
+R43,2,/Three-phase shunt trip/SHUNT_V_SENSE,105.175,83.0,0.8,0.95,180.0,0.0,True,True
+R44,1,/Three-phase shunt trip/SHUNT_REF_1V25,104.175,78.0,0.8,0.95,0.0,0.0,True,True
+R44,2,/Three-phase shunt trip/SHUNT_V_SENSE,105.825,78.0,0.8,0.95,0.0,0.0,True,True
+R45,1,SHUNT_W_TOP,140.825,83.0,0.8,0.95,180.0,0.0,True,True
+R45,2,/Three-phase shunt trip/SHUNT_W_SENSE,139.175,83.0,0.8,0.95,180.0,0.0,True,True
+R46,1,/Three-phase shunt trip/SHUNT_REF_1V25,138.175,78.0,0.8,0.95,0.0,0.0,True,True
+R46,2,/Three-phase shunt trip/SHUNT_W_SENSE,139.825,78.0,0.8,0.95,0.0,0.0,True,True
+R47,1,/Three-phase shunt trip/SHUNT_REF_1V25,87.175,62.0,0.8,0.95,0.0,0.0,True,True
+R47,2,/Three-phase shunt trip/SHUNT_TRIP_HIGH,88.825,62.0,0.8,0.95,0.0,0.0,True,True
+R48,1,/Three-phase shunt trip/SHUNT_TRIP_HIGH,92.175,62.0,0.8,0.95,0.0,0.0,True,True
+R48,2,PWR_GND,93.825,62.0,0.8,0.95,0.0,0.0,True,True
+R49,1,/Three-phase shunt trip/SHUNT_REF_1V25,99.175,62.0,0.8,0.95,0.0,0.0,True,True
+R49,2,/Three-phase shunt trip/SHUNT_TRIP_LOW,100.825,62.0,0.8,0.95,0.0,0.0,True,True
+R5,1,/Phase V GaN half-bridge/V_GATE_LOW,106.54,93.49,0.54,0.64,270.0,0.0,True,True
+R5,2,/Phase V GaN half-bridge/V_GATE_RC_LOW,106.54,94.51,0.54,0.64,270.0,0.0,True,True
+R50,1,/Three-phase shunt trip/SHUNT_TRIP_LOW,104.175,62.0,0.8,0.95,0.0,0.0,True,True
+R50,2,PWR_GND,105.825,62.0,0.8,0.95,0.0,0.0,True,True
+R51,1,PWR_3V3,112.175,67.0,0.8,0.95,0.0,0.0,True,True
+R51,2,POWER_TRIP_N,113.825,67.0,0.8,0.95,0.0,0.0,True,True
+R52,1,POWER_ARMED,117.175,67.0,0.8,0.95,0.0,0.0,True,True
+R52,2,PWR_GND,118.825,67.0,0.8,0.95,0.0,0.0,True,True
+R53,1,CTRL_RUN_CMD,155.0875,152.0,1.025,1.4,0.0,0.0,True,True
+R53,2,CTRL_GND,156.9125,152.0,1.025,1.4,0.0,0.0,True,True
+R54,1,CTRL_ARM_EDGE,159.0875,152.0,1.025,1.4,0.0,0.0,True,True
+R54,2,CTRL_GND,160.9125,152.0,1.025,1.4,0.0,0.0,True,True
+R55,1,CTRL_ARMED_STATUS,163.0875,152.0,1.025,1.4,0.0,0.0,True,True
+R55,2,CTRL_GND,164.9125,152.0,1.025,1.4,0.0,0.0,True,True
+R56,1,/Run interlock and arm latch/POWER_RUN_CMD,129.175,66.0,0.8,0.95,0.0,0.0,True,True
+R56,2,PWR_GND,130.825,66.0,0.8,0.95,0.0,0.0,True,True
+R57,1,/Run interlock and arm latch/POWER_ARM_EDGE,137.175,66.0,0.8,0.95,0.0,0.0,True,True
+R57,2,PWR_GND,138.825,66.0,0.8,0.95,0.0,0.0,True,True
+R58,1,/RS-422 encoder receiver/ENC_A_P,93.175,152.0,0.8,0.95,0.0,0.0,True,True
+R58,2,/RS-422 encoder receiver/ENC_A_N,94.825,152.0,0.8,0.95,0.0,0.0,True,True
+R59,1,/RS-422 encoder receiver/ENC_B_P,93.175,155.0,0.8,0.95,0.0,0.0,True,True
+R59,2,/RS-422 encoder receiver/ENC_B_N,94.825,155.0,0.8,0.95,0.0,0.0,True,True
+R6,1,/Phase V GaN half-bridge/V_GATE_HIGH,125.54,103.51,0.54,0.64,90.0,0.0,True,True
+R6,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,125.54,102.49,0.54,0.64,90.0,0.0,True,True
+R60,1,/RS-422 encoder receiver/ENC_Z_P,93.175,158.0,0.8,0.95,0.0,0.0,True,True
+R60,2,/RS-422 encoder receiver/ENC_Z_N,94.825,158.0,0.8,0.95,0.0,0.0,True,True
+R61,1,/DC bus and auxiliary supplies/AUX12_IN,176.0,59.175,0.8,0.95,270.0,0.0,True,True
+R61,2,/DC bus and auxiliary supplies/AUX_EN,176.0,60.825,0.8,0.95,270.0,0.0,True,True
+R62,1,/DC bus and auxiliary supplies/AUX_EN,172.0,60.825,0.8,0.95,90.0,0.0,True,True
+R62,2,/DC bus and auxiliary supplies/AUX12_RETURN,172.0,59.175,0.8,0.95,90.0,0.0,True,True
+R63,1,GATE_15V,146.175,56.175,0.8,0.95,0.0,0.0,True,True
+R63,2,/DC bus and auxiliary supplies/BIAS_FB,147.825,56.175,0.8,0.95,0.0,0.0,True,True
+R64,1,/DC bus and auxiliary supplies/BIAS_FB,150.0,56.175,0.8,0.95,270.0,0.0,True,True
+R64,2,PWR_GND,150.0,57.825,0.8,0.95,270.0,0.0,True,True
+R65,1,DC_BUS_POS,92.0375,41.5,1.225,3.35,0.0,0.0,True,True
+R65,2,/DC bus and auxiliary supplies/BLEED_A,97.9625,41.5,1.225,3.35,0.0,0.0,True,True
+R66,1,/DC bus and auxiliary supplies/BLEED_A,104.0375,41.5,1.225,3.35,0.0,0.0,True,True
+R66,2,/DC bus and auxiliary supplies/BLEED_B,109.9625,41.5,1.225,3.35,0.0,0.0,True,True
+R67,1,/DC bus and auxiliary supplies/BLEED_B,116.0375,41.5,1.225,3.35,0.0,0.0,True,True
+R67,2,/DC bus and auxiliary supplies/BLEED_C,121.9625,41.5,1.225,3.35,0.0,0.0,True,True
+R68,1,/DC bus and auxiliary supplies/BLEED_C,128.0375,41.5,1.225,3.35,0.0,0.0,True,True
+R68,2,PWR_GND,133.9625,41.5,1.225,3.35,0.0,0.0,True,True
+R69,1,GATE_15V,118.4375,52.0,1.225,3.35,0.0,0.0,True,True
+R69,2,LDO_IN,124.3625,52.0,1.225,3.35,0.0,0.0,True,True
+R7,1,/Phase V GaN half-bridge/V_GATE_LOW,109.04,93.49,0.54,0.64,270.0,0.0,True,True
+R7,2,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,109.04,94.51,0.54,0.64,270.0,0.0,True,True
+R8,1,/Phase V GaN half-bridge/V_GATE_HIGH,122.54,103.51,0.54,0.64,90.0,0.0,True,True
+R8,2,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,122.54,102.49,0.54,0.64,90.0,0.0,True,True
+RN1,1,CTRL_GND,66.0,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,2,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,68.54,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,3,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,71.08,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,4,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,73.62,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,5,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,76.16,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,78.7,151.0,1.6,1.6,0.0,0.8,True,False
+RN1,7,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,81.24,151.0,1.6,1.6,0.0,0.8,True,False
+U1,1,SHUNT_U_TOP,82.54,94.68,0.2,0.2,270.0,0.0,False,False
+U1,1,SHUNT_U_TOP,84.490131,93.225,0.85,0.3,90.0,0.0,False,False
+U1,10,/Phase U GaN half-bridge/U_DRIVER_OUT_LOW,79.765132,94.725,0.85,0.3,180.0,0.0,False,False
+U1,11,unconnected-(U1-NC2-Pad11),79.765132,95.375,0.85,0.3,180.0,0.0,False,False
+U1,12,unconnected-(U1-NC3-Pad12),79.765132,98.625,0.85,0.3,180.0,0.0,False,False
+U1,13,DC_BUS_POS,79.764882,99.275,0.85,0.3,180.0,0.0,False,False
+U1,13,DC_BUS_POS,79.98,99.925,0.2,0.2,270.0,0.0,False,False
+U1,14,DC_BUS_POS,79.764882,99.925,0.85,0.3,180.0,0.0,False,False
+U1,15,DC_BUS_POS,79.764882,100.575,0.85,0.3,180.0,0.0,False,False
+U1,16,PHASE_U_SW,82.540131,100.775,0.85,0.3,270.0,0.0,False,False
+U1,16,PHASE_U_SW,83.44,99.2,0.2,0.2,270.0,0.0,False,False
+U1,17,PHASE_U_SW,83.190131,100.775,0.85,0.3,270.0,0.0,False,False
+U1,18,PHASE_U_SW,83.840131,100.775,0.85,0.3,270.0,0.0,False,False
+U1,19,PHASE_U_SW,84.490131,100.775,0.85,0.3,270.0,0.0,False,False
+U1,2,SHUNT_U_TOP,83.840131,93.225,0.85,0.3,90.0,0.0,False,False
+U1,20,/Phase U GaN half-bridge/U_GATE_HIGH,85.315131,100.575009,0.85,0.3,0.0,0.0,False,False
+U1,21,/Phase U GaN half-bridge/U_DRIVER_OUT_HIGH,85.315131,99.925009,0.85,0.3,0.0,0.0,False,False
+U1,22,PHASE_U_SW,85.139881,99.275009,1.2,0.3,0.0,0.0,False,False
+U1,23,/Phase U GaN half-bridge/U_BOOT,85.315131,98.625009,0.85,0.3,0.0,0.0,False,False
+U1,24,GATE_15V,85.315131,95.375,0.85,0.3,0.0,0.0,False,False
+U1,25,/Phase U GaN half-bridge/U_GAN_IN_HIGH,85.315131,94.725,0.85,0.3,0.0,0.0,False,False
+U1,26,/Phase U GaN half-bridge/U_GAN_IN_LOW,85.315131,94.075,0.85,0.3,0.0,0.0,False,False
+U1,27,PWR_GND,85.315131,93.425,0.85,0.3,0.0,0.0,False,False
+U1,3,SHUNT_U_TOP,83.190131,93.225,0.85,0.3,90.0,0.0,False,False
+U1,4,SHUNT_U_TOP,82.540131,93.225,0.85,0.3,90.0,0.0,False,False
+U1,5,SHUNT_U_TOP,81.890132,93.225,0.85,0.3,90.0,0.0,False,False
+U1,6,SHUNT_U_TOP,81.240132,93.225,0.85,0.3,90.0,0.0,False,False
+U1,7,SHUNT_U_TOP,80.590132,93.225,0.85,0.3,90.0,0.0,False,False
+U1,8,/Phase U GaN half-bridge/U_GATE_LOW,79.765132,93.425,0.85,0.3,180.0,0.0,False,False
+U1,9,unconnected-(U1-NC1-Pad9),79.765132,94.075,0.85,0.3,180.0,0.0,False,False
+U10,1,POWER_TRIP_N,114.525,73.095,1.95,0.6,0.0,0.0,True,True
+U10,2,/Three-phase shunt trip/SHUNT_V_SENSE,114.525,74.365,1.95,0.6,0.0,0.0,True,True
+U10,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,114.525,75.635,1.95,0.6,0.0,0.0,True,True
+U10,4,PWR_GND,114.525,76.905,1.95,0.6,0.0,0.0,True,True
+U10,5,/Three-phase shunt trip/SHUNT_V_SENSE,119.475,76.905,1.95,0.6,0.0,0.0,True,True
+U10,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,119.475,75.635,1.95,0.6,0.0,0.0,True,True
+U10,7,POWER_TRIP_N,119.475,74.365,1.95,0.6,0.0,0.0,True,True
+U10,8,PWR_3V3,119.475,73.095,1.95,0.6,0.0,0.0,True,True
+U11,1,POWER_TRIP_N,148.525,73.095,1.95,0.6,0.0,0.0,True,True
+U11,2,/Three-phase shunt trip/SHUNT_W_SENSE,148.525,74.365,1.95,0.6,0.0,0.0,True,True
+U11,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,148.525,75.635,1.95,0.6,0.0,0.0,True,True
+U11,4,PWR_GND,148.525,76.905,1.95,0.6,0.0,0.0,True,True
+U11,5,/Three-phase shunt trip/SHUNT_W_SENSE,153.475,76.905,1.95,0.6,0.0,0.0,True,True
+U11,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,153.475,75.635,1.95,0.6,0.0,0.0,True,True
+U11,7,POWER_TRIP_N,153.475,74.365,1.95,0.6,0.0,0.0,True,True
+U11,8,PWR_3V3,153.475,73.095,1.95,0.6,0.0,0.0,True,True
+U12,1,PWR_PWM_U_H,93.14,85.25,1.25,0.35,0.0,0.0,True,True
+U12,2,POWER_ARMED,93.14,85.75,1.25,0.35,0.0,0.0,True,True
+U12,3,/Phase U GaN half-bridge/U_GAN_IN_LOW,93.14,86.25,1.25,0.35,0.0,0.0,True,True
+U12,4,PWR_GND,93.14,86.75,1.25,0.35,0.0,0.0,True,True
+U12,5,PWR_PWM_U_L,95.94,86.75,1.25,0.35,0.0,0.0,True,True
+U12,6,POWER_ARMED,95.94,86.25,1.25,0.35,0.0,0.0,True,True
+U12,7,/Phase U GaN half-bridge/U_GAN_IN_HIGH,95.94,85.75,1.25,0.35,0.0,0.0,True,True
+U12,8,PWR_3V3,95.94,85.25,1.25,0.35,0.0,0.0,True,True
+U13,1,PWR_PWM_V_H,127.14,85.25,1.25,0.35,0.0,0.0,True,True
+U13,2,POWER_ARMED,127.14,85.75,1.25,0.35,0.0,0.0,True,True
+U13,3,/Phase V GaN half-bridge/V_GAN_IN_LOW,127.14,86.25,1.25,0.35,0.0,0.0,True,True
+U13,4,PWR_GND,127.14,86.75,1.25,0.35,0.0,0.0,True,True
+U13,5,PWR_PWM_V_L,129.94,86.75,1.25,0.35,0.0,0.0,True,True
+U13,6,POWER_ARMED,129.94,86.25,1.25,0.35,0.0,0.0,True,True
+U13,7,/Phase V GaN half-bridge/V_GAN_IN_HIGH,129.94,85.75,1.25,0.35,0.0,0.0,True,True
+U13,8,PWR_3V3,129.94,85.25,1.25,0.35,0.0,0.0,True,True
+U14,1,PWR_PWM_W_H,161.14,85.25,1.25,0.35,0.0,0.0,True,True
+U14,2,POWER_ARMED,161.14,85.75,1.25,0.35,0.0,0.0,True,True
+U14,3,/Phase W GaN half-bridge/W_GAN_IN_LOW,161.14,86.25,1.25,0.35,0.0,0.0,True,True
+U14,4,PWR_GND,161.14,86.75,1.25,0.35,0.0,0.0,True,True
+U14,5,PWR_PWM_W_L,163.94,86.75,1.25,0.35,0.0,0.0,True,True
+U14,6,POWER_ARMED,163.94,86.25,1.25,0.35,0.0,0.0,True,True
+U14,7,/Phase W GaN half-bridge/W_GAN_IN_HIGH,163.94,85.75,1.25,0.35,0.0,0.0,True,True
+U14,8,PWR_3V3,163.94,85.25,1.25,0.35,0.0,0.0,True,True
+U15,1,PWR_3V3,93.0625,54.05,1.475,0.6,0.0,0.0,True,True
+U15,2,/Three-phase shunt trip/SHUNT_REF_1V25,93.0625,55.95,1.475,0.6,0.0,0.0,True,True
+U15,3,PWR_GND,94.9375,55.0,1.475,0.6,0.0,0.0,True,True
+U16,1,POWER_TRIP_N,109.8625,57.05,1.325,0.6,0.0,0.0,True,True
+U16,2,PWR_GND,109.8625,58.0,1.325,0.6,0.0,0.0,True,True
+U16,3,PWR_3V3,109.8625,58.95,1.325,0.6,0.0,0.0,True,True
+U16,4,unconnected-(U16-CT-Pad4),112.1375,58.95,1.325,0.6,0.0,0.0,True,True
+U16,5,PWR_3V3,112.1375,58.0,1.325,0.6,0.0,0.0,True,True
+U16,6,PWR_3V3,112.1375,57.05,1.325,0.6,0.0,0.0,True,True
+U17,1,unconnected-(U17-NC-Pad1),122.8625,59.05,1.325,0.6,0.0,0.0,True,True
+U17,2,/Run interlock and arm latch/POWER_RUN_CMD,122.8625,60.0,1.325,0.6,0.0,0.0,True,True
+U17,3,PWR_GND,122.8625,60.95,1.325,0.6,0.0,0.0,True,True
+U17,4,POWER_TRIP_N,125.1375,60.95,1.325,0.6,0.0,0.0,True,True
+U17,5,PWR_3V3,125.1375,59.05,1.325,0.6,0.0,0.0,True,True
+U18,1,/Run interlock and arm latch/POWER_ARM_EDGE,134.6,59.25,1.25,0.35,0.0,0.0,True,True
+U18,2,PWR_3V3,134.6,59.75,1.25,0.35,0.0,0.0,True,True
+U18,3,unconnected-(U18-Q_N-Pad3),134.6,60.25,1.25,0.35,0.0,0.0,True,True
+U18,4,PWR_GND,134.6,60.75,1.25,0.35,0.0,0.0,True,True
+U18,5,POWER_ARMED,137.4,60.75,1.25,0.35,0.0,0.0,True,True
+U18,6,POWER_TRIP_N,137.4,60.25,1.25,0.35,0.0,0.0,True,True
+U18,7,PWR_3V3,137.4,59.75,1.25,0.35,0.0,0.0,True,True
+U18,8,PWR_3V3,137.4,59.25,1.25,0.35,0.0,0.0,True,True
+U19,1,CTRL_3V3,163.555,130.875,1.65,0.6,90.0,0.0,True,True
+U19,10,PWR_3V3,171.175,121.125,1.65,0.6,90.0,0.0,True,True
+U19,11,unconnected-(U19-NC-Pad11),169.905,121.125,1.65,0.6,90.0,0.0,True,True
+U19,12,POWER_ARMED,168.635,121.125,1.65,0.6,90.0,0.0,True,True
+U19,13,/Run interlock and arm latch/POWER_ARM_EDGE,167.365,121.125,1.65,0.6,90.0,0.0,True,True
+U19,14,/Run interlock and arm latch/POWER_RUN_CMD,166.095,121.125,1.65,0.6,90.0,0.0,True,True
+U19,15,PWR_GND,164.825,121.125,1.65,0.6,90.0,0.0,True,True
+U19,16,PWR_3V3,163.555,121.125,1.65,0.6,90.0,0.0,True,True
+U19,2,CTRL_GND,164.825,130.875,1.65,0.6,90.0,0.0,True,True
+U19,3,/Run interlock and arm latch/CTRL_RUN_ALLOWED,166.095,130.875,1.65,0.6,90.0,0.0,True,True
+U19,4,CTRL_ARM_EDGE,167.365,130.875,1.65,0.6,90.0,0.0,True,True
+U19,5,CTRL_ARMED_STATUS,168.635,130.875,1.65,0.6,90.0,0.0,True,True
+U19,6,unconnected-(U19-NC-Pad6),169.905,130.875,1.65,0.6,90.0,0.0,True,True
+U19,7,CTRL_3V3,171.175,130.875,1.65,0.6,90.0,0.0,True,True
+U19,8,CTRL_GND,172.445,130.875,1.65,0.6,90.0,0.0,True,True
+U19,9,PWR_GND,172.445,121.125,1.65,0.6,90.0,0.0,True,True
+U2,1,SHUNT_V_TOP,116.54,94.68,0.2,0.2,270.0,0.0,False,False
+U2,1,SHUNT_V_TOP,118.490131,93.225,0.85,0.3,90.0,0.0,False,False
+U2,10,/Phase V GaN half-bridge/V_DRIVER_OUT_LOW,113.765132,94.725,0.85,0.3,180.0,0.0,False,False
+U2,11,unconnected-(U2-NC2-Pad11),113.765132,95.375,0.85,0.3,180.0,0.0,False,False
+U2,12,unconnected-(U2-NC3-Pad12),113.765132,98.625,0.85,0.3,180.0,0.0,False,False
+U2,13,DC_BUS_POS,113.764882,99.275,0.85,0.3,180.0,0.0,False,False
+U2,13,DC_BUS_POS,113.98,99.925,0.2,0.2,270.0,0.0,False,False
+U2,14,DC_BUS_POS,113.764882,99.925,0.85,0.3,180.0,0.0,False,False
+U2,15,DC_BUS_POS,113.764882,100.575,0.85,0.3,180.0,0.0,False,False
+U2,16,PHASE_V_SW,116.540131,100.775,0.85,0.3,270.0,0.0,False,False
+U2,16,PHASE_V_SW,117.44,99.2,0.2,0.2,270.0,0.0,False,False
+U2,17,PHASE_V_SW,117.190131,100.775,0.85,0.3,270.0,0.0,False,False
+U2,18,PHASE_V_SW,117.840131,100.775,0.85,0.3,270.0,0.0,False,False
+U2,19,PHASE_V_SW,118.490131,100.775,0.85,0.3,270.0,0.0,False,False
+U2,2,SHUNT_V_TOP,117.840131,93.225,0.85,0.3,90.0,0.0,False,False
+U2,20,/Phase V GaN half-bridge/V_GATE_HIGH,119.315131,100.575009,0.85,0.3,0.0,0.0,False,False
+U2,21,/Phase V GaN half-bridge/V_DRIVER_OUT_HIGH,119.315131,99.925009,0.85,0.3,0.0,0.0,False,False
+U2,22,PHASE_V_SW,119.139881,99.275009,1.2,0.3,0.0,0.0,False,False
+U2,23,/Phase V GaN half-bridge/V_BOOT,119.315131,98.625009,0.85,0.3,0.0,0.0,False,False
+U2,24,GATE_15V,119.315131,95.375,0.85,0.3,0.0,0.0,False,False
+U2,25,/Phase V GaN half-bridge/V_GAN_IN_HIGH,119.315131,94.725,0.85,0.3,0.0,0.0,False,False
+U2,26,/Phase V GaN half-bridge/V_GAN_IN_LOW,119.315131,94.075,0.85,0.3,0.0,0.0,False,False
+U2,27,PWR_GND,119.315131,93.425,0.85,0.3,0.0,0.0,False,False
+U2,3,SHUNT_V_TOP,117.190131,93.225,0.85,0.3,90.0,0.0,False,False
+U2,4,SHUNT_V_TOP,116.540131,93.225,0.85,0.3,90.0,0.0,False,False
+U2,5,SHUNT_V_TOP,115.890132,93.225,0.85,0.3,90.0,0.0,False,False
+U2,6,SHUNT_V_TOP,115.240132,93.225,0.85,0.3,90.0,0.0,False,False
+U2,7,SHUNT_V_TOP,114.590132,93.225,0.85,0.3,90.0,0.0,False,False
+U2,8,/Phase V GaN half-bridge/V_GATE_LOW,113.765132,93.425,0.85,0.3,180.0,0.0,False,False
+U2,9,unconnected-(U2-NC1-Pad9),113.765132,94.075,0.85,0.3,180.0,0.0,False,False
+U20,1,CTRL_RUN_CMD,154.8625,146.05,1.325,0.6,0.0,0.0,True,True
+U20,2,HALL_OC_N,154.8625,147.0,1.325,0.6,0.0,0.0,True,True
+U20,3,CTRL_GND,154.8625,147.95,1.325,0.6,0.0,0.0,True,True
+U20,4,/Run interlock and arm latch/CTRL_RUN_ALLOWED,157.1375,147.95,1.325,0.6,0.0,0.0,True,True
+U20,5,CTRL_3V3,157.1375,146.05,1.325,0.6,0.0,0.0,True,True
+U21,1,/RS-422 encoder receiver/ENC_A_N,104.525,149.555,1.95,0.6,0.0,0.0,True,True
+U21,10,/RS-422 encoder receiver/ENC_Z_P,109.475,157.175,1.95,0.6,0.0,0.0,True,True
+U21,11,/RS-422 encoder receiver/CTRL_QEP_INDEX,109.475,155.905,1.95,0.6,0.0,0.0,True,True
+U21,12,CTRL_GND,109.475,154.635,1.95,0.6,0.0,0.0,True,True
+U21,13,unconnected-(U21-4Y-Pad13),109.475,153.365,1.95,0.6,0.0,0.0,True,True
+U21,14,CTRL_3V3,109.475,152.095,1.95,0.6,0.0,0.0,True,True
+U21,15,CTRL_GND,109.475,150.825,1.95,0.6,0.0,0.0,True,True
+U21,16,CTRL_3V3,109.475,149.555,1.95,0.6,0.0,0.0,True,True
+U21,2,/RS-422 encoder receiver/ENC_A_P,104.525,150.825,1.95,0.6,0.0,0.0,True,True
+U21,3,/RS-422 encoder receiver/CTRL_QEP_A,104.525,152.095,1.95,0.6,0.0,0.0,True,True
+U21,4,CTRL_3V3,104.525,153.365,1.95,0.6,0.0,0.0,True,True
+U21,5,/RS-422 encoder receiver/CTRL_QEP_B,104.525,154.635,1.95,0.6,0.0,0.0,True,True
+U21,6,/RS-422 encoder receiver/ENC_B_P,104.525,155.905,1.95,0.6,0.0,0.0,True,True
+U21,7,/RS-422 encoder receiver/ENC_B_N,104.525,157.175,1.95,0.6,0.0,0.0,True,True
+U21,8,CTRL_GND,104.525,158.445,1.95,0.6,0.0,0.0,True,True
+U21,9,/RS-422 encoder receiver/ENC_Z_N,109.475,158.445,1.95,0.6,0.0,0.0,True,True
+U22,1,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,57.525,1.85,0.45,180.0,0.0,True,True
+U22,10,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,51.675,1.85,0.45,180.0,0.0,True,True
+U22,11,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,51.025,1.85,0.45,180.0,0.0,True,True
+U22,12,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,50.375,1.85,0.45,180.0,0.0,True,True
+U22,13,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,49.725,1.85,0.45,180.0,0.0,True,True
+U22,14,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,49.075,1.85,0.45,180.0,0.0,True,True
+U22,15,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,48.425,1.85,0.45,180.0,0.0,True,True
+U22,16,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,47.775,1.85,0.45,180.0,0.0,True,True
+U22,17,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,47.125,1.85,0.45,180.0,0.0,True,True
+U22,18,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,46.475,1.85,0.45,180.0,0.0,True,True
+U22,19,PWR_GND,156.025,46.475,1.85,0.45,180.0,0.0,True,True
+U22,2,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,56.875,1.85,0.45,180.0,0.0,True,True
+U22,20,PWR_GND,156.025,47.125,1.85,0.45,180.0,0.0,True,True
+U22,21,PWR_GND,156.025,47.775,1.85,0.45,180.0,0.0,True,True
+U22,22,PWR_GND,156.025,48.425,1.85,0.45,180.0,0.0,True,True
+U22,23,PWR_GND,156.025,49.075,1.85,0.45,180.0,0.0,True,True
+U22,24,PWR_GND,156.025,49.725,1.85,0.45,180.0,0.0,True,True
+U22,25,PWR_GND,156.025,50.375,1.85,0.45,180.0,0.0,True,True
+U22,26,PWR_GND,156.025,51.025,1.85,0.45,180.0,0.0,True,True
+U22,27,PWR_GND,156.025,51.675,1.85,0.45,180.0,0.0,True,True
+U22,28,GATE_15V,156.025,52.325,1.85,0.45,180.0,0.0,True,True
+U22,29,GATE_15V,156.025,52.975,1.85,0.45,180.0,0.0,True,True
+U22,3,unconnected-(U22-PG-Pad3),165.975,56.225,1.85,0.45,180.0,0.0,True,True
+U22,30,PWR_GND,156.025,53.625,1.85,0.45,180.0,0.0,True,True
+U22,31,PWR_GND,156.025,54.275,1.85,0.45,180.0,0.0,True,True
+U22,32,unconnected-(U22-COM-Pad32),156.025,54.925,1.85,0.45,180.0,0.0,True,True
+U22,33,/DC bus and auxiliary supplies/BIAS_FB,156.025,55.575,1.85,0.45,180.0,0.0,True,True
+U22,34,/DC bus and auxiliary supplies/BIAS_FB,156.025,56.225,1.85,0.45,180.0,0.0,True,True
+U22,35,PWR_GND,156.025,56.875,1.85,0.45,180.0,0.0,True,True
+U22,36,PWR_GND,156.025,57.525,1.85,0.45,180.0,0.0,True,True
+U22,4,/DC bus and auxiliary supplies/AUX_EN,165.975,55.575,1.85,0.45,180.0,0.0,True,True
+U22,5,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,54.925,1.85,0.45,180.0,0.0,True,True
+U22,6,/DC bus and auxiliary supplies/AUX12_IN,165.975,54.275,1.85,0.45,180.0,0.0,True,True
+U22,7,/DC bus and auxiliary supplies/AUX12_IN,165.975,53.625,1.85,0.45,180.0,0.0,True,True
+U22,8,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,52.975,1.85,0.45,180.0,0.0,True,True
+U22,9,/DC bus and auxiliary supplies/AUX12_RETURN,165.975,52.325,1.85,0.45,180.0,0.0,True,True
+U23,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,54.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U23,2,CTRL_GND,54.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U23,3,CTRL_GND,55.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U23,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_H,55.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U23,5,CTRL_3V3,54.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U23,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,54.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U24,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_L,58.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U24,2,CTRL_GND,58.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U24,3,CTRL_GND,59.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U24,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_L,59.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U24,5,CTRL_3V3,58.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U24,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_U_H,58.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U25,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,62.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U25,2,CTRL_GND,62.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U25,3,CTRL_GND,63.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U25,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_H,63.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U25,5,CTRL_3V3,62.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U25,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,62.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U26,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_L,66.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U26,2,CTRL_GND,66.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U26,3,CTRL_GND,67.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U26,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_L,67.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U26,5,CTRL_3V3,66.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U26,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_V_H,66.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U27,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,70.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U27,2,CTRL_GND,70.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U27,3,CTRL_GND,71.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U27,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_H,71.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U27,5,CTRL_3V3,70.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U27,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,70.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U28,1,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_L,74.0,141.0875,1.025,0.35,90.0,0.0,True,True
+U28,2,CTRL_GND,74.65,141.0875,1.025,0.35,90.0,0.0,True,True
+U28,3,CTRL_GND,75.3,141.0875,1.025,0.35,90.0,0.0,True,True
+U28,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_L,75.3,139.4125,1.025,0.35,90.0,0.0,True,True
+U28,5,CTRL_3V3,74.65,139.4125,1.025,0.35,90.0,0.0,True,True
+U28,6,/PWM isolation and LaunchPad interfaces/CTRL_PWM_W_H,74.0,139.4125,1.025,0.35,90.0,0.0,True,True
+U3,1,SHUNT_W_TOP,150.54,94.68,0.2,0.2,270.0,0.0,False,False
+U3,1,SHUNT_W_TOP,152.490131,93.225,0.85,0.3,90.0,0.0,False,False
+U3,10,/Phase W GaN half-bridge/W_DRIVER_OUT_LOW,147.765132,94.725,0.85,0.3,180.0,0.0,False,False
+U3,11,unconnected-(U3-NC2-Pad11),147.765132,95.375,0.85,0.3,180.0,0.0,False,False
+U3,12,unconnected-(U3-NC3-Pad12),147.765132,98.625,0.85,0.3,180.0,0.0,False,False
+U3,13,DC_BUS_POS,147.764882,99.275,0.85,0.3,180.0,0.0,False,False
+U3,13,DC_BUS_POS,147.98,99.925,0.2,0.2,270.0,0.0,False,False
+U3,14,DC_BUS_POS,147.764882,99.925,0.85,0.3,180.0,0.0,False,False
+U3,15,DC_BUS_POS,147.764882,100.575,0.85,0.3,180.0,0.0,False,False
+U3,16,PHASE_W_SW,150.540131,100.775,0.85,0.3,270.0,0.0,False,False
+U3,16,PHASE_W_SW,151.44,99.2,0.2,0.2,270.0,0.0,False,False
+U3,17,PHASE_W_SW,151.190131,100.775,0.85,0.3,270.0,0.0,False,False
+U3,18,PHASE_W_SW,151.840131,100.775,0.85,0.3,270.0,0.0,False,False
+U3,19,PHASE_W_SW,152.490131,100.775,0.85,0.3,270.0,0.0,False,False
+U3,2,SHUNT_W_TOP,151.840131,93.225,0.85,0.3,90.0,0.0,False,False
+U3,20,/Phase W GaN half-bridge/W_GATE_HIGH,153.315131,100.575009,0.85,0.3,0.0,0.0,False,False
+U3,21,/Phase W GaN half-bridge/W_DRIVER_OUT_HIGH,153.315131,99.925009,0.85,0.3,0.0,0.0,False,False
+U3,22,PHASE_W_SW,153.139881,99.275009,1.2,0.3,0.0,0.0,False,False
+U3,23,/Phase W GaN half-bridge/W_BOOT,153.315131,98.625009,0.85,0.3,0.0,0.0,False,False
+U3,24,GATE_15V,153.315131,95.375,0.85,0.3,0.0,0.0,False,False
+U3,25,/Phase W GaN half-bridge/W_GAN_IN_HIGH,153.315131,94.725,0.85,0.3,0.0,0.0,False,False
+U3,26,/Phase W GaN half-bridge/W_GAN_IN_LOW,153.315131,94.075,0.85,0.3,0.0,0.0,False,False
+U3,27,PWR_GND,153.315131,93.425,0.85,0.3,0.0,0.0,False,False
+U3,3,SHUNT_W_TOP,151.190131,93.225,0.85,0.3,90.0,0.0,False,False
+U3,4,SHUNT_W_TOP,150.540131,93.225,0.85,0.3,90.0,0.0,False,False
+U3,5,SHUNT_W_TOP,149.890132,93.225,0.85,0.3,90.0,0.0,False,False
+U3,6,SHUNT_W_TOP,149.240132,93.225,0.85,0.3,90.0,0.0,False,False
+U3,7,SHUNT_W_TOP,148.590132,93.225,0.85,0.3,90.0,0.0,False,False
+U3,8,/Phase W GaN half-bridge/W_GATE_LOW,147.765132,93.425,0.85,0.3,180.0,0.0,False,False
+U3,9,unconnected-(U3-NC1-Pad9),147.765132,94.075,0.85,0.3,180.0,0.0,False,False
+U4,1,PHASE_U_SW,83.54,121.125,1.65,4.41,270.0,0.0,True,True
+U4,10,unconnected-(U4-NC-Pad10),85.445,130.875,1.65,0.6,270.0,0.0,True,True
+U4,2,/Hall current sensors and motor output/MOTOR_U,78.46,121.125,1.65,4.41,270.0,0.0,True,True
+U4,3,CTRL_GND,76.555,130.875,1.65,0.6,270.0,0.0,True,True
+U4,4,CTRL_GND,77.825,130.875,1.65,0.6,270.0,0.0,True,True
+U4,5,unconnected-(U4-VREF-Pad5),79.095,130.875,1.65,0.6,270.0,0.0,True,True
+U4,6,/Hall current sensors and motor output/HALL_U_CURRENT,80.365,130.875,1.65,0.6,270.0,0.0,True,True
+U4,7,HALL_OC_N,81.635,130.875,1.65,0.6,270.0,0.0,True,True
+U4,8,CTRL_3V3,82.905,130.875,1.65,0.6,270.0,0.0,True,True
+U4,9,/Hall current sensors and motor output/HALL_U_THRESHOLD,84.175,130.875,1.65,0.6,270.0,0.0,True,True
+U5,1,PHASE_V_SW,117.54,121.125,1.65,4.41,270.0,0.0,True,True
+U5,10,unconnected-(U5-NC-Pad10),119.445,130.875,1.65,0.6,270.0,0.0,True,True
+U5,2,/Hall current sensors and motor output/MOTOR_V,112.46,121.125,1.65,4.41,270.0,0.0,True,True
+U5,3,CTRL_GND,110.555,130.875,1.65,0.6,270.0,0.0,True,True
+U5,4,CTRL_GND,111.825,130.875,1.65,0.6,270.0,0.0,True,True
+U5,5,unconnected-(U5-VREF-Pad5),113.095,130.875,1.65,0.6,270.0,0.0,True,True
+U5,6,/Hall current sensors and motor output/HALL_V_CURRENT,114.365,130.875,1.65,0.6,270.0,0.0,True,True
+U5,7,HALL_OC_N,115.635,130.875,1.65,0.6,270.0,0.0,True,True
+U5,8,CTRL_3V3,116.905,130.875,1.65,0.6,270.0,0.0,True,True
+U5,9,/Hall current sensors and motor output/HALL_V_THRESHOLD,118.175,130.875,1.65,0.6,270.0,0.0,True,True
+U6,1,PHASE_W_SW,151.54,121.125,1.65,4.41,270.0,0.0,True,True
+U6,10,unconnected-(U6-NC-Pad10),153.445,130.875,1.65,0.6,270.0,0.0,True,True
+U6,2,/Hall current sensors and motor output/MOTOR_W,146.46,121.125,1.65,4.41,270.0,0.0,True,True
+U6,3,CTRL_GND,144.555,130.875,1.65,0.6,270.0,0.0,True,True
+U6,4,CTRL_GND,145.825,130.875,1.65,0.6,270.0,0.0,True,True
+U6,5,unconnected-(U6-VREF-Pad5),147.095,130.875,1.65,0.6,270.0,0.0,True,True
+U6,6,/Hall current sensors and motor output/HALL_W_CURRENT,148.365,130.875,1.65,0.6,270.0,0.0,True,True
+U6,7,HALL_OC_N,149.635,130.875,1.65,0.6,270.0,0.0,True,True
+U6,8,CTRL_3V3,150.905,130.875,1.65,0.6,270.0,0.0,True,True
+U6,9,/Hall current sensors and motor output/HALL_W_THRESHOLD,152.175,130.875,1.65,0.6,270.0,0.0,True,True
+U7,1,CTRL_3V3,53.555,130.875,1.65,0.6,90.0,0.0,True,True
+U7,10,PWR_PWM_W_L,61.175,121.125,1.65,0.6,90.0,0.0,True,True
+U7,11,PWR_PWM_W_H,59.905,121.125,1.65,0.6,90.0,0.0,True,True
+U7,12,PWR_PWM_V_L,58.635,121.125,1.65,0.6,90.0,0.0,True,True
+U7,13,PWR_PWM_V_H,57.365,121.125,1.65,0.6,90.0,0.0,True,True
+U7,14,PWR_PWM_U_L,56.095,121.125,1.65,0.6,90.0,0.0,True,True
+U7,15,PWR_PWM_U_H,54.825,121.125,1.65,0.6,90.0,0.0,True,True
+U7,16,PWR_3V3,53.555,121.125,1.65,0.6,90.0,0.0,True,True
+U7,2,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_H,54.825,130.875,1.65,0.6,90.0,0.0,True,True
+U7,3,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_U_L,56.095,130.875,1.65,0.6,90.0,0.0,True,True
+U7,4,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_H,57.365,130.875,1.65,0.6,90.0,0.0,True,True
+U7,5,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_V_L,58.635,130.875,1.65,0.6,90.0,0.0,True,True
+U7,6,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_H,59.905,130.875,1.65,0.6,90.0,0.0,True,True
+U7,7,/PWM isolation and LaunchPad interfaces/CTRL_SAFE_W_L,61.175,130.875,1.65,0.6,90.0,0.0,True,True
+U7,8,CTRL_GND,62.445,130.875,1.65,0.6,90.0,0.0,True,True
+U7,9,PWR_GND,62.445,121.125,1.65,0.6,90.0,0.0,True,True
+U8,1,PWR_3V3,131.0625,51.05,1.475,0.6,0.0,0.0,True,True
+U8,2,LDO_IN,131.0625,52.95,1.475,0.6,0.0,0.0,True,True
+U8,3,PWR_GND,132.9375,52.0,1.475,0.6,0.0,0.0,True,True
+U9,1,POWER_TRIP_N,80.525,73.095,1.95,0.6,0.0,0.0,True,True
+U9,2,/Three-phase shunt trip/SHUNT_U_SENSE,80.525,74.365,1.95,0.6,0.0,0.0,True,True
+U9,3,/Three-phase shunt trip/SHUNT_TRIP_HIGH,80.525,75.635,1.95,0.6,0.0,0.0,True,True
+U9,4,PWR_GND,80.525,76.905,1.95,0.6,0.0,0.0,True,True
+U9,5,/Three-phase shunt trip/SHUNT_U_SENSE,85.475,76.905,1.95,0.6,0.0,0.0,True,True
+U9,6,/Three-phase shunt trip/SHUNT_TRIP_LOW,85.475,75.635,1.95,0.6,0.0,0.0,True,True
+U9,7,POWER_TRIP_N,85.475,74.365,1.95,0.6,0.0,0.0,True,True
+U9,8,PWR_3V3,85.475,73.095,1.95,0.6,0.0,0.0,True,True
