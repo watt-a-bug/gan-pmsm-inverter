@@ -1,0 +1,427 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "77f9e502-97f7-40e1-93b9-5c742f0957f1")
+	(paper "A2")
+	(title_block
+		(title "Iteration 7 | Three-phase GaN inverter")
+		(rev "Iteration 7 | rebuilt schematic")
+	)
+	(lib_symbols)
+	(text "Three-phase GaN drive | power, protection, isolated control, and feedback"
+		(exclude_from_sim no)
+		(at 24 31 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "073ad2d3-1b0c-45fc-89c5-43d50a968707")
+	)
+	(text "Iteration 7 rebuilt schematic"
+		(exclude_from_sim no)
+		(at 24 24 0)
+		(effects
+			(font
+				(size 4 4)
+			)
+			(justify left)
+		)
+		(uuid "5e0cb1cf-aa24-4e3c-9189-3877400b1130")
+	)
+	(sheet
+		(at 24 152)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "31444a91-b1fa-49d0-9e6a-0bfbbee4d914")
+		(property "Sheetname" "Hall current sensors and motor output"
+			(at 52 149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "07_Hall_Sensors.kicad_sch"
+			(at 53 180 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 211 54)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3a814b71-e4a0-4920-b624-115f199b1062")
+		(property "Sheetname" "Phase U GaN half-bridge"
+			(at 239 51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "02_Phase_U.kicad_sch"
+			(at 240 82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 398 54)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5bff2df5-7f48-494c-be26-37faed7314e7")
+		(property "Sheetname" "Phase V GaN half-bridge"
+			(at 426 51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "03_Phase_V.kicad_sch"
+			(at 427 82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 211 152)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7450cae3-f9d9-4cff-a880-e2141ec7a4a0")
+		(property "Sheetname" "PWM isolation and LaunchPad interfaces"
+			(at 239 149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "08_PWM_and_LaunchPad.kicad_sch"
+			(at 240 180 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24 54)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b0a43af6-fa49-41bd-9138-89321ed8a467")
+		(property "Sheetname" "DC bus and auxiliary supplies"
+			(at 52 51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "01_Power_Supplies.kicad_sch"
+			(at 53 82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 398 103)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1")
+		(property "Sheetname" "Run interlock and arm latch"
+			(at 426 100 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "06_Clocked_Arm.kicad_sch"
+			(at 427 131 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24 103)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d92c8dce-68db-471e-92ba-805843f30b13")
+		(property "Sheetname" "Phase W GaN half-bridge"
+			(at 52 100 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "04_Phase_W.kicad_sch"
+			(at 53 131 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 211 103)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dc9578c6-ca29-4d8a-8825-5fb465a08d87")
+		(property "Sheetname" "Three-phase shunt trip"
+			(at 239 100 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "05_Shunt_Trip.kicad_sch"
+			(at 240 131 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 398 152)
+		(size 115 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ecb9e103-9f83-41f7-b963-ce8317bbd182")
+		(property "Sheetname" "RS-422 encoder receiver"
+			(at 426 149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Sheetfile" "09_Encoder.kicad_sch"
+			(at 427 180 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(instances
+			(project "Iteration_7"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

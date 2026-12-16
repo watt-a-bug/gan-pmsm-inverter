@@ -1,0 +1,5 @@
+Ref,Location,Candidate,Price INR each,Minimum quantity,Status,Source
+F1,External panel,Thelex TXPV-30 5 A gPV 1000 V DC 10x38 mm,90,100,Bulk quote only - pending lab review,https://www.thelex.co.in/dc-fuse.html
+FH1,External panel,Thelex TXDFH 30 A 1000 V DC 10x38 mm,80,10,Bulk quote only - confirm model and fault duty,https://www.thelex.co.in/dc-fuse.html
+F1 option,External panel,Mersen HP10M5 5 A gPV 1000 V DC 10x38 mm,1408.14,1,GST included - stock unconfirmed and lab review required,https://in.rsdelivers.com/product/mersen/hp10m5/mersen-5a-gpv-glass-melamine-cartridge-fuse-10-x/1360609
+FH1 option,External panel,Thelex 30 A 1000 V DC 10x38 mm,240,1,Listed per holder - confirm exact SKU and compatibility,https://shop.thelex.in/product/dc-fuse-holder-1000vdc/

@@ -1,0 +1,5 @@
+# Iteration 6 | external protection | 16 December 2026
+
+**HOLD for engineering review.** The board does not contain a fuse. J20 now carries an external fuse requirement on front silk. The power schematic shows the proposed external panel arrangement. F1 and FH1 are procurement candidates outside the PCB netlist. No changes to copper, drills, or rail voltages. The KiCad comparison preserved all 467 pin assignments. Regenerate manufacturing files after approval. Previous Gerbers lack this marking.
+
+Confirm grounding and required poles, maximum DC voltage including regeneration, prospective fault current and time constant, DC interrupt rating, holder short-circuit rating and enclosure, conductor limits, precharge, normal RMS current and fuse clearing curve with the lab engineer. Thelex lists a 2 ms maximum time constant for this link. Both links are solar gPV products. Obtain manufacturer confirmation for rectifier service. A fuse cannot replace the hardware overcurrent trip, safe discharge or rated isolation switch. No hardware approval or purchase.

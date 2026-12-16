@@ -1,6 +1,21 @@
 # GaN PMSM Inverter
 
-**Current hardware revision: Iteration 2 Thermal (December 2, 2026).** This four-layer, 109 × 129 mm KiCad board is a three-phase gallium nitride (GaN) inverter prototype for a permanent-magnet synchronous motor (PMSM). It uses three Infineon IGI60L1111B1M half-bridges and provides isolated PWM and control signals, phase-current sensing, and an encoder interface for the external controller.
+## Current KiCad 10 projects · 16 December 2026
+
+**Engineering prototypes · fabrication and energization on hold.** Download the full project folder with its libraries. Open the .kicad_pro file in KiCad. Each revision has its own project tree.
+
+| Revision | Open in KiCad | Review |
+|---|---|---|
+| 6 · external DC fuse requirement | [Project](Iteration_6/Iteration_6.kicad_pro) · [PCB](Iteration_6/Iteration_6.kicad_pcb) | [Power sheet](Iteration_6/01_Power_Supplies.kicad_sch) · [Schematic PDF](Iteration_6/External_protection/Iteration_6-schematic.pdf) · [Project ZIP](Iteration_6-External-Protection-HOLD.zip) |
+| 7 · revised U22 and four M3 mounting holes | [Project](Iteration_7/Iteration_7.kicad_pro) · [PCB](Iteration_7/Iteration_7.kicad_pcb) | [Report](Iteration_7/Report.md) · [Schematic PDF](Iteration_7/Schematic.pdf) · [Project ZIP](Iteration_7/Iteration_7-Project.zip) |
+
+Iteration 6 calls for an **external** fuse at J20. See [panel parts and open checks](Iteration_6/External_protection/README.md). The fuse marking was added to Iteration 6 only. Do not use Iteration 7 manufacturing files for Iteration 6. Reports and archives are dated snapshots. Recheck against the latest KiCad source before release.
+
+![Iteration 6 J20](Iteration_6/External_protection/J20.png)
+
+## Historical design · Iteration 2
+
+**Iteration 2 Thermal (December 2, 2026).** This four-layer, 109 × 129 mm KiCad board is a three-phase gallium nitride (GaN) inverter prototype for a permanent-magnet synchronous motor (PMSM). It uses three Infineon IGI60L1111B1M half-bridges and provides isolated PWM and control signals, phase-current sensing, and an encoder interface for the external controller.
 
 ## PCB renders
 
