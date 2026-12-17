@@ -6,6 +6,12 @@
 
 ![Operating envelope](Review/limits.png)
 
+## College supply decision · 17 December 2026
+
+[Updated assessment](College-supply-review.pdf) · [Text](College-supply-review.md) · [74 cases](Review/rectifier.csv) · [Thermal sensitivity](Review/source_thermal.csv)
+
+The photographed 220 V and 240 V DC supplies cannot support the original loaded 4600 rpm target in this model. Evaluate the MIGHTY unit for a 3000 rpm project only after the lab confirms its specifications and the hardware issues are resolved. The original report below uses a hypothetical 325 V source. No change to the hardware or authorization to energize is implied.
+
 ## Work register
 
 | # | Work | Evidence and remaining decision |
