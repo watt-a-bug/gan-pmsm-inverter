@@ -12,12 +12,12 @@ assert all(x['classification']=='screen only' for x in data if x['rpm']=='3000' 
 traces=json.loads(Path('I8.json').read_text())
 assert traces['sha256']==hashlib.sha256(Path('../Iteration_8.kicad_pcb').read_bytes()).hexdigest()
 with open('slow_edges.csv','w',newline='') as f:
- w=csv.writer(f);w.writerow('net trace_plus_barrel_mm R_ohm assumed_pF ns_per_V_0p8_to_2 over_10ns_V'.split())
+ w=csv.writer(f);w.writerow('net trace_plus_barrel_mm R_ohm assumed_pF ns_per_V_0p8_to_2 raw_over_10ns_V_for_comparison_only schmitt_input buffered_net'.split())
  for name,r in [('POWER_TRIP_N',10000),('HALL_OC_N',4700)]:
   length=sum(t['length'] for t in traces['rows'] if t['net']==name)
   for cap in (2,5,10,20,40):
    rise=r*cap*.001*math.log((3.3-.8)/(3.3-2))/1.2
-   w.writerow([name,length,r,cap,rise,rise>10])
+   w.writerow([name,length,r,cap,rise,rise>10,*({'POWER_TRIP_N':('U29','TRIP_CLEAN_N'),'HALL_OC_N':('U30','CTRL_HALL_CLEAN_N')}[name])])
    if cap==20:print(name,length,rise)
 fig,ax=plt.subplots(1,2,figsize=(10.2,4.25),layout='constrained')
 for a in ax:a.spines[['right','top']].set_visible(False);a.grid(alpha=.15)

@@ -5,7 +5,7 @@ pads=defaultdict(dict)
 for r in csv.DictReader(open('pads.csv',encoding='utf-8-sig')):
  pads[r['ref']].setdefault(r['pad'],(float(r['x_mm']),float(r['y_mm']),float(r['drill_mm'])))
 rows=[]
-for n in range(1,29):
+for n in range(1,31):
  a,b,count,pitch,part=next(v for start,end,v in [
  (1,3,(2,3,27,.65,'Infineon IGI60L1111B1M')),
  (4,6,(3,4,10,1.27,'TMCS1123')),
@@ -21,7 +21,8 @@ for n in range(1,29):
  (20,20,(1,2,5,.95,'SN74LVC1G08')),
  (21,21,(1,2,16,1.27,'AM26LV32E')),
  (22,22,(1,2,36,.65,'RECOM R12C2T12/R')),
- (23,28,(1,2,6,.65,'SN74LVC1G97'))] if start<=n<=end)
+ (23,28,(1,2,6,.65,'SN74LVC1G97')),
+ (29,30,(1,2,5,.65,'SN74LVC1G17'))] if start<=n<=end)
  ref='U'+str(n);p=pads[ref];actual=math.dist(p[str(a)][:2],p[str(b)][:2])
  assert len(p)==count and abs(actual-pitch)<.002,(ref,count,len(p),actual,pitch)
  link='https://www.ti.com/lit/ds/symlink/'+part.lower()+'.pdf'

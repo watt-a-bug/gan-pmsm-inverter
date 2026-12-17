@@ -1,8 +1,8 @@
-# India sourcing review · 16 December 2026
+# India sourcing review · 17 December 2026
 
-Indicative subtotal ₹9,474.46 for 150 of 158 fitted positions. Missing prices for C10 C13 C9, C4, R47, U10 U11 U9.
+Indicative subtotal ₹9,550.84 for 158 of 168 fitted positions. Missing prices for C10 C13 C9, C4, R47, U10 U11 U9, U29 U30.
 
-One-piece listings on the linked India distributor pages, before GST, freight, order minimums, PCB, assembly, cooling and external protection. Prices can change. Confirm orderable variants, substitutions, derating, tolerances and stock. See India-BOM.csv for notes. C4 links to an example rejected for full ripple duty. No purchase authorization.
+Existing prices carried forward from 16 December. One-piece listings on the linked India distributor pages, before GST, freight, order minimums, PCB, assembly, cooling and external protection. Prices can change. Confirm orderable variants, substitutions, derating, tolerances and stock. See India-BOM.csv for notes. C4 links to an example rejected for full ripple duty. No purchase authorization.
 
 | References | Schematic | Qty | Candidate and source | INR each | INR line |
 |---|---|---:|---|---:|---:|
@@ -25,7 +25,7 @@ One-piece listings on the linked India distributor pages, before GST, freight, o
 | C47 | 2u2 25V | 1 | [CL21B225KAFNNNE](https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B225KAFNNNE/3888612) | 14.33 | 14.33 |
 | C48 | 330p 50V C0G | 1 | [GRM1885C1H331JA01D](https://www.mouser.in/en/ProductDetail/Murata-Electronics/GRM1885C1H331JA01D?qs=sGAEpiMZZMvsSlwiRhF8qiAl%252BCgQrCdeNoZy2KaDn%2Fc%3D) | 11.46 | 11.46 |
 | C49 | 10u 25V | 1 | [GRM31CR71E106KA12L](https://www.digikey.in/en/products/detail/murata-electronics/GRM31CR71E106KA12L/2345330) | 31.53 | 31.53 |
-| C50 C51 C52 C53 C54 C55 | 100nF 16V X7R | 6 | [CC0402KRX7R7BB104](https://www.digikey.in/en/products/detail/yageo/CC0402KRX7R7BB104/2103076?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IAbgHZQAuATgK4kgD2UA2iHAHRgAEArQDEQAXVIAHalBABVCgEtqAeUwBZQtnz1ahEAF8DQA) | 9.51 | 57.06 |
+| C50 C51 C52 C53 C54 C55 C56 C57 | 100nF 16V X7R | 8 | [CC0402KRX7R7BB104](https://www.digikey.in/en/products/detail/yageo/CC0402KRX7R7BB104/2103076?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IAbgHZQAuATgK4kgD2UA2iHAHRgAEArQDEQAXVIAHalBABVCgEtqAeUwBZQtnz1ahEAF8DQA) | 9.51 | 76.08 |
 | J1 | PWM U high | 1 | [TSW-101-07-G-S](https://www.digikey.in/en/products/detail/samtec-inc/TSW-101-07-G-S/SAM1029-01-ND/1101326) | 11.41 | 11.41 |
 | J10 | Controller 3.3 V | 1 | [TSW-101-07-G-S](https://www.digikey.in/en/products/detail/samtec-inc/TSW-101-07-G-S/SAM1029-01-ND/1101326) | 11.41 | 11.41 |
 | J11 | Controller return | 1 | [TSW-101-07-G-S](https://www.digikey.in/en/products/detail/samtec-inc/TSW-101-07-G-S/SAM1029-01-ND/1101326) | 11.41 | 11.41 |
@@ -64,6 +64,7 @@ One-piece listings on the linked India distributor pages, before GST, freight, o
 | R64 | 11k 0.1% | 1 | [RT0603BRD0711KL](https://www.digikey.in/en/products/detail/yageo/RT0603BRD0711KL/5138959) | 10.51 | 10.51 |
 | R65 R66 R67 R68 | 56k 1% 1W | 4 | [CRGP2512F56K](https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP2512F56K/8577344) | 57.33 | 229.32 |
 | R69 | 200R 1% 1W | 1 | [CRCW2512200RFKEG](https://www.digikey.in/en/products/detail/vishay-dale/CRCW2512200RFKEG/1199146) | 28.67 | 28.67 |
+| R70 R71 R72 R73 R74 R75 | 68k 1% | 6 | [RC0402FR-0768KL](https://www.digikey.in/en/products/detail/yageo/RC0402FR-0768KL/729598) | 9.56 | 57.36 |
 | RN1 | 4607X-101-103LF | 1 | [4607X-101-103LF](https://www.digikey.in/en/products/detail/bourns-inc/4607X-101-103LF/2565621?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJATkQBYBWAJkQF8Gg) | 35.35 | 35.35 |
 | U1 U2 U3 | IGI60L1111B1M | 3 | [IGI60L1111B1MXUMA1](https://www.digikey.in/en/products/detail/infineon-technologies/IGI60L1111B1MXUMA1/29174763) | 667.89 | 2003.67 |
 | U10 U11 U9 | TLV9022DR | 3 | [TLV9022DR](https://www.digikey.in/en/products/detail/texas-instruments/TLV9022DR/13535468) | — | — |
@@ -77,6 +78,7 @@ One-piece listings on the linked India distributor pages, before GST, freight, o
 | U21 | AM26LV32EIDR | 1 | [AM26LV32EIDR](https://www.digikey.in/en/products/detail/texas-instruments/AM26LV32EIDR/1896009) | 234.1 | 234.1 |
 | U22 | R12C2T12/R-CT | 1 | [R12C2T12/R-CT](https://in.element14.com/recom-power/r12c2t12-r-ct/dc-dc-conv-15-5v-15-5v-0-1a-0/dp/4574457) | 764.89 | 764.89 |
 | U23 U24 U25 U26 U27 U28 | SN74LVC1G97DCKR | 6 | [SN74LVC1G97DCKR](https://www.digikey.in/en/products/detail/texas-instruments/SN74LVC1G97DCKR/571198) | 21.88 | 131.28 |
+| U29 U30 | SN74LVC1G17DCKR | 2 | [SN74LVC1G17DCKR](https://www.digikey.in/en/products/detail/texas-instruments/SN74LVC1G17DCKR/389052) | — | — |
 | U4 U5 U6 | TMCS1123B4AQDVGR | 3 | [TMCS1123B4AQDVGR](https://www.digikey.in/en/products/detail/texas-instruments/TMCS1123B4AQDVGR/22168033) | 443.35 | 1330.05 |
 | U7 | ISO7760FDWR | 1 | [ISO7760FDWR](https://www.digikey.in/en/products/detail/texas-instruments/ISO7760FDWR/7604341?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKAJgFY0y0A2MWgX0aA) | 432.84 | 432.84 |
 | U8 | TLV76033DBZT | 1 | [TLV76033DBZT](https://www.digikey.in/en/products/detail/texas-instruments/TLV76033DBZT/7426991?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJRATgDZlyAmAX3qA) | 95.55 | 95.55 |

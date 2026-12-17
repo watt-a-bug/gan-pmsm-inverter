@@ -25,7 +25,17 @@ for i in range(6):
  check('J'+str(i+1),{1:raw+'HL'[i%2]})
  check('RN1',{2+i:raw+'HL'[i%2]})
  check('C'+str(50+i),{1:'CTRL_3V3',2:'CTRL_GND'})
-assert len(nodes)==576
+# 8B revision. Require raw inputs, domain-specific supplies, clean outputs and source returns.
+for i,p in enumerate('UVW'):
+ check('R'+str(70+2*i),{1:p+'_GATE_LOW',2:'SHUNT_'+p+'_TOP'})
+ check('R'+str(71+2*i),{1:p+'_GATE_HIGH',2:'PHASE_'+p+'_SW'})
+for i,(dom,raw,out,ref,pin) in enumerate([('PWR','POWER_TRIP_N','TRIP_CLEAN_N','U18',6),('CTRL','HALL_OC_N','CTRL_HALL_CLEAN_N','U20',2)]):
+ u='U'+str(29+i)
+ check(u,{1:'unconnected-('+u+'-NC-Pad1)',2:raw,3:dom+'_GND',4:out,5:dom+'_3V3'})
+ check(ref,{pin:out})
+ check('C'+str(56+i),{1:dom+'_3V3',2:dom+'_GND'})
+ assert {(r,k) for (r,k),net in nodes.items() if net==out}=={(ref,str(pin)),(u,'4')}
+assert len(nodes)==602
 save('pin-map','Ref Pin Net Class',[(m.get('ref'),m.get('pin'),n.get('name'),n.get('class')) for n in net.findall('./nets/net') for m in n.findall('node')])
 rows=list(csv.reader(open('Parts.csv',encoding='utf-8-sig')))[1:]
 groups={}

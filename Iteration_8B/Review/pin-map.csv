@@ -112,9 +112,11 @@ U1,26,/Phase U GaN half-bridge/U_GAN_IN_LOW,Default
 U12,3,/Phase U GaN half-bridge/U_GAN_IN_LOW,Default
 R3,1,/Phase U GaN half-bridge/U_GATE_HIGH,Default
 R4,1,/Phase U GaN half-bridge/U_GATE_HIGH,Default
+R71,1,/Phase U GaN half-bridge/U_GATE_HIGH,Default
 U1,20,/Phase U GaN half-bridge/U_GATE_HIGH,Default
 R1,1,/Phase U GaN half-bridge/U_GATE_LOW,Default
 R2,1,/Phase U GaN half-bridge/U_GATE_LOW,Default
+R70,1,/Phase U GaN half-bridge/U_GATE_LOW,Default
 U1,8,/Phase U GaN half-bridge/U_GATE_LOW,Default
 C6,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,Default
 R3,2,/Phase U GaN half-bridge/U_GATE_RC_HIGH,Default
@@ -135,10 +137,12 @@ R25,1,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
 U13,3,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
 U2,26,/Phase V GaN half-bridge/V_GAN_IN_LOW,Default
 R6,1,/Phase V GaN half-bridge/V_GATE_HIGH,Default
+R73,1,/Phase V GaN half-bridge/V_GATE_HIGH,Default
 R8,1,/Phase V GaN half-bridge/V_GATE_HIGH,Default
 U2,20,/Phase V GaN half-bridge/V_GATE_HIGH,Default
 R5,1,/Phase V GaN half-bridge/V_GATE_LOW,Default
 R7,1,/Phase V GaN half-bridge/V_GATE_LOW,Default
+R72,1,/Phase V GaN half-bridge/V_GATE_LOW,Default
 U2,8,/Phase V GaN half-bridge/V_GATE_LOW,Default
 C8,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,Default
 R6,2,/Phase V GaN half-bridge/V_GATE_RC_HIGH,Default
@@ -160,9 +164,11 @@ U14,3,/Phase W GaN half-bridge/W_GAN_IN_LOW,Default
 U3,26,/Phase W GaN half-bridge/W_GAN_IN_LOW,Default
 R14,1,/Phase W GaN half-bridge/W_GATE_HIGH,Default
 R16,1,/Phase W GaN half-bridge/W_GATE_HIGH,Default
+R75,1,/Phase W GaN half-bridge/W_GATE_HIGH,Default
 U3,20,/Phase W GaN half-bridge/W_GATE_HIGH,Default
 R13,1,/Phase W GaN half-bridge/W_GATE_LOW,Default
 R15,1,/Phase W GaN half-bridge/W_GATE_LOW,Default
+R74,1,/Phase W GaN half-bridge/W_GATE_LOW,Default
 U3,8,/Phase W GaN half-bridge/W_GATE_LOW,Default
 C12,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,Default
 R14,2,/Phase W GaN half-bridge/W_GATE_RC_HIGH,Default
@@ -248,6 +254,7 @@ C52,1,CTRL_3V3,"CONTROLLER,Default"
 C53,1,CTRL_3V3,"CONTROLLER,Default"
 C54,1,CTRL_3V3,"CONTROLLER,Default"
 C55,1,CTRL_3V3,"CONTROLLER,Default"
+C57,1,CTRL_3V3,"CONTROLLER,Default"
 J10,1,CTRL_3V3,"CONTROLLER,Default"
 R34,1,CTRL_3V3,"CONTROLLER,Default"
 R36,1,CTRL_3V3,"CONTROLLER,Default"
@@ -265,6 +272,7 @@ U25,5,CTRL_3V3,"CONTROLLER,Default"
 U26,5,CTRL_3V3,"CONTROLLER,Default"
 U27,5,CTRL_3V3,"CONTROLLER,Default"
 U28,5,CTRL_3V3,"CONTROLLER,Default"
+U30,5,CTRL_3V3,"CONTROLLER,Default"
 U4,8,CTRL_3V3,"CONTROLLER,Default"
 U5,8,CTRL_3V3,"CONTROLLER,Default"
 U6,8,CTRL_3V3,"CONTROLLER,Default"
@@ -289,6 +297,7 @@ C52,2,CTRL_GND,"CONTROLLER,Default"
 C53,2,CTRL_GND,"CONTROLLER,Default"
 C54,2,CTRL_GND,"CONTROLLER,Default"
 C55,2,CTRL_GND,"CONTROLLER,Default"
+C57,2,CTRL_GND,"CONTROLLER,Default"
 J11,1,CTRL_GND,"CONTROLLER,Default"
 J16,8,CTRL_GND,"CONTROLLER,Default"
 J17,4,CTRL_GND,"CONTROLLER,Default"
@@ -318,6 +327,7 @@ U27,2,CTRL_GND,"CONTROLLER,Default"
 U27,3,CTRL_GND,"CONTROLLER,Default"
 U28,2,CTRL_GND,"CONTROLLER,Default"
 U28,3,CTRL_GND,"CONTROLLER,Default"
+U30,3,CTRL_GND,"CONTROLLER,Default"
 U4,3,CTRL_GND,"CONTROLLER,Default"
 U4,4,CTRL_GND,"CONTROLLER,Default"
 U5,3,CTRL_GND,"CONTROLLER,Default"
@@ -325,6 +335,8 @@ U5,4,CTRL_GND,"CONTROLLER,Default"
 U6,3,CTRL_GND,"CONTROLLER,Default"
 U6,4,CTRL_GND,"CONTROLLER,Default"
 U7,8,CTRL_GND,"CONTROLLER,Default"
+U20,2,CTRL_HALL_CLEAN_N,"CONTROLLER,Default"
+U30,4,CTRL_HALL_CLEAN_N,"CONTROLLER,Default"
 J13,1,CTRL_RUN_CMD,"CONTROLLER,Default"
 R53,1,CTRL_RUN_CMD,"CONTROLLER,Default"
 U20,1,CTRL_RUN_CMD,"CONTROLLER,Default"
@@ -357,7 +369,7 @@ U22,28,GATE_15V,Default
 U22,29,GATE_15V,Default
 U3,24,GATE_15V,Default
 R40,2,HALL_OC_N,"CONTROLLER,Default"
-U20,2,HALL_OC_N,"CONTROLLER,Default"
+U30,2,HALL_OC_N,"CONTROLLER,Default"
 U4,7,HALL_OC_N,"CONTROLLER,Default"
 U5,7,HALL_OC_N,"CONTROLLER,Default"
 U6,7,HALL_OC_N,"CONTROLLER,Default"
@@ -365,6 +377,7 @@ C20,1,LDO_IN,Default
 R69,2,LDO_IN,Default
 U8,2,LDO_IN,Default
 C3,1,PHASE_U_SW,"POWER_AC,Default"
+R71,2,PHASE_U_SW,"POWER_AC,Default"
 U1,16,PHASE_U_SW,"POWER_AC,Default"
 U1,17,PHASE_U_SW,"POWER_AC,Default"
 U1,18,PHASE_U_SW,"POWER_AC,Default"
@@ -372,6 +385,7 @@ U1,19,PHASE_U_SW,"POWER_AC,Default"
 U1,22,PHASE_U_SW,"POWER_AC,Default"
 U4,1,PHASE_U_SW,"POWER_AC,Default"
 C2,1,PHASE_V_SW,"POWER_AC,Default"
+R73,2,PHASE_V_SW,"POWER_AC,Default"
 U2,16,PHASE_V_SW,"POWER_AC,Default"
 U2,17,PHASE_V_SW,"POWER_AC,Default"
 U2,18,PHASE_V_SW,"POWER_AC,Default"
@@ -379,6 +393,7 @@ U2,19,PHASE_V_SW,"POWER_AC,Default"
 U2,22,PHASE_V_SW,"POWER_AC,Default"
 U5,1,PHASE_V_SW,"POWER_AC,Default"
 C1,1,PHASE_W_SW,"POWER_AC,Default"
+R75,2,PHASE_W_SW,"POWER_AC,Default"
 U3,16,PHASE_W_SW,"POWER_AC,Default"
 U3,17,PHASE_W_SW,"POWER_AC,Default"
 U3,18,PHASE_W_SW,"POWER_AC,Default"
@@ -401,7 +416,7 @@ U11,1,POWER_TRIP_N,Default
 U11,7,POWER_TRIP_N,Default
 U16,1,POWER_TRIP_N,Default
 U17,4,POWER_TRIP_N,Default
-U18,6,POWER_TRIP_N,Default
+U29,2,POWER_TRIP_N,Default
 U9,1,POWER_TRIP_N,Default
 U9,7,POWER_TRIP_N,Default
 C19,1,PWR_3V3,Default
@@ -417,6 +432,7 @@ C33,1,PWR_3V3,Default
 C34,1,PWR_3V3,Default
 C35,1,PWR_3V3,Default
 C38,1,PWR_3V3,Default
+C56,1,PWR_3V3,Default
 R51,1,PWR_3V3,Default
 U10,8,PWR_3V3,Default
 U11,8,PWR_3V3,Default
@@ -433,6 +449,7 @@ U18,7,PWR_3V3,Default
 U18,8,PWR_3V3,Default
 U19,10,PWR_3V3,Default
 U19,16,PWR_3V3,Default
+U29,5,PWR_3V3,Default
 U7,16,PWR_3V3,Default
 U8,1,PWR_3V3,Default
 U9,8,PWR_3V3,Default
@@ -464,6 +481,7 @@ C46,2,PWR_GND,Default
 C47,2,PWR_GND,Default
 C48,2,PWR_GND,Default
 C49,2,PWR_GND,Default
+C56,2,PWR_GND,Default
 C9,2,PWR_GND,Default
 J20,3,PWR_GND,Default
 R17,1,PWR_GND,Default
@@ -508,6 +526,7 @@ U22,30,PWR_GND,Default
 U22,31,PWR_GND,Default
 U22,35,PWR_GND,Default
 U22,36,PWR_GND,Default
+U29,3,PWR_GND,Default
 U3,27,PWR_GND,Default
 U7,9,PWR_GND,Default
 U8,3,PWR_GND,Default
@@ -526,6 +545,7 @@ U14,5,PWR_PWM_W_L,Default
 U7,10,PWR_PWM_W_L,Default
 R17,2,SHUNT_U_TOP,Default
 R41,1,SHUNT_U_TOP,Default
+R70,2,SHUNT_U_TOP,Default
 U1,1,SHUNT_U_TOP,Default
 U1,2,SHUNT_U_TOP,Default
 U1,3,SHUNT_U_TOP,Default
@@ -535,6 +555,7 @@ U1,6,SHUNT_U_TOP,Default
 U1,7,SHUNT_U_TOP,Default
 R18,2,SHUNT_V_TOP,Default
 R43,1,SHUNT_V_TOP,Default
+R72,2,SHUNT_V_TOP,Default
 U2,1,SHUNT_V_TOP,Default
 U2,2,SHUNT_V_TOP,Default
 U2,3,SHUNT_V_TOP,Default
@@ -544,6 +565,7 @@ U2,6,SHUNT_V_TOP,Default
 U2,7,SHUNT_V_TOP,Default
 R19,2,SHUNT_W_TOP,Default
 R45,1,SHUNT_W_TOP,Default
+R74,2,SHUNT_W_TOP,Default
 U3,1,SHUNT_W_TOP,Default
 U3,2,SHUNT_W_TOP,Default
 U3,3,SHUNT_W_TOP,Default
@@ -551,6 +573,8 @@ U3,4,SHUNT_W_TOP,Default
 U3,5,SHUNT_W_TOP,Default
 U3,6,SHUNT_W_TOP,Default
 U3,7,SHUNT_W_TOP,Default
+U18,6,TRIP_CLEAN_N,Default
+U29,4,TRIP_CLEAN_N,Default
 J20,2,unconnected-(J20-Pin_2-Pad2),Default
 U1,9,unconnected-(U1-NC1-Pad9),Default
 U1,11,unconnected-(U1-NC2-Pad11),Default
@@ -575,3 +599,5 @@ U19,11,unconnected-(U19-NC-Pad11),Default
 U21,13,unconnected-(U21-4Y-Pad13),"CONTROLLER,Default"
 U22,32,unconnected-(U22-COM-Pad32),Default
 U22,3,unconnected-(U22-PG-Pad3),Default
+U29,1,unconnected-(U29-NC-Pad1),Default
+U30,1,unconnected-(U30-NC-Pad1),"CONTROLLER,Default"

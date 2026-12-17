@@ -386,6 +386,10 @@
       {
         "netclass": "POWER_AC",
         "pattern": "*/BLEED_*"
+      },
+      {
+        "netclass": "CONTROLLER",
+        "pattern": "unconnected-(U30-NC-Pad1)"
       }
     ]
   },

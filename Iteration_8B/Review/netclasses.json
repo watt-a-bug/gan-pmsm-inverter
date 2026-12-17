@@ -77,6 +77,7 @@
   "CTRL_ARMED_STATUS": "CONTROLLER,Default",
   "CTRL_ARM_EDGE": "CONTROLLER,Default",
   "CTRL_GND": "CONTROLLER,Default",
+  "CTRL_HALL_CLEAN_N": "CONTROLLER,Default",
   "CTRL_RUN_CMD": "CONTROLLER,Default",
   "DC_BUS_POS": "POWER_AC,Default",
   "GATE_15V": "Default",
@@ -98,6 +99,7 @@
   "SHUNT_U_TOP": "Default",
   "SHUNT_V_TOP": "Default",
   "SHUNT_W_TOP": "Default",
+  "TRIP_CLEAN_N": "Default",
   "unconnected-(J20-Pin_2-Pad2)": "Default",
   "unconnected-(U1-NC1-Pad9)": "Default",
   "unconnected-(U1-NC2-Pad11)": "Default",
@@ -121,5 +123,7 @@
   "unconnected-(U19-NC-Pad11)": "Default",
   "unconnected-(U21-4Y-Pad13)": "CONTROLLER,Default",
   "unconnected-(U22-COM-Pad32)": "Default",
-  "unconnected-(U22-PG-Pad3)": "Default"
+  "unconnected-(U22-PG-Pad3)": "Default",
+  "unconnected-(U29-NC-Pad1)": "Default",
+  "unconnected-(U30-NC-Pad1)": "CONTROLLER,Default"
 }

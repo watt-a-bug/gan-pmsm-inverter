@@ -61,7 +61,7 @@ save('bootstrap','VDD_V Rboot_ohm effective_uF diode_V min_VBS_V margin_to_10V',
 def gate(t,y):
  cc,vg=y;vin=14.977 if t<25 else 0
  ic=(vin-cc-vg)/220
- return [ic*1000/.47,(ic+(vin-vg)/3600-max((vg-2.8)/50,0))*1000/.17]
+ return [ic*1000/.47,(ic-vg/68000+(vin-vg)/3600-max((vg-2.8)/50,0))*1000/.17]
 t1=solve_ivp(gate,[0,25],[0,0],max_step=.002,rtol=1e-7,atol=1e-9)
 t2=solve_ivp(gate,[25,50],t1.y[:,-1],max_step=.002,rtol=1e-7,atol=1e-9)
 t=np.r_[t1.t,t2.t];vg=np.r_[t1.y[1],t2.y[1]]

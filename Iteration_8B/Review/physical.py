@@ -1,5 +1,5 @@
 """Run from Review with KiCad 10 Python."""
-import pcbnew as k,csv,json,re,hashlib,math,collections
+import pcbnew as k,csv,json,re,hashlib,math,collections,sys
 from pathlib import Path
 p=Path('../Iteration_8.kicad_pcb')
 board=k.LoadBoard(str(p));fab=Path('../Fab-HOLD')
@@ -10,7 +10,12 @@ def xy(a):return [round(x/1e6,6) for x in (a.x,a.y)]
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 for f in ['DRC','FullDRC','ERC']:
  q=json.loads(Path('../'+f+'.json').read_text())
- assert not any(q.get(x) for x in ('violations','unconnected_items','schematic_parity')) and not any(s['violations'] for s in q.get('sheets',[]))
+ # Continue diagnostics only on the two recorded unconnected pad warnings. They remain open for release.
+ for item in q.get('schematic_parity',[]):
+  assert item['severity']=='warning' and item['type']=='net_conflict' and len(item['items'])==1 and item['items'][0]['description'] in {f'Pad 1 [unconnected-(U{n}-NC-Pad1)] of U{n} on B.Cu' for n in (29,30)},item
+  print('OPEN parity finding',f,item)
+  assert '--diagnose-known-nc' in sys.argv, 'Release held. To continue diagnostic checks only, use --diagnose-known-nc.'
+ assert not any(q.get(x) for x in ('violations','unconnected_items')) and not any(s['violations'] for s in q.get('sheets',[]))
 cam=[];drills=[];paste=set();mask=set()
 for f in sorted(fab.iterdir()):
  t=f.read_text(encoding='utf8');s=f.suffix
@@ -53,8 +58,8 @@ assert seen==set(pins),(len(seen),len(pins))
 for t in board.GetTracks():
  if isinstance(t,k.PCB_VIA):
   a,b=xy(t.GetPosition());holes.append((a,b,t.GetDrillValue()/1e6,False));vias.append(t)
-  assert not any(pad.HitTest(t.GetPosition()) for pad in smd)
-assert len(drills)==len(holes)==307
+  assert not any(pad.HitTest(t.GetPosition(),int(t.GetDrillValue()/2)) for pad in smd),('Drill overlaps SMD',t.GetPosition())
+assert len(drills)==len(holes) and len(holes)-len(vias)==49
 for x,y,r,z in drills:
  m=next(c for c in holes if c[2:]==(r,z) and abs(x-c[0])<=.000501 and abs(y-c[1])<=.000501)
  holes.remove(m)
@@ -74,4 +79,5 @@ save('copper-hot','uuid net role layer x1 y1 x2 y2 length_mm width_or_OD_mm hole
 for phase in 'UVW':
  tr=[r for r in rows if r[1] in ('PHASE_'+phase+'_SW','MOTOR_'+phase) and r[2] in ('Motor','Switch trunk') and not r[10]]
  print(phase,min(r[9] for r in tr),sum(r[11] for r in tr),sum(r[14] for r in tr))
+
 
