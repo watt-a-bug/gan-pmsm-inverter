@@ -8,19 +8,19 @@ Iteration 8B retains a 325 V nominal DC bus, a 20 kHz PWM target and 3.69 A RMS 
 
 ### Changes to the board
 
-R70 through R75 add 68 kΩ from each gate to its own source. The upper pair endpoints are the phase nodes, and the lower returns are the shunt tops. U29 and U30 condition POWER_TRIP_N and HALL_OC_N before U18 pin 6 and U20 pin 2. Each uses a separate local 3.3 V domain with a 100 nF bypass.
+R70 through R75 add 68 kΩ from each gate to its own source. The upper returns are the phase nodes, and the lower returns are the shunt tops. U29 and U30 condition POWER_TRIP_N and HALL_OC_N before U18 pin 6 and U20 pin 2. Each uses a separate local 3.3 V domain with a 100 nF bypass.
 
 ### Layout and assembly
 
-The auxiliary input zone clearance rule increases to 8.5 mm. The 8 mm creepage rule remains. Two vias were moved away from C35. The copper audit covers 957 segments and 263 vias. All 312 drill hits matched. Check both faces for assembly, including U29, U30, C56 and C57.
+The auxiliary input zone clearance rule increases to 8.5 mm. The 8 mm creepage rule remains. Two vias were moved away from C35. The copper audit covers 957 segments and 263 vias. All 314 drill hits matched. Check both faces for assembly, including U29, U30, C56 and C57.
 
-### Two open KiCad warnings
+### KiCad checks passed
 
-ERC, board violations and unrouted counts are zero under project settings. Schematic parity reports missing pin 1 on U29 and U30. Both are NC in the TI pinout and present as isolated nodes in the XML. All 602 endpoints match in the separate audit. Resolve the KiCad discrepancy before release. No warning was waived.
+ERC, layout violations, parity warnings and unrouted counts are zero. The two unused pin 1 pads on U29 and U30 each have a unique local name, an explicit no-connect marker and no copper route. The independent audit matched all 604 endpoints and confirmed both pads remain isolated. The project rules remain active.
 
 ### Scope
 
-The three independent AI checks covered gate and fault circuits, insulation and capacitor suitability. See Review/Datasheets.md, FullDRC.json, Review/pin-map.csv and the assembly map for evidence. No hardware or supplier sign-off is implied.
+Prior independent AI checks covered gate and fault circuits, insulation and capacitor suitability. See Review/Datasheets.md, FullDRC.json, Review/pin-map.csv and the assembly map for evidence. No hardware or supplier sign-off is implied.
 
 ## 20 kHz operating point — Cooling and current limits
 
@@ -42,7 +42,7 @@ At 10 W/m²K, both 35 and 70 µm inner layers exceed the valid 150 °C model ran
 
 ### Operating limits
 
-20 kHz remains a target. No maximum frequency is qualified. Low bus voltage and unfavorable motor parameters can exceed the proposed 90% duty ceiling. Check startup, refresh, undervoltage inhibit, minimum pulses, timing, fault latency and safe rearm on hardware. The gate transient approximation includes 68 kΩ. Earlier component sweeps remain sensitivity studies.
+At 325 V with elevated resistance and back EMF, 4500 rpm requires 89.80% duty. At 4550 and 4600 rpm the estimated duty exceeds the proposed 90% ceiling. See speed325.csv. This is a model boundary, not an approved speed. No frequency or speed limit has been validated. The gate transient approximation includes 68 kΩ.
 
 ## Release checklist — Evidence still needed
 
@@ -54,9 +54,9 @@ The 220 V and 240 V DC supplies cannot deliver the target. The photographed 415 
 
 Have qualified laboratory staff establish the maximum unloaded, loaded and transient voltage, isolation and grounding, available fault current, protective disconnect, current limiting, DC fuse interrupt capability, precharge, verified discharge, braking and emergency stop. Keep the enclosure closed and de-energized pending approval.
 
-### DC-link capacitor
+### DC-link bank
 
-Modeled AC link current is 2.15 A RMS before supply ripple. The fraction reaching C4 depends on the full impedance network. The 100 µF 450 V footprint remains provisional. Neither the Chemi-Con EKXJ451ELL101MMP1S nor Nichicon UCY2W101MHD was verified for the full current. A parallel bank changes stored energy and protection. No substitution was approved.
+C4 and C58 each use Nichicon UCY2W101MHD, 100 µF at 450 V. A 60/40 share of the modeled switching ripple gives 1.29 A in the heavier capacitor against a provisional 1.50 A screen. At 70/30 it exceeds the screen. Confirm spectrum and heating. The bus now stores 10.58 J nominal. Ideal time to 60 V is 75.8 s. Verify absence of voltage independently.
 
 ### Gate and protection tests
 
@@ -64,8 +64,8 @@ Confirm local gate voltages and timing, overshoot, damping, trip noise and delay
 
 ### Fabricator and procurement
 
-Review the exposed pads, stencil, creepage exceptions, CTI, altitude, copper thickness, dielectric and thermal constraints with the fabricator. The India BOM has indicative prices for 158 of 168 fitted positions. Do not order from Fab-HOLD. Earlier reports are archived context only.
+Review the exposed pads, stencil, creepage exceptions, CTI, altitude, copper thickness, dielectric and thermal constraints with the fabricator. The India BOM has indicative prices for 158 of 169 fitted positions. Do not order from Fab-HOLD. Earlier reports are archived context only.
 
-[Datasheets](Review/Datasheets.md) · [Chemi-Con KXJ](https://www.chemi-con.co.jp/products/relatedfiles/capacitor/catalog/KXJLL-e.PDF) · [Nichicon UCY](https://www.nichicon.co.jp/series_items/catalog_pdf/ja/pdf/xja043/ucy.pdf)
+[Capacitor review](Review/Capacitors.md) · [Datasheets](Review/Datasheets.md) · [Chemi-Con KXJ](https://www.chemi-con.co.jp/products/relatedfiles/capacitor/catalog/KXJLL-e.PDF) · [Nichicon UCY](https://www.nichicon.co.jp/series_items/catalog_pdf/ja/pdf/xja043/ucy.pdf)
 
-Board SHA-256 6dd067ca617fbc2b90dbd11c78da45020488906eba8916f95fe901ea7a4af53e
+Board SHA-256 781b7736809cb5eb92ad2e0d32d19a1cec0358508ccf475115fdfd5f72454cc5

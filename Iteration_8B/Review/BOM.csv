@@ -10,7 +10,7 @@ fit,100nF,C_0805_2012Metric,5,C27 C30 C33 C34 C35,"verify exact order code, avai
 fit,1uF,C_0603_1608Metric,1,C31,"verify exact order code, availability and footprint"
 fit,1uF,C_0805_2012Metric,1,C32,"verify exact order code, availability and footprint"
 fit,100nF 50V X7R,C_0603_1608Metric,1,C39,"verify exact order code, availability and footprint"
-fit,100uF 450V (prototype),CP_Radial_D18.0mm_P7.50mm,1,C4,"verify exact order code, availability and footprint"
+fit,100uF 450V UCY2W101MHD,CP_Radial_D18.0mm_P7.50mm,2,C4 C58,Nichicon UCY2W101MHD matched pair. See capacitor review.
 fit,100nF 630V C0G,TDK_C5750,3,C40 C41 C42,"verify exact order code, availability and footprint"
 fit,330p 50V C0G,C_0402_1005Metric,1,C43,"verify exact order code, availability and footprint"
 fit,100n 50V,C_0603_1608Metric,2,C44 C46,"verify exact order code, availability and footprint"

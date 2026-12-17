@@ -10,7 +10,9 @@
 
 **Do not connect the 560 V trainer.** The project retains a nominal 325 V target. None of the photographed supplies is qualified. See the [current report](Report.md) and [datasheet register](Review/Datasheets.md). The [earlier supply comparison](College-supply-review.pdf) predates this revision.
 
-Added six 68 kΩ local gate returns, two Schmitt fault buffers with their bypass capacitors and an 8.5 mm auxiliary zone rule. Two parity warnings on U29 and U30 pin 1 are open. The independent XML comparison matches 602 endpoints. Run physical.py without options for a strict test. The diagnostic run with --diagnose-known-nc checks the remaining geometry while reporting both warnings.
+KiCad reports zero ERC violations, DRC violations, parity issues and unrouted items. Explicit no-connect flags and individual local names identify U29 and U30 pin 1. The independent audit checks that each NC has exactly one pad, no tracks and no zone. No rule was disabled.
+
+**C4 and C58** use a parallel pair of Nichicon UCY2W101MHD capacitors. Read the [capacitor assessment](Review/Capacitors.md) before procurement. Nominal stored energy is 10.58 J at 325 V. Existing passive discharge takes longer. Do not use the earlier discharge predictions.
 
 ## Work register
 
@@ -23,14 +25,14 @@ Added six 68 kΩ local gate returns, two Schmitt fault buffers with their bypass
 | 5 | Hall bias | R35/37/39 now 1.10 kΩ. [Input sweep](Review/oc-range.csv) stays above 300 mV. Backup trip rises to 8.11 A nominal. Obtain lab acceptance. |
 | 6 | Shunt protection | [512 corners](Review/trip-corners.csv) leave around 0.34 A margin at the nominal scenario. Verify trip timing and noise. 5 A RMS continuous operation is outside the present trip envelope. |
 | 7 | Interlock | Added U23–U28 with C50–C55. [Static logic](Review/enable-logic.csv) rejects conflicting commands. [Timing sensitivity](Review/transition.csv) cannot guarantee dynamic exclusion. Verify independent fault shutdown and dead time. |
-| 8 | DC link | [Ripple analysis](Review/ripple.csv) estimates 2.15 A RMS at 325 V and 20 kHz. Select C4 only after verifying the spectrum and upstream impedance. |
+| 8 | DC link | [Ripple analysis](Review/ripple.csv) estimates 2.15 A RMS at 325 V and 20 kHz. Measure actual current sharing, ripple spectrum and heating for C4 and C58. |
 | 9 | Regulator | [Load sweep](Review/regulator.csv) and [startup sensitivity](Review/startup.csv) require verification of inrush, actual current and pulse limits. |
 | 10 | Insulation | [Rule tests](Review/Rule-tests.json) detect deliberate spacing faults on a test copy. Check [local exceptions](Iteration_8.kicad_dru) against insulation category, pollution, altitude and materials. |
-| 11 | Switching | Nine matched-current points from 10–50 kHz. 20 kHz is the target. No safe maximum established. |
+| 11 | Switching | [Fourteen 325 V speed cases](Review/speed325.csv) show 4550 and 4600 rpm exceed the 90% duty screen with higher motor resistance and back EMF. Nine matched-current points from 10–50 kHz. 20 kHz is the target. No safe maximum established. |
 | 12 | Placement | [Assembly index](Review/assembly.csv) gives pin 1, side, coordinates and rotation. C40–C42, U29, U30, C56 and C57 mount underneath. Review physical tolerances and wire access. |
 | 13 | Footprints | [Package checks](Review/package-check.csv) cover IC pin counts, selected pad spacings and terminal pitches. [All lands](Review/pads.csv) are recorded. Verify custom exposed-pad geometry, stencil windows and exact orderable parts. |
-| 14 | Procurement | [India sourcing CSV](Review/India-BOM.csv) covers 168 fitted positions. 158 have indicative pricing. The complete [BOM](Review/BOM.csv) also records DNP and mechanical entries. |
-| 15 | CAM | [Manifest](Review/cam-manifest.csv) for 14 review files. 312 drill hits matched. [ERC](ERC.json) and [DRC](FullDRC.json) show no ERC or layout violations under project settings. Two NC parity warnings remain. Independent CAM inspection and vendor DFM are open. |
+| 14 | Procurement | [India sourcing CSV](Review/India-BOM.csv) covers 169 fitted positions. 158 have indicative pricing. The complete [BOM](Review/BOM.csv) also records DNP and mechanical entries. |
+| 15 | CAM | [Manifest](Review/cam-manifest.csv) for 14 review files. 314 drill hits matched. [ERC](ERC.json) and [DRC](FullDRC.json) show no ERC or layout violations under project settings. Independent CAM inspection and vendor DFM are open. |
 | 16 | Documentation | This folder contains the KiCad sources, reports, scripts, export snapshots and sourcing evidence. Only the current 8B revision is supplied for Iteration 8. |
 
 ## Before release

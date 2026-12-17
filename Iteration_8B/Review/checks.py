@@ -31,18 +31,21 @@ for i,p in enumerate('UVW'):
  check('R'+str(71+2*i),{1:p+'_GATE_HIGH',2:'PHASE_'+p+'_SW'})
 for i,(dom,raw,out,ref,pin) in enumerate([('PWR','POWER_TRIP_N','TRIP_CLEAN_N','U18',6),('CTRL','HALL_OC_N','CTRL_HALL_CLEAN_N','U20',2)]):
  u='U'+str(29+i)
- check(u,{1:'unconnected-('+u+'-NC-Pad1)',2:raw,3:dom+'_GND',4:out,5:dom+'_3V3'})
+ check(u,{1:dom+'_NC_'+u,2:raw,3:dom+'_GND',4:out,5:dom+'_3V3'})
  check(ref,{pin:out})
  check('C'+str(56+i),{1:dom+'_3V3',2:dom+'_GND'})
  assert {(r,k) for (r,k),net in nodes.items() if net==out}=={(ref,str(pin)),(u,'4')}
-assert len(nodes)==602
+for ref in ('C4','C58'):check(ref,{1:'DC_BUS_POS',2:'PWR_GND'})
+for ref,n in [('U29','PWR_NC_U29'),('U30','CTRL_NC_U30')]:
+ assert [k for k,vv in nodes.items() if vv==n]==[(ref,'1')]
+assert len(nodes)==604
 save('pin-map','Ref Pin Net Class',[(m.get('ref'),m.get('pin'),n.get('name'),n.get('class')) for n in net.findall('./nets/net') for m in n.findall('node')])
 rows=list(csv.reader(open('Parts.csv',encoding='utf-8-sig')))[1:]
 groups={}
 for r,val,fp,x,y,a,dnp in rows:
  k='mechanical' if r.startswith('H') else 'DNP' if dnp=='True' else 'fit'
  groups.setdefault((k,val,fp),[]).append(r)
-save('BOM','Disposition Value_or_device Footprint Qty References Sourcing',[[k,v,p,len(rr),' '.join(rr),'TE CRGP2512F56K candidate only (2W), verify derating' if 'R65' in rr else 'verify exact order code, availability and footprint' if k=='fit' else k] for (k,v,p),rr in groups.items()])
+save('BOM','Disposition Value_or_device Footprint Qty References Sourcing',[[k,v,p,len(rr),' '.join(rr),'TE CRGP2512F56K candidate only (2W), verify derating' if 'R65' in rr else 'Nichicon UCY2W101MHD matched pair. See capacitor review.' if 'C58' in rr else 'verify exact order code, availability and footprint' if k=='fit' else k] for (k,v,p),rr in groups.items()])
 print(Counter({s:sum(len(g) for (k,v,p),g in groups.items() if k==s) for s in ['fit','DNP','mechanical']}))
 cases=[]
 for vs,r2 in it.product([3.135,3.234,3.3,3.465],[1040,1070,1100]):
@@ -69,7 +72,7 @@ for f,other,ig in it.product([20,50],[5,10,20,30],[2,5]):
  power.append([f,other,ig,drive,ldo,total,100-total,diss,40+diss*275.2,total*high/1000,volt,200*((ldo+ig)/1000)**2,volt>=4.5])
 save('bias','kHz extra_logic_mA LDO_GND_mA drivers_mA LDO_output_mA U22_mA margin_mA U8_W U8_Tj_at40_C U22_out_W U8_input_V R69_W headroom_estimate',power)
 bus=[]
-for V,c,rr in it.product([325,357.5],[80.3,100.3,120.3],[.99,1,1.01]):
+for V,c,rr in it.product([325,357.5],[160.3,200.3,240.3],[.99,1,1.01]):
  C=c*1e-6;R=224e3*rr
  bus.append([V,c,R,.5*C*V**2,V/R*1000,V**2/R/4,C*R,C*R*math.log(V/60),C*R*math.log(V/30),.5*C*(450**2-V**2)])
 save('dc-link','Vstart C_uF R_ohm initial_J mA each_W tau_s to60_s to30_s J_to_450V',bus)

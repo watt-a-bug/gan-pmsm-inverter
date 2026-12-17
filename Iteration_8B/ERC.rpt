@@ -1,0 +1,30 @@
+ERC report (2026-12-17T12:05:44, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /DC bus and auxiliary supplies/
+
+***** Sheet /Phase U GaN half-bridge/
+
+***** Sheet /Phase V GaN half-bridge/
+
+***** Sheet /Phase W GaN half-bridge/
+
+***** Sheet /Three-phase shunt trip/
+
+***** Sheet /Run interlock and arm latch/
+
+***** Sheet /Hall current sensors and motor output/
+
+***** Sheet /PWM isolation and LaunchPad interfaces/
+
+***** Sheet /RS-422 encoder receiver/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

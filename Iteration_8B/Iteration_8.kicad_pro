@@ -389,7 +389,7 @@
       },
       {
         "netclass": "CONTROLLER",
-        "pattern": "unconnected-(U30-NC-Pad1)"
+        "pattern": "/Run interlock and arm latch/CTRL_NC_U30"
       }
     ]
   },

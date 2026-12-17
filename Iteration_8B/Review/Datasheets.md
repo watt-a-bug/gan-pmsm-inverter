@@ -1,6 +1,6 @@
 # Iteration 8B reference documents
 
-The 16 local PDFs were opened and checked for page count. Links identify families, not approval of every ordering suffix. TETRA is a distributor-hosted motor catalog. The Infineon PDF was consulted online. A direct download returned no content. The Semikron trainer assembly manual remains unidentified.
+The 17 local PDFs were opened and checked for page count. Links identify families, not approval of every ordering suffix. TETRA is a distributor-hosted motor catalog. The Infineon PDF was consulted online. A direct download returned no content. The Semikron trainer assembly manual remains unidentified.
 
 | Document | Pages | SHA-256 of local copy |
 |---|---:|---|
@@ -21,3 +21,4 @@ The 16 local PDFs were opened and checked for page count. Links identify familie
 | [tlv9022](https://www.ti.com/lit/ds/symlink/tlv9022.pdf) | 85 | 0a2409559fef33672a86614153f74034743883581abda8635c04d89879e852bd |
 | [tmcs1123](https://www.ti.com/lit/ds/symlink/tmcs1123.pdf) | 48 | 66bab03ec907cb658ebf1b379dff4bdc75dffe13ffab3acd8247fc3faee70cce |
 | [tps3808](https://www.ti.com/lit/ds/symlink/tps3808.pdf) | 39 | b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83 |
+| [UCY](https://www.nichicon.co.jp/series_items/catalog_pdf/ja/pdf/xja043/ucy.pdf) | 6 | bf1ce029ae484467819d2da3617490402a06a7980db7af58609d02a8b77969fe |

@@ -1,8 +1,8 @@
 # India sourcing review · 17 December 2026
 
-Indicative subtotal ₹9,550.84 for 158 of 168 fitted positions. Missing prices for C10 C13 C9, C4, R47, U10 U11 U9, U29 U30.
+Indicative subtotal ₹9,550.84 for 158 of 169 fitted positions. Missing prices for C10 C13 C9, C4 C58, R47, U10 U11 U9, U29 U30.
 
-Existing prices carried forward from 16 December. One-piece listings on the linked India distributor pages, before GST, freight, order minimums, PCB, assembly, cooling and external protection. Prices can change. Confirm orderable variants, substitutions, derating, tolerances and stock. See India-BOM.csv for notes. C4 links to an example rejected for full ripple duty. No purchase authorization.
+Existing prices carried forward from 16 December. One-piece listings on the linked India distributor pages, before GST, freight, order minimums, PCB, assembly, cooling and external protection. Prices can change. Confirm orderable variants, substitutions, derating, tolerances and stock. See India-BOM.csv for notes. C4 and C58 require a fresh quote. No purchase authorization.
 
 | References | Schematic | Qty | Candidate and source | INR each | INR line |
 |---|---|---:|---|---:|---:|
@@ -17,7 +17,7 @@ Existing prices carried forward from 16 December. One-piece listings on the link
 | C31 | 1uF | 1 | [CC0603KRX7R8BB105](https://www.digikey.in/en/products/detail/yageo/CC0603KRX7R8BB105/5195704) | 29.62 | 29.62 |
 | C32 | 1uF | 1 | [CL21B105KAFNNNE](https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3889152) | 10.51 | 10.51 |
 | C39 | 100nF 50V X7R | 1 | [CC0603KRX7R9BB104](https://www.digikey.in/en/products/detail/yageo/CC0603KRX7R9BB104/2103082) | 13.38 | 13.38 |
-| C4 | 100uF 450V (prototype) | 1 | [C4-HOLD](https://www.digikey.in/en/products/detail/nichicon/UBR2W101MND/25597478) | — | — |
+| C4 C58 | 100uF 450V UCY2W101MHD | 2 | [UCY2W101MHD](https://www.nichicon.co.jp/series_items/catalog_pdf/ja/pdf/xja043/ucy.pdf) | — | — |
 | C40 C41 C42 | 100nF 630V C0G | 3 | [C5750C0G2J104J280KC](https://www.digikey.in/en/products/detail/tdk/C5750C0G2J104J280KC/3955128) | 259.9 | 779.7 |
 | C43 | 330p 50V C0G | 1 | [GRM1555C1H331JA01D](https://www.digikey.in/en/products/detail/murata-electronics/GRM1555C1H331JA01D/587917) | 9.56 | 9.56 |
 | C44 C46 | 100n 50V | 2 | [CC0603KRX7R9BB104](https://www.digikey.in/en/products/detail/yageo/CC0603KRX7R9BB104/2103082) | 13.38 | 26.76 |

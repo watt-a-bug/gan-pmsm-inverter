@@ -9,7 +9,7 @@
 		(rev "Iteration 8B | rebuilt schematic")
 	)
 	(lib_symbols
-(symbol "Refresh:SN74LVC1G17DCK" (pin_names (offset 0.762)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "SN74LVC1G17DCK" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (symbol "SN74LVC1G17DCK_0_1" (rectangle (start -6.35 6.35) (end 6.35 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SN74LVC1G17DCK_1_1"(pin no_connect line (at -10.16 3.81 0) (length 3.81) (name "NC" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))(pin input line (at -10.16 0 0) (length 3.81) (name "A" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))(pin power_in line (at 10.16 -3.81 180) (length 3.81) (name "GND" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1 1)))))(pin output line (at 10.16 0 180) (length 3.81) (name "Y" (effects (font (size 1.1 1.1)))) (number "4" (effects (font (size 1 1)))))(pin power_in line (at 10.16 3.81 180) (length 3.81) (name "VCC" (effects (font (size 1.1 1.1)))) (number "5" (effects (font (size 1 1)))))))
+(symbol "Refresh:SN74LVC1G17DCK" (pin_names (offset 0.762)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "SN74LVC1G17DCK" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (symbol "SN74LVC1G17DCK_0_1" (rectangle (start -6.35 6.35) (end 6.35 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SN74LVC1G17DCK_1_1"(pin passive line (at -10.16 3.81 0) (length 3.81) (name "NC" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))(pin input line (at -10.16 0 0) (length 3.81) (name "A" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))(pin power_in line (at 10.16 -3.81 180) (length 3.81) (name "GND" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1 1)))))(pin output line (at 10.16 0 180) (length 3.81) (name "Y" (effects (font (size 1.1 1.1)))) (number "4" (effects (font (size 1 1)))))(pin power_in line (at 10.16 3.81 180) (length 3.81) (name "VCC" (effects (font (size 1.1 1.1)))) (number "5" (effects (font (size 1 1)))))))
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -4845,6 +4845,10 @@
 (wire (pts (xy 461.01 330.2) (xy 455.93 330.2)) (stroke (width 0) (type default)) (uuid "8fa87348-c180-4af9-b318-2ab1b6b2ddaa"))
 (global_label "CTRL_3V3" (shape passive) (at 455.93 330.2 0) (effects (font (size 1.05 1.05)) (justify right)) (uuid "3ae55997-a247-4fe4-9b57-aac2a886fe93") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 455.93 330.2 0) (effects (font (size 1 1)) (hide yes))))
 (wire (pts (xy 468.63 330.2) (xy 473.71 330.2)) (stroke (width 0) (type default)) (uuid "c74c92bd-5373-4289-8ad0-03311c568998"))
-(global_label "CTRL_GND" (shape passive) (at 473.71 330.2 180) (effects (font (size 1.05 1.05)) (justify left)) (uuid "ff3a42a2-488c-44ef-b09f-c78fbe39c638") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 473.71 330.2 0) (effects (font (size 1 1)) (hide yes))))(no_connect (at 80.01 326.39) (uuid "9f193f0b-be33-4dbf-81e4-c6e725152057"))
-(no_connect (at 340.36 326.39) (uuid "7a00e443-4d25-44a7-a249-a5bf51c971c3"))
+(global_label "CTRL_GND" (shape passive) (at 473.71 330.2 180) (effects (font (size 1.05 1.05)) (justify left)) (uuid "ff3a42a2-488c-44ef-b09f-c78fbe39c638") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 473.71 330.2 0) (effects (font (size 1 1)) (hide yes))))(wire (pts (xy 80.01 326.39) (xy 74.93 326.39)) (stroke (width 0) (type default)) (uuid "633dda34-2711-4d72-b96e-650654e3e888"))
+(no_connect (at 74.93 326.39) (uuid "8f7a511c-9027-43ca-b29f-12835065a3c1"))
+(label "PWR_NC_U29" (at 74.93 326.39 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "e7b1f9a9-2bcc-49e9-bd79-8bb36768b4b7"))
+(wire (pts (xy 340.36 326.39) (xy 335.28 326.39)) (stroke (width 0) (type default)) (uuid "0b099c77-e4bb-4447-b862-c67407f2c0c4"))
+(no_connect (at 335.28 326.39) (uuid "19674af2-cf8f-4380-b580-789673ce528a"))
+(label "CTRL_NC_U30" (at 335.28 326.39 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "406ad19e-bcd7-4cf6-855c-a8d616afedc8"))
 )

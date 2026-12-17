@@ -26,7 +26,7 @@ for ref,value,fp,x,y,deg,num,pad,side,*_ in data('assembly'):
  import ast
  p=ast.literal_eval(pad);x,y=map(float,[x,y])
  if ref in ['J20','J32']:x+=9.52
- if ref=='C4':x+=3.75
+ if ref in ('C4','C58'):x+=3.75
  if ref=='J16':x+=8.89
  if ref=='J17':x+=3.81
  if ref=='J21':x+=2.54
@@ -34,6 +34,6 @@ for ref,value,fp,x,y,deg,num,pad,side,*_ in data('assembly'):
  if ref=='RN1':x+=7.62
  color='#075865' if ref[0]=='U' else '#5e4b35' if ref[0]=='J' else '#566777'
  ax.text(x,y,ref,ha='center',va='center',fontsize=6 if ref[0] not in 'UJ' else 7,color='white',bbox=dict(boxstyle='round,pad=.12',facecolor=color,edgecolor='orange' if side=='B.Cu' else color,linestyle='--'))
- if p and ref[0] in 'UJ' or ref in ['RN1','C4']:ax.plot(*p[0],'o',ms=3,color='#d44a2d',zorder=5)
+ if p and ref[0] in 'UJ' or ref in ['RN1','C4','C58']:ax.plot(*p[0],'o',ms=3,color='#d44a2d',zorder=5)
 fig.savefig('Assembly-map.png',dpi=170)
 

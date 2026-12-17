@@ -2505,6 +2505,147 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
+		(at 58.42 288.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08193e25-3e87-4d03-9015-44454949d7db")
+		(property "Reference" "C58"
+			(at 58.42 284.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Value" "100uF 450V UCY2W101MHD"
+			(at 58.42 286.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+			(at 58.42 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37174f2f-19ad-495c-89fb-fbd0de730d86")
+		)
+		(pin "2"
+			(uuid "46019fe0-f763-4ac3-86e7-d175000a5d85")
+		)
+		(instances
+			(project "Iteration_8"
+				(path "/77f9e502-97f7-40e1-93b9-5c742f0957f1/b0a43af6-fa49-41bd-9138-89321ed8a467"
+					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.23 288.29) (xy 67.31 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba81650-7a8d-4848-82fd-704d5f2074ef")
+	)
+	(wire
+		(pts
+			(xy 54.61 288.29) (xy 49.53 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70831aed-c922-42d4-90ef-b96a4aa7fda0")
+	)
+	(global_label "PWR_GND"
+		(shape passive)
+		(at 67.31 288.29 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "273a2ac3-0af0-44bd-9c91-b10c1c0d7045")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "DC_BUS_POS"
+		(shape passive)
+		(at 49.53 288.29 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "77157ba7-ab42-4635-a05d-0076ea9d48d0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
 		(at 58.42 270.51 90)
 		(unit 1)
 		(body_style 1)
@@ -2524,7 +2665,7 @@
 				)
 			)
 		)
-		(property "Value" "100uF 450V (prototype)"
+		(property "Value" "100uF 450V UCY2W101MHD"
 			(at 58.42 268.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +3012,7 @@
 (text "325 V DC nominal. J20 pin 1 is DC+, pin 2 unused, pin 3 bus return. No onboard fuse." (at 26 119 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "2296f37c-01b1-44f6-a38d-1c9b61ba998b"))
 (text "DC-link passive discharge   |   224 kOhm total" (at 26 198 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "00fc0557-6b2a-44e2-ba4e-1c2d74320fc3"))
 (text "R65 to R68 are a permanent load. Do not infer zero voltage from elapsed time." (at 26 205 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "4e19692c-228b-48d4-9a95-38326f7affff"))
-(text "C4 is a prototype selection. Verify ripple, life and fault ratings before release." (at 26 236 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "e381be47-d164-48e3-8659-ad68651f3905"))(symbol (lib_id "Device:R") (at 185.42 166.37 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "168ced70-0e29-412f-9d3d-2678528cf9b2")
+(text "C4 + C58 in parallel, 200 uF nominal. Check ripple sharing, precharge and discharge before use." (at 26 236 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "e381be47-d164-48e3-8659-ad68651f3905"))(symbol (lib_id "Device:R") (at 185.42 166.37 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "168ced70-0e29-412f-9d3d-2678528cf9b2")
 (property "Reference" "R69" (at 185.42 162.56 90) (effects (font (size 1.12 1.12))))
 (property "Value" "200R 1% 1W" (at 185.42 164.26 90) (effects (font (size 1.12 1.12))))
 (property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 185.42 166.37 0) (effects (font (size 1.12 1.12)) (hide yes)))
