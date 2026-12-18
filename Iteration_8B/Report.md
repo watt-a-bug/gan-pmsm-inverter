@@ -1,5 +1,8 @@
 # Engineering review • Iteration 8B
 
+**18 December 2026** • [Latest fabrication checks, release blockers and Mouser sourcing options](Review/Preflight.md). This supersedes earlier stock and price estimates.
+
+
 ## 325 V inverter review — Hold fabrication and power-up
 
 ### Design basis

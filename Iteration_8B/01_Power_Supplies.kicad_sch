@@ -1763,6 +1763,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 276.86 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 276.86 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 276.86 270.51 0)
 			(hide yes)
@@ -1917,6 +1919,9 @@
 				)
 			)
 		)
+		(property "MPN" "TLV76033DBZT" (at 69.85 151.07 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Pack option" (at 69.85 151.07 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Alternate" "TLV76033DBZR" (at 69.85 151.07 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 69.85 166.37 0)
 			(hide yes)
@@ -2225,6 +2230,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 167.64 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 167.64 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 270.51 0)
 			(hide yes)
@@ -2957,6 +2964,8 @@
 (symbol (lib_id "Device:R") (at 335.28 234.95 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "145c525f-74a6-454e-a362-05e8a1f33ae3")
 (property "Reference" "R64" (at 335.28 231.14 0) (effects (font (size 1.12 1.12))))
 (property "Value" "11k 0.1%" (at 335.28 232.84 0) (effects (font (size 1.12 1.12))))
+		(property "MPN" "TNPW060311K0BEEA" (at 335.28 232.84 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 335.28 232.84 0) (hide yes) (effects (font (size 1 1))))
 (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 335.28 234.95 0) (effects (font (size 1.12 1.12)) (hide yes)))
 (instances (project "Iteration_8" (path "/77f9e502-97f7-40e1-93b9-5c742f0957f1/b0a43af6-fa49-41bd-9138-89321ed8a467" (reference "R64") (unit 1)))))
 (wire (pts (xy 331.47 234.95) (xy 326.39 234.95)) (stroke (width 0) (type default)) (uuid "77bce1fc-ab4b-40dd-a290-ba75abfc806d"))

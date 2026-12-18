@@ -67,7 +67,7 @@ fit,SN74LVC2G08DCUR,VSSOP-8_2.3x2mm_P0.5mm,3,U12 U13 U14,"verify exact order cod
 fit,REF3312AIDBZR,SOT-23,1,U15,"verify exact order code, availability and footprint"
 fit,TPS3808G33DBVR,SOT-23-6,1,U16,"verify exact order code, availability and footprint"
 fit,SN74LVC1G07DBVR,SOT-23-5,1,U17,"verify exact order code, availability and footprint"
-fit,SN74LVC1G74DCUR,VSSOP-8_2.3x2mm_P0.5mm,1,U18,"verify exact order code, availability and footprint"
+fit,SN74LVC1G74DCUT,VSSOP-8_2.3x2mm_P0.5mm,1,U18,"verify exact order code, availability and footprint"
 fit,ISO7731FDWR,DW0016B_HV,1,U19,"verify exact order code, availability and footprint"
 fit,SN74LVC1G08DBVR,SOT-23-5,1,U20,"verify exact order code, availability and footprint"
 fit,AM26LV32EIDR,SOIC-16_3.9x9.9mm_P1.27mm,1,U21,"verify exact order code, availability and footprint"

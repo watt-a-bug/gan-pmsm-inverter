@@ -117,6 +117,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "94f877da-1247-4d4d-a9ab-be0faf226a68") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "c2119cc0-d0b5-4ae2-acdd-b99e77cb43d2") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -264,6 +266,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "02633ff4-c3d9-45b1-8878-c7b823f9b47c") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "ceefb1fb-8e4f-4e36-b2c4-0badd9618e57") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -411,6 +415,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "dede4b72-8f71-42f8-8f3f-fe30ee96a041") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "7eef14bd-db4d-454f-a31d-1c535cce409a") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -852,6 +858,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "0d09a0fd-8e15-4bb9-9fc7-2ed4b46c641e") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "028fa241-ba6b-4b39-bc4c-85badf753182") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -2987,6 +2995,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "5e1e4920-024b-474b-bfb6-822bb7c4d83f") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "a11f31e4-5b99-4d9d-af52-1c072449fc8d") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5296,6 +5306,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "16628386-4ce6-4d94-bc1f-e881e5360344") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "d9953b2a-34c4-4fcb-b372-454952b8510c") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6575,6 +6587,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "087465f2-15dc-452d-912a-86b4c7a13549") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "ffb53518-3d75-4e73-8308-142199d417a6") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7832,6 +7846,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C105K5RACTU" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "937cbf0b-8542-444e-95d8-513988b5bd5e") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "52a7a1a7-4dcb-4362-8db8-2c5e2d63642f") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8588,6 +8604,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "768af526-e4fa-4ce3-9e7f-15e2d20d9949") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "16531600-b2bf-472a-b311-6063615a6140") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -9828,6 +9846,8 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "8f700b74-d8e2-457f-bf44-81dca26859ba") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "f63f31c8-77f6-466a-961d-a6c853a065a8") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10416,6 +10436,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "66f05095-333c-4698-a79c-7179fc59a203") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "5343b238-36dc-4e04-98a6-d48d357901b0") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10782,6 +10804,9 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC2G08DCUR" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "6ad40348-466a-4e90-9684-c797c95205a8") (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "fdd9d409-cee4-4a3a-9929-937a7a8be929") (effects (font (size 1 1))))
+		(property "8B Alternate" "SN74LVC2G08DCUT" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "16e40f80-c14b-49c4-835c-a9602c2b4a4a") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12200,6 +12225,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "65f1fb89-3167-4d54-8d02-56bba3c4fe8a") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "769fa53f-c92b-4473-b019-6840d99e0cf5") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12349,6 +12376,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "6d78228d-e3df-4c9a-895b-77311c3a0e57") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "fa9b3b76-cc00-4293-9a6e-22715b627dcb") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -13359,6 +13388,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "3234df32-fded-485f-a7b7-a59e75788253") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "01df7358-7b55-4442-86c9-464ecdf4bdb8") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -16878,6 +16909,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "e4e2fd5e-2898-4f14-8ff3-205f7708de6b") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "522bd2d1-e649-472f-b250-4ad701ddcbae") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -17025,6 +17058,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "6e0c505c-e665-4430-9c24-061d7c7cb9cc") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "c4fd698d-ff5b-4da3-ad84-d5d63d39faad") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17172,6 +17207,9 @@
 				)
 			)
 		)
+		(property "MPN" "TLV76033DBZT" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "d29a9dd3-658a-4a65-b9fa-7ad2cbf23b0c") (effects (font (size 1 1))))
+		(property "8B Review" "Pack option" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "11bdd97e-7ce5-4b98-aac1-6134fcb7071f") (effects (font (size 1 1))))
+		(property "8B Alternate" "TLV76033DBZR" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "9b70e161-5ff7-41f4-8a9f-6139865f683b") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17540,6 +17578,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060311K0BEEA" (at 0 1.43 270) (layer "F.Fab") (hide yes) (uuid "13e76bb9-43d9-46d0-9b06-3bde2fb9fb61") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 270) (layer "F.Fab") (hide yes) (uuid "714840b0-9ba1-45c8-bef7-d6db30c15c6a") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -18277,6 +18317,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "6c3cffa6-19b4-474b-9507-1bd5e173e396") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "5c5f23cf-c830-4432-af38-7e98ba7af394") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -19134,6 +19176,9 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC2G08DCUR" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "b5f425ab-f6ce-4f8b-9b35-a13ded32e5f6") (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "1e1b64f0-beaf-494f-b78c-7f254be4bc73") (effects (font (size 1 1))))
+		(property "8B Alternate" "SN74LVC2G08DCUT" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "4846ef91-a8c0-41a6-8d37-ae3051c5191e") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23084,6 +23129,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "2c3d57ec-aff6-4e6b-8cf1-5f28296972ff") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "f4a70bfb-a092-4d61-a0dc-3b3f7c40f771") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23339,6 +23386,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "e98d1d13-5719-41f2-9af2-877ab23538f8") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "3c1f5bac-3c47-4b14-89c5-5ee3d533631f") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23486,6 +23535,8 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "b8c5c618-cc05-4a55-9876-3b66b47eb471") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "8898fd2f-02f8-473f-b79b-a2c7174c6df6") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23931,6 +23982,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "8acc2722-9c6b-4810-9f05-f8ba8909aba0") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "baf5ef57-b1b6-4165-9dce-a62f97c274a0") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -24444,6 +24497,8 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "d1e37973-6696-4b4b-98dc-5e965dd256ac") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.68 0) (layer "F.Fab") (hide yes) (uuid "39e2bc62-d153-4fac-a9d4-ce93261280b4") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -24591,6 +24646,8 @@
 				)
 			)
 		)
+		(property "MPN" "AM26LV32EIDR" (at 0 7 0) (layer "F.Fab") (hide yes) (uuid "eb175079-10ec-4e7f-a3a1-600d836a57dd") (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 0 7 0) (layer "F.Fab") (hide yes) (uuid "99d1e871-0201-4379-9cbe-6b9b18a1be9b") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -25306,6 +25363,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "4e759225-5ae9-40ca-b193-c1345fdf0a1e") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "4372d73d-542a-4883-adb6-b5c985fdf597") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -26044,6 +26103,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "2bdc65a4-249b-4d79-874d-a4118d9769aa") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "8272a399-1fc8-4cae-83ad-0657d12fd515") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -26342,6 +26403,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "3ec90ad3-bc0e-4bfd-b19b-d369d8b07977") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "6868e43d-440e-4815-87a0-81a4a8e5313f") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -26489,6 +26552,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "021d895d-40c6-40c5-ae15-7e104c95b26b") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "be2d1220-99da-4467-8d2f-c09fc63d9aef") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -30191,6 +30256,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "22774218-7ae2-4eba-aae6-6b744c9902b4") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 180) (layer "F.Fab") (hide yes) (uuid "1a0de6da-28ee-4aa5-8b30-76c4e657e0a8") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -31202,6 +31269,9 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC2G08DCUR" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "b8bf6335-5f4e-4cd6-a38f-a2d71762d567") (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "097a8185-9acf-40b8-ac74-8af3d5d44028") (effects (font (size 1 1))))
+		(property "8B Alternate" "SN74LVC2G08DCUT" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "a8874742-07f9-49f3-a127-6bd5514bafbb") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -32911,6 +32981,8 @@
 				)
 			)
 		)
+		(property "MPN" "RN73R1JTTD3051B25" (at 0 3.25 0) (layer "F.Fab") (hide yes) (uuid "d98a6bf5-686d-46e1-b13c-c7afcec91487") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 3.25 0) (layer "F.Fab") (hide yes) (uuid "5d437124-f4b1-4541-8fce-f83c9eb0ff18") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -33208,6 +33280,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "0c91d158-145d-495b-9681-2d5168a9dd2a") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "f7dbc880-56e4-40a6-9d3e-639679246f8b") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -33502,6 +33576,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "eba93a2c-448f-4a9c-b7b0-fabea4ca90bd") (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 0 1.43 90) (layer "F.Fab") (hide yes) (uuid "35c2589a-5f71-4288-9a6d-baa6697c9155") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -33796,6 +33872,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "27b771da-7919-4f9c-928f-89bf882a38c1") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "cf2e8048-a339-4d89-abf7-1af0b2c7215d") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -38222,6 +38300,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "c1c026d4-42c8-40eb-b4d3-ce01a2f772ea") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "ea7c8b3f-0fcc-4b6f-8765-c4d04b2a064f") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -38373,6 +38453,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "a1db539b-969b-43a4-ba06-fc313f478e6b") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "f8025437-c9b2-4ecd-9084-82261cac4a8a") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -38522,6 +38604,9 @@
 				)
 			)
 		)
+		(property "MPN" "TPS3808G33DBVR" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "c44f29c8-47fd-48fc-ae78-b2747b0a8202") (effects (font (size 1 1))))
+		(property "8B Review" "Pack option" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "083093fd-38d3-44c6-9735-a5180908aca4") (effects (font (size 1 1))))
+		(property "8B Alternate" "TPS3808G33DBVT" (at 0 2.4 0) (layer "F.Fab") (hide yes) (uuid "ee766046-d13f-44d1-8ebb-5e43a590d819") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -38865,6 +38950,8 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "ade04794-6257-4dfd-920c-27c1b9902fe4") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.16 180) (layer "F.Fab") (hide yes) (uuid "3c7c605e-261b-4092-87ca-2da5adb30170") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -39297,7 +39384,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC1G74DCUR"
+		(property "Value" "SN74LVC1G74DCUT"
 			(at 0 1.95 0)
 			(layer "F.Fab")
 			(uuid "8ae25da7-c8ce-4d69-87b5-efe6a69caaba")
@@ -39308,6 +39395,8 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC1G74DCUT" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "c22c64eb-5546-4acf-a4e9-706fc15d200b") (effects (font (size 1 1))))
+		(property "8B Review" "Pack change" (at 0 1.95 0) (layer "F.Fab") (hide yes) (uuid "81064506-87bd-4895-a07a-168804fcd9a9") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -39922,6 +40011,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "4c382379-4b29-41e4-a006-10287ff77302") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "3ef9c78c-3873-491e-bb15-3a9d4876f265") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -40069,6 +40160,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "d085eef8-581d-4dae-9eea-8d5b65ca86e9") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 1.43 0) (layer "F.Fab") (hide yes) (uuid "380e59a0-e8f5-45a0-a6b5-b08d9ad6a6a7") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -40665,6 +40758,8 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 -1.16 180) (layer "F.Fab") (hide yes) (uuid "8fc2302e-5daa-4105-855e-ce4cf4319aa7") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 -1.16 180) (layer "F.Fab") (hide yes) (uuid "1d52d34c-f785-4874-8912-6827cd5e6d82") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "B.Fab")
@@ -41173,6 +41268,9 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "SN74LVC1G17DCKR" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "73947f6b-056f-4e10-9f3a-eeee5c5f53e2") (effects (font (size 1 1))))
+		(property "8B Review" "Timing hold" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "b5ab204d-dba6-4145-8820-965643177394") (effects (font (size 1 1))))
+		(property "8B Timing Hold" "SN74LVC1G17QDCKRQ1" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "a3e038ce-5275-4245-8af1-50a2e7dd70f8") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")
@@ -41574,6 +41672,8 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D" (at 0 -1.16 180) (layer "F.Fab") (hide yes) (uuid "41998673-88cd-44f6-9523-eefbae0d429f") (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 0 -1.16 180) (layer "F.Fab") (hide yes) (uuid "4a289f5f-dc28-445e-bd22-87d1e85511ba") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "B.Fab")
@@ -41731,6 +41831,9 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "SN74LVC1G17DCKR" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "17052895-106c-4835-8490-b7ef7470aeae") (effects (font (size 1 1))))
+		(property "8B Review" "Timing hold" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "287629da-90af-48cf-aff0-746a623b72a1") (effects (font (size 1 1))))
+		(property "8B Timing Hold" "SN74LVC1G17QDCKRQ1" (at 0 -1.8 0) (layer "F.Fab") (hide yes) (uuid "0132e821-3ad2-4ced-ad89-17e4b5be141d") (effects (font (size 1 1))))
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")

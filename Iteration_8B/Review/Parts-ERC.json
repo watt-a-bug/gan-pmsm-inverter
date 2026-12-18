@@ -1,0 +1,81 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T23:08:26",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1",
+            "violations": []
+        },
+        {
+            "path": "/DC bus and auxiliary supplies/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/b0a43af6-fa49-41bd-9138-89321ed8a467",
+            "violations": []
+        },
+        {
+            "path": "/Phase U GaN half-bridge/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/3a814b71-e4a0-4920-b624-115f199b1062",
+            "violations": []
+        },
+        {
+            "path": "/Phase V GaN half-bridge/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/5bff2df5-7f48-494c-be26-37faed7314e7",
+            "violations": []
+        },
+        {
+            "path": "/Phase W GaN half-bridge/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/d92c8dce-68db-471e-92ba-805843f30b13",
+            "violations": []
+        },
+        {
+            "path": "/Three-phase shunt trip/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/dc9578c6-ca29-4d8a-8825-5fb465a08d87",
+            "violations": []
+        },
+        {
+            "path": "/Run interlock and arm latch/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1",
+            "violations": []
+        },
+        {
+            "path": "/Hall current sensors and motor output/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/31444a91-b1fa-49d0-9e6a-0bfbbee4d914",
+            "violations": []
+        },
+        {
+            "path": "/PWM isolation and LaunchPad interfaces/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/7450cae3-f9d9-4cff-a880-e2141ec7a4a0",
+            "violations": []
+        },
+        {
+            "path": "/RS-422 encoder receiver/",
+            "uuid_path": "/77f9e502-97f7-40e1-93b9-5c742f0957f1/ecb9e103-9f83-41f7-b963-ce8317bbd182",
+            "violations": []
+        }
+    ],
+    "source": "Iteration_8.kicad_sch"
+}

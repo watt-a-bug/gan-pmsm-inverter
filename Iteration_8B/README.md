@@ -1,5 +1,8 @@
 # Iteration 8B · engineering review
 
+**18 December 2026** • [Latest fabrication checks, release blockers and Mouser sourcing options](Review/Preflight.md). This supersedes earlier stock and price estimates.
+
+
 **HOLD for fabrication and energization.** This is the updated Iteration 8 project. Download the complete folder, including all three local footprint libraries, and open [Iteration_8.kicad_pro](Iteration_8.kicad_pro) in KiCad 10. Do not mix files with earlier revisions.
 
 [Engineering report](Engineering-review.pdf) · [Schematic](Schematic.pdf) · [Board](Iteration_8.kicad_pcb) · [Assembly map](Review/Assembly-map.png) · [India BOM](Review/India-BOM.md)

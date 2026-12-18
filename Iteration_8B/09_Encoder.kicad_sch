@@ -3184,6 +3184,8 @@
 				)
 			)
 		)
+		(property "MPN" "AM26LV32EIDR" (at 69.85 60.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 69.85 60.9 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 69.85 76.2 0)
 			(hide yes)

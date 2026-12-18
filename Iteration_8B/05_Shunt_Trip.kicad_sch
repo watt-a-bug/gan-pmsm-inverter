@@ -2346,6 +2346,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 167.64 296.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 167.64 296.34 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.64 298.45 0)
 			(hide yes)
@@ -2500,6 +2502,8 @@
 				)
 			)
 		)
+		(property "MPN" "RN73R1JTTD3051B25" (at 495.3 296.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 495.3 296.34 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 495.3 298.45 0)
 			(hide yes)
@@ -2654,6 +2658,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 276.86 324.28 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 276.86 324.28 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 276.86 326.39 0)
 			(hide yes)
@@ -2731,6 +2737,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 167.64 352.22 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 167.64 352.22 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 354.33 0)
 			(hide yes)
@@ -3057,6 +3065,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 58.42 324.28 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 58.42 324.28 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.42 326.39 0)
 			(hide yes)
@@ -3288,6 +3298,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 58.42 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 58.42 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.42 270.51 0)
 			(hide yes)
@@ -3768,6 +3780,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C105K5RACTU" (at 276.86 352.22 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 276.86 352.22 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 276.86 354.33 0)
 			(hide yes)
@@ -4020,6 +4034,8 @@
 				)
 			)
 		)
+		(property "MPN" "RT0603BRD071KL" (at 386.08 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 386.08 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 386.08 270.51 0)
 			(hide yes)

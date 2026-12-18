@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>Iteration_8.kicad_sch</source>
-    <date>2026-12-17T12:01:41</date>
+    <date>2026-12-17T23:23:13</date>
     <tool>Eeschema 10.0.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -28,7 +28,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>01_Power_Supplies.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -46,7 +46,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>02_Phase_U.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -64,7 +64,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>03_Phase_V.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -82,7 +82,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>04_Phase_W.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -100,7 +100,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>05_Shunt_Trip.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -118,7 +118,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>06_Clocked_Arm.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -136,7 +136,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>07_Hall_Sensors.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -154,7 +154,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>08_PWM_and_LaunchPad.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -172,7 +172,7 @@
         <company/>
         <rev>Iteration 8B | rebuilt schematic</rev>
         <date/>
-        <source>Iteration_8.kicad_sch</source>
+        <source>09_Encoder.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -214,11 +214,15 @@
       <value>1uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="DC bus and auxiliary supplies"/>
       <property name="Sheetfile" value="01_Power_Supplies.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -238,11 +242,15 @@
       <value>1uF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="DC bus and auxiliary supplies"/>
       <property name="Sheetfile" value="01_Power_Supplies.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -575,11 +583,15 @@
       <value>11k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060311K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060311K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="DC bus and auxiliary supplies"/>
       <property name="Sheetfile" value="01_Power_Supplies.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -719,11 +731,17 @@
       <value>TLV76033DBZT</value>
       <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
       <fields>
+        <field name="MPN">TLV76033DBZT</field>
+        <field name="8B Review">Pack option</field>
+        <field name="8B Alternate">TLV76033DBZR</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="TLV76033DBZ" description=""/>
+      <property name="MPN" value="TLV76033DBZT"/>
+      <property name="8B Review" value="Pack option"/>
+      <property name="8B Alternate" value="TLV76033DBZR"/>
       <property name="Sheetname" value="DC bus and auxiliary supplies"/>
       <property name="Sheetfile" value="01_Power_Supplies.kicad_sch"/>
       <sheetpath names="/DC bus and auxiliary supplies/" tstamps="/b0a43af6-fa49-41bd-9138-89321ed8a467/"/>
@@ -798,11 +816,15 @@
       <value>1uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase U GaN half-bridge"/>
       <property name="Sheetfile" value="02_Phase_U.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -870,11 +892,15 @@
       <value>4.7uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
       <fields>
+        <field name="MPN">CL21B475KAFNNNE</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B475KAFNNNE"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase U GaN half-bridge"/>
       <property name="Sheetfile" value="02_Phase_U.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1062,11 +1088,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase U GaN half-bridge"/>
       <property name="Sheetfile" value="02_Phase_U.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1086,11 +1116,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase U GaN half-bridge"/>
       <property name="Sheetfile" value="02_Phase_U.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1205,11 +1239,17 @@
       <value>SN74LVC2G08DCUR</value>
       <footprint>Package_SO:VSSOP-8_2.3x2mm_P0.5mm</footprint>
       <fields>
+        <field name="MPN">SN74LVC2G08DCUR</field>
+        <field name="8B Review">Retain TI</field>
+        <field name="8B Alternate">SN74LVC2G08DCUT</field>
         <field name="Footprint">Package_SO:VSSOP-8_2.3x2mm_P0.5mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC2G08DCU" description=""/>
+      <property name="MPN" value="SN74LVC2G08DCUR"/>
+      <property name="8B Review" value="Retain TI"/>
+      <property name="8B Alternate" value="SN74LVC2G08DCUT"/>
       <property name="Sheetname" value="Phase U GaN half-bridge"/>
       <property name="Sheetfile" value="02_Phase_U.kicad_sch"/>
       <sheetpath names="/Phase U GaN half-bridge/" tstamps="/3a814b71-e4a0-4920-b624-115f199b1062/"/>
@@ -1233,11 +1273,15 @@
       <value>1uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase V GaN half-bridge"/>
       <property name="Sheetfile" value="03_Phase_V.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1305,11 +1349,15 @@
       <value>4.7uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
       <fields>
+        <field name="MPN">CL21B475KAFNNNE</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B475KAFNNNE"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase V GaN half-bridge"/>
       <property name="Sheetfile" value="03_Phase_V.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1497,11 +1545,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase V GaN half-bridge"/>
       <property name="Sheetfile" value="03_Phase_V.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1521,11 +1573,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase V GaN half-bridge"/>
       <property name="Sheetfile" value="03_Phase_V.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1640,11 +1696,17 @@
       <value>SN74LVC2G08DCUR</value>
       <footprint>Package_SO:VSSOP-8_2.3x2mm_P0.5mm</footprint>
       <fields>
+        <field name="MPN">SN74LVC2G08DCUR</field>
+        <field name="8B Review">Retain TI</field>
+        <field name="8B Alternate">SN74LVC2G08DCUT</field>
         <field name="Footprint">Package_SO:VSSOP-8_2.3x2mm_P0.5mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC2G08DCU" description=""/>
+      <property name="MPN" value="SN74LVC2G08DCUR"/>
+      <property name="8B Review" value="Retain TI"/>
+      <property name="8B Alternate" value="SN74LVC2G08DCUT"/>
       <property name="Sheetname" value="Phase V GaN half-bridge"/>
       <property name="Sheetfile" value="03_Phase_V.kicad_sch"/>
       <sheetpath names="/Phase V GaN half-bridge/" tstamps="/5bff2df5-7f48-494c-be26-37faed7314e7/"/>
@@ -1668,11 +1730,15 @@
       <value>1uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase W GaN half-bridge"/>
       <property name="Sheetfile" value="04_Phase_W.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1740,11 +1806,15 @@
       <value>4.7uF 25V X7R</value>
       <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
       <fields>
+        <field name="MPN">CL21B475KAFNNNE</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B475KAFNNNE"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Phase W GaN half-bridge"/>
       <property name="Sheetfile" value="04_Phase_W.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1932,11 +2002,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase W GaN half-bridge"/>
       <property name="Sheetfile" value="04_Phase_W.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1956,11 +2030,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Phase W GaN half-bridge"/>
       <property name="Sheetfile" value="04_Phase_W.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2075,11 +2153,17 @@
       <value>SN74LVC2G08DCUR</value>
       <footprint>Package_SO:VSSOP-8_2.3x2mm_P0.5mm</footprint>
       <fields>
+        <field name="MPN">SN74LVC2G08DCUR</field>
+        <field name="8B Review">Retain TI</field>
+        <field name="8B Alternate">SN74LVC2G08DCUT</field>
         <field name="Footprint">Package_SO:VSSOP-8_2.3x2mm_P0.5mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC2G08DCU" description=""/>
+      <property name="MPN" value="SN74LVC2G08DCUR"/>
+      <property name="8B Review" value="Retain TI"/>
+      <property name="8B Alternate" value="SN74LVC2G08DCUT"/>
       <property name="Sheetname" value="Phase W GaN half-bridge"/>
       <property name="Sheetfile" value="04_Phase_W.kicad_sch"/>
       <sheetpath names="/Phase W GaN half-bridge/" tstamps="/d92c8dce-68db-471e-92ba-805843f30b13/"/>
@@ -2247,11 +2331,15 @@
       <value>1uF</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2271,11 +2359,15 @@
       <value>1uF</value>
       <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
       <fields>
+        <field name="MPN">C0805C105K5RACTU</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C105K5RACTU"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2295,11 +2387,15 @@
       <value>1k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RT0603BRD071KL</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071KL"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2343,11 +2439,15 @@
       <value>1k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RT0603BRD071KL</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071KL"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2391,11 +2491,15 @@
       <value>1k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RT0603BRD071KL</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071KL"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2439,11 +2543,15 @@
       <value>3.05k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RN73R1JTTD3051B25</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RN73R1JTTD3051B25"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2463,11 +2571,15 @@
       <value>1k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RT0603BRD071KL</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071KL"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2511,11 +2623,15 @@
       <value>1k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">RT0603BRD071KL</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071KL"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Three-phase shunt trip"/>
       <property name="Sheetfile" value="05_Shunt_Trip.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2786,11 +2902,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2810,11 +2930,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2834,11 +2958,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2858,11 +2986,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2954,11 +3086,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2978,11 +3114,15 @@
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -3002,11 +3142,17 @@
       <value>TPS3808G33DBVR</value>
       <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
       <fields>
+        <field name="MPN">TPS3808G33DBVR</field>
+        <field name="8B Review">Pack option</field>
+        <field name="8B Alternate">TPS3808G33DBVT</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="TPS3808G33DBV" description=""/>
+      <property name="MPN" value="TPS3808G33DBVR"/>
+      <property name="8B Review" value="Pack option"/>
+      <property name="8B Alternate" value="TPS3808G33DBVT"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <sheetpath names="/Run interlock and arm latch/" tstamps="/b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1/"/>
@@ -3050,14 +3196,18 @@
       </units>
     </comp>
     <comp ref="U18">
-      <value>SN74LVC1G74DCUR</value>
+      <value>SN74LVC1G74DCUT</value>
       <footprint>Package_SO:VSSOP-8_2.3x2mm_P0.5mm</footprint>
       <fields>
+        <field name="MPN">SN74LVC1G74DCUT</field>
+        <field name="8B Review">Pack change</field>
         <field name="Footprint">Package_SO:VSSOP-8_2.3x2mm_P0.5mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC1G74DCU" description=""/>
+      <property name="MPN" value="SN74LVC1G74DCUT"/>
+      <property name="8B Review" value="Pack change"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <sheetpath names="/Run interlock and arm latch/" tstamps="/b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1/"/>
@@ -3142,11 +3292,17 @@
       <value>SN74LVC1G17DCKR</value>
       <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
       <fields>
+        <field name="MPN">SN74LVC1G17DCKR</field>
+        <field name="8B Review">Timing hold</field>
+        <field name="8B Timing Hold">SN74LVC1G17QDCKRQ1</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC1G17DCK" description=""/>
+      <property name="MPN" value="SN74LVC1G17DCKR"/>
+      <property name="8B Review" value="Timing hold"/>
+      <property name="8B Timing Hold" value="SN74LVC1G17QDCKRQ1"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <sheetpath names="/Run interlock and arm latch/" tstamps="/b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1/"/>
@@ -3167,11 +3323,17 @@
       <value>SN74LVC1G17DCKR</value>
       <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
       <fields>
+        <field name="MPN">SN74LVC1G17DCKR</field>
+        <field name="8B Review">Timing hold</field>
+        <field name="8B Timing Hold">SN74LVC1G17QDCKRQ1</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Refresh" part="SN74LVC1G17DCK" description=""/>
+      <property name="MPN" value="SN74LVC1G17DCKR"/>
+      <property name="8B Review" value="Timing hold"/>
+      <property name="8B Timing Hold" value="SN74LVC1G17QDCKRQ1"/>
       <property name="Sheetname" value="Run interlock and arm latch"/>
       <property name="Sheetfile" value="06_Clocked_Arm.kicad_sch"/>
       <sheetpath names="/Run interlock and arm latch/" tstamps="/b9a1280b-2fed-47c9-85aa-a0cf8a2ff0d1/"/>
@@ -3358,11 +3520,15 @@
       <value>10k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Hall current sensors and motor output"/>
       <property name="Sheetfile" value="07_Hall_Sensors.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -3406,11 +3572,15 @@
       <value>10k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Hall current sensors and motor output"/>
       <property name="Sheetfile" value="07_Hall_Sensors.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -3454,11 +3624,15 @@
       <value>10k 0.1%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">TNPW060310K0BEEA</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPW060310K0BEEA"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="Hall current sensors and motor output"/>
       <property name="Sheetfile" value="07_Hall_Sensors.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -3616,11 +3790,15 @@
       <value>1uF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
+        <field name="MPN">C0603C105K3RACTU</field>
+        <field name="8B Review">Bias hold</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0603C105K3RACTU"/>
+      <property name="8B Review" value="Bias hold"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3688,11 +3866,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3712,11 +3894,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3736,11 +3922,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3760,11 +3950,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3784,11 +3978,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -3808,11 +4006,15 @@
       <value>100nF 16V X7R</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
+        <field name="MPN">GRM155R71C104KA88D</field>
+        <field name="8B Review">Spec match</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM155R71C104KA88D"/>
+      <property name="8B Review" value="Spec match"/>
       <property name="Sheetname" value="PWM isolation and LaunchPad interfaces"/>
       <property name="Sheetfile" value="08_PWM_and_LaunchPad.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -4487,11 +4689,15 @@
       <value>AM26LV32EIDR</value>
       <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
       <fields>
+        <field name="MPN">AM26LV32EIDR</field>
+        <field name="8B Review">Retain TI</field>
         <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Interface" part="AM26LV32xD" description="32Mbps 3.3V RS485 Quad Line Receivers, SOIC-16"/>
+      <property name="MPN" value="AM26LV32EIDR"/>
+      <property name="8B Review" value="Retain TI"/>
       <property name="Sheetname" value="RS-422 encoder receiver"/>
       <property name="Sheetfile" value="09_Encoder.kicad_sch"/>
       <property name="ki_keywords" value="receiver rs485 rs422 differential"/>

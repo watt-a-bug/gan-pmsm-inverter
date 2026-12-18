@@ -2630,6 +2630,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 58.42 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 58.42 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.42 270.51 0)
 			(hide yes)
@@ -3039,6 +3041,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 386.08 268.4 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 386.08 268.4 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 386.08 270.51 0)
 			(hide yes)
@@ -3344,6 +3348,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 167.64 296.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 167.64 296.34 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.64 298.45 0)
 			(hide yes)

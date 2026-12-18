@@ -2724,6 +2724,8 @@
 				)
 			)
 		)
+		(property "MPN" "C0603C105K3RACTU" (at 58.42 207.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 58.42 207.44 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 58.42 209.55 0)
 			(hide yes)
@@ -2801,6 +2803,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 58.42 263.32 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 58.42 263.32 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 58.42 265.43 0)
 			(hide yes)
@@ -2878,6 +2882,8 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE" (at 276.86 207.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Bias hold" (at 276.86 207.44 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 276.86 209.55 0)
 			(hide yes)
@@ -3415,6 +3421,9 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC2G08DCUR" (at 245.11 60.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Retain TI" (at 245.11 60.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Alternate" "SN74LVC2G08DCUT" (at 245.11 60.9 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
 			(at 245.11 76.2 0)
 			(hide yes)
@@ -3510,6 +3519,8 @@
 				)
 			)
 		)
+		(property "MPN" "TNPW060310K0BEEA" (at 167.64 263.32 0) (hide yes) (effects (font (size 1 1))))
+		(property "8B Review" "Spec match" (at 167.64 263.32 0) (hide yes) (effects (font (size 1 1))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.64 265.43 0)
 			(hide yes)
